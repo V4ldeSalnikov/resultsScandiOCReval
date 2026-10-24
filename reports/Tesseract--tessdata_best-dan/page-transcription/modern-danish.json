@@ -1,0 +1,1737 @@
+{
+  "schema_version": 1,
+  "run_id": "mvp_20260917",
+  "model_id": "Tesseract/tessdata_best-dan",
+  "sample_set_id": "page-transcription/modern-danish",
+  "dataset_id": "modern-danish",
+  "dataset_name": "modern-danish-handwriting",
+  "task": "page-transcription",
+  "status": "completed",
+  "selected_samples": 100,
+  "completed_samples": 100,
+  "successful_samples": 100,
+  "failed_samples": 0,
+  "corpus_metrics": {
+    "cer": 0.49611051502145925,
+    "wer": 0.8980169971671388
+  },
+  "manifest_sha256": "b44fae20bfee8088f2dc5944a644384da83d6f9b911f35d273255a779360066f",
+  "source_revision": "51773641267840022aa9a4e8a1129b4d751d2070",
+  "source_url": "https://huggingface.co/datasets/RA-Data-Science/modern-danish-handwriting",
+  "split": "train",
+  "reference_type": "annotated_text",
+  "seed": 20260917,
+  "sampling_method": "Seeded balanced sampling across document IDs",
+  "finished_at": "2026-09-17T14:56:01.923615+00:00",
+  "model_revision": null,
+  "implementation_sha256": null,
+  "runtime_guards": null,
+  "batch_size": 1,
+  "gpu_memory": null,
+  "started_at": "2026-09-17T14:55:49.146472+00:00",
+  "code_revision": "e47e83f4fc4555ca046684e3178576e5b340aa07",
+  "failure_policy": null,
+  "inference_settings": null,
+  "cases": [
+    {
+      "name": "modern-danish-724822-0",
+      "reference": "For Den Danske Bank er det — trods\ntraditionel, ivrig omkostningsbevidsthed\n— nye signaler at bebude afskedigelser\ni stedet for korpsånd. Det mener\nFinn Østrup.",
+      "prediction": "Tog DEN OANSKT BANK SR. DET - TROS\n\nTLADITIOMEL , 1VAG OM KOST NANGSB E OST HD\n— NYE BONKE AT PBVOE — APSKÆOIGELSKR.\n\n| SMOET for. KORPÅNO. DET — MEMEK\nHNN — ØSTLUP.",
+      "cer": 0.8375,
+      "wer": 1.32,
+      "inference_status": "success",
+      "image_sha256": "e72aa439bce9226085b014ac38119310f989897d86e4e20b074a85acb931db6b",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 0,
+        "lang": "da",
+        "source_row": 0
+      }
+    },
+    {
+      "name": "modern-danish-724822-1",
+      "reference": "Zenon underviste i skyggen af stoa,\nsøjlegangen på agora i Athen.",
+      "prediction": "SCoa, 1Øllegngen",
+      "cer": 0.8307692307692308,
+      "wer": 1.0,
+      "inference_status": "success",
+      "image_sha256": "156bd1a5dc4451ad95e1c32811b3a15a03742bae63918f2b214daf93159aee79",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 1,
+        "lang": "da",
+        "source_row": 1
+      }
+    },
+    {
+      "name": "modern-danish-724822-10",
+      "reference": "Den sovjetiske folkekongres har i princippet\nvedtaget at opløse Sovjetunionen —\nmen samtidig har præsident Mikhail\nGorbatjov lidt et nyt politisk nederlag,\nfordi hans forfatningsudkast ikke kunne\nsamle stemmer nok.",
+      "prediction": "BYTE.\nsAmde  stemamie nok.",
+      "cer": 0.9158878504672897,
+      "wer": 0.9666666666666667,
+      "inference_status": "success",
+      "image_sha256": "d84774fedcc7229ffa85bf0adb25a1f1e2a2418fa3807bfdddb93b3317592d96",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 10,
+        "lang": "da",
+        "source_row": 10
+      }
+    },
+    {
+      "name": "modern-danish-724822-100",
+      "reference": "Du lovede selvfølgelig også at tage\ndig af problemet med Diego, naturligvis\nskulle Lange og Ronnie ikke have lov\ntil at tæve ham, men på den anden side\nskulle Diego også lade være med at\ndrille dem!",
+      "prediction": "SOE føl SE! hasa.\n\ndy «| poll d - | Dies, Ht\nslot eo (og og em Me sc. bov\nHA <A ! FA be på &… nkk\ngude bre gå — lm vær ud AÅ\n\nAp",
+      "cer": 0.6666666666666666,
+      "wer": 0.972972972972973,
+      "inference_status": "success",
+      "image_sha256": "1e6eec8f660a395e60cf7d5b606a927d4eaddf28169d6af35d987002565a0b7a",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 100,
+        "lang": "da",
+        "source_row": 100
+      }
+    },
+    {
+      "name": "modern-danish-724822-101",
+      "reference": "INTET MOTIV I ingen af tilfældene er\nder noget motiv.",
+      "prediction": "LINVTET MOT I gm af AMeldeure et\nder nEGet wet",
+      "cer": 0.4339622641509434,
+      "wer": 0.7,
+      "inference_status": "success",
+      "image_sha256": "9dfe51f919b577f298486da896d66949678b81205875585dfc0bf301dc24f668",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 101,
+        "lang": "da",
+        "source_row": 101
+      }
+    },
+    {
+      "name": "modern-danish-724822-106",
+      "reference": "(De Baltiske lande er blevet selvstændige\nstater — men hvor demokratiske er de\nud fra tradition og sindelag, når det\nkommer til stykket. Vi ser på, hvordan\nmindretallene bliver behandlet.) Østersøkonferencen\nåbnede i dag i København.",
+      "prediction": "(De Balttse (ande em blevet Selvskumdrge\nStyku- Mun Wu dimeseshske e, de\n\nvÅ fa tndtov Og SMddlag: når de\nRommu Bl Stykket . Vi Sw på; hvvdem\n\n; indrhllwme Viver havde) Øskerso køleren\n0 bneds | d44 i Keb hm",
+      "cer": 0.41201716738197425,
+      "wer": 0.9722222222222222,
+      "inference_status": "success",
+      "image_sha256": "4d0a8c45bdeee85abba014b2cf616ed2d8323915d315ffade666602b6e2e1fd2",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 106,
+        "lang": "da",
+        "source_row": 106
+      }
+    },
+    {
+      "name": "modern-danish-724822-11",
+      "reference": "Den var endnu ikke færdigudviklet men\nkan sagtens kende forskel på en Remy\nVSOP og en billig øst-import. Gør en\ngod gerning, køb Dirty Harrys revolver",
+      "prediction": "Jen VA ode) ikke kvd udviklet MU\nkon søers hønde forsk på eu ke:\n\nVSOP o billia gst- import. em\ngl omen kb Di \"han Ga av",
+      "cer": 0.44666666666666666,
+      "wer": 0.9230769230769231,
+      "inference_status": "success",
+      "image_sha256": "ab4c2f1779b73d95dc83374b1747ca6f8f560afcbe44ed37607f484ab59d8efe",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 11,
+        "lang": "da",
+        "source_row": 11
+      }
+    },
+    {
+      "name": "modern-danish-724822-112",
+      "reference": "Den nøjagtige rangfølge er dog endnu\nikke 100 pct. sikker, fordi der vil\ngå et par uger, før der kan skaffes\nhelt up-to-date sammenlignelige tal\nfra resten af Europa.",
+      "prediction": "Des ngjugege ros følge et de esdvy\nikke fo pct. si kher, Pord) det ul\n\n3å et på 4, før der he shoffe s\n\nhel up- to-okre sonvelique lige 4oÅ\n\nfn fesfem of Europa,",
+      "cer": 0.35542168674698793,
+      "wer": 1.0,
+      "inference_status": "success",
+      "image_sha256": "27e04adc0587ef0640e3a488ceab7b4368f1a8329a2cb7d11d7259e15c7ea80f",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 112,
+        "lang": "da",
+        "source_row": 112
+      }
+    },
+    {
+      "name": "modern-danish-724822-113",
+      "reference": "Samtidig afviser hun, at partiet kan\nkontrollere, hvilke mennesker, der\nmelder ind i CD. Politiassistent Erik\nDagø er kommet i søgelyset, fordi han\nhar kritiseret, at et sportsfirma bruger\nfarvede fotomodeller i en brochure.",
+      "prediction": "Emmidie dvser hun, al partiek han\nUhre ere, hvilke mennesker, der\nmelder må ; CD. Pyklassistest Erik\nDosg er home | spøjst, bud hon\nhar linjisereÅ, »å al Sporbsktevnn bruger\nforvede Polowodøller | brochure.",
+      "cer": 0.3169642857142857,
+      "wer": 0.7058823529411765,
+      "inference_status": "success",
+      "image_sha256": "c142a56680359ee40839f667f98381caf87868abb422f96aaf0051c99be61644",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 113,
+        "lang": "da",
+        "source_row": 113
+      }
+    },
+    {
+      "name": "modern-danish-724822-115",
+      "reference": "Erfarne Ivan Nielsen, som er af de\nmest energiske oprørere og forkæmpere\nfor ændringer af de famøse, gældende\ntillægskontrakter er helt på linie\nmed sin anfører.",
+      "prediction": "Erfarse Evas Niekes, som er af de\nWest eseqgiske Prørere- «4 Jorhespen z\ndor andriuger ef de famøse, geldeude\n\ntllægskontralker er heh på fie\n\nwed sm cmfører",
+      "cer": 0.2546583850931677,
+      "wer": 0.7307692307692307,
+      "inference_status": "success",
+      "image_sha256": "27a303bb8464f9dd20d37f52bca0413073bef75c29165ddf7fae48e9e23d8d09",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 115,
+        "lang": "da",
+        "source_row": 115
+      }
+    },
+    {
+      "name": "modern-danish-724822-119",
+      "reference": "Med sin sang og sit spil fascinerede\nhan tusinder af danske turister, som\nfor nogle minutter standsede op for\nat lytte.",
+      "prediction": "",
+      "cer": 1.0,
+      "wer": 1.0,
+      "inference_status": "success",
+      "image_sha256": "f8acea9065dc6b54756ee5c33da6aa56f6b39d2c5d6de993bbfa29784df1bc01",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 119,
+        "lang": "da",
+        "source_row": 119
+      }
+    },
+    {
+      "name": "modern-danish-724822-120",
+      "reference": "De nægtede ifølge Poul Wejlebjerg også\nat medvirke til en \"blød landing\".",
+      "prediction": "ip\" næjede l phe sl Uejle bjeg 0\nudvirke Filen bled landene, \"",
+      "cer": 0.4657534246575342,
+      "wer": 1.0833333333333333,
+      "inference_status": "success",
+      "image_sha256": "ef3ba8a42f1716dadda1992807b82e0ac9ee2307d5b64b3efb5ae8d68c3e87c3",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 120,
+        "lang": "da",
+        "source_row": 120
+      }
+    },
+    {
+      "name": "modern-danish-724822-123",
+      "reference": "Optimismen på dette felt er nu dalet\nbetydeligt, og kun de mest positive\ntror vi vil se planter med denne evne\nom 20 til 30 år.",
+      "prediction": "OpYiriome u på dette telt er uv dulet\nvetydetiot , og tun & wont porve\n\nJer vi Vil 2 Plauter wod douug emme\nowm 230 HI 30 år",
+      "cer": 0.3543307086614173,
+      "wer": 0.8461538461538461,
+      "inference_status": "success",
+      "image_sha256": "6a009d4b8199a722cdd03e5c6ae92615e9971880e95c186468b1d2ebdb669e65",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 123,
+        "lang": "da",
+        "source_row": 123
+      }
+    },
+    {
+      "name": "modern-danish-724822-125",
+      "reference": "Det skønnes, at omkring to millioner\nmarokkanere med bopæl i Tyskland, Belgien\nog Frankrig, i løbet af sommeren kommer\nvia Algeciras til Marokko. Og det er\nen stor del af disse, som har været\nfanget af færge-strejken.",
+      "prediction": "Det Skgmes 74 oulkre på itllianer\nMarklanere med po; C Jysbloert, felgser\nog Frankriy [del af sømmer fopuer\nvæ Psercens Éil Åanvøklo GG del er\n\ney stor Vel f Mrkre, some hor været\n\nfanget af førge - Slrej hen,",
+      "cer": 0.3870967741935484,
+      "wer": 0.8378378378378378,
+      "inference_status": "success",
+      "image_sha256": "e21fa18601b7172acd4e20eb45e5fd4becd0231217a28a85f5802d34fba0172c",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 125,
+        "lang": "da",
+        "source_row": 125
+      }
+    },
+    {
+      "name": "modern-danish-724822-126",
+      "reference": "For hver engelsk mil og femten kilometer\ner der opstillet ure, så løberne kan\nregne ud, om de holder deres personlige\ntider.",
+      "prediction": "ÅD foo eter PA 3 frater Ætø rer\nFG pe LE, Så GGberKe a\nTDK 10) 17 ek AA phe Fa\n\nfit,",
+      "cer": 0.6854838709677419,
+      "wer": 1.0,
+      "inference_status": "success",
+      "image_sha256": "7f40dd7b097c9d0f6c700bf9051570ceeb53a1284310cfe68e1a3f7672a7277e",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 126,
+        "lang": "da",
+        "source_row": 126
+      }
+    },
+    {
+      "name": "modern-danish-724822-128",
+      "reference": "Jeg ser en stor fordel i at være tæt\npå spillerne i det daglige og få fornemmelsen\naf, hvilken dosering træning, der skal\ntil på de forskellige tider af sæsonen.",
+      "prediction": "Jey sec en or Pordel vo at våre tab\n\npå spillerne i det daglige og få Pornemmetsen\n04, hvilken dosecing træning, der Skal\n\ntil på de Forskellige bider at sasonen",
+      "cer": 0.13043478260869565,
+      "wer": 0.5,
+      "inference_status": "success",
+      "image_sha256": "5d77cd8eb69507e7957293d00ecb4f44889d4c03195ec4b68474f4191c09b787",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 128,
+        "lang": "da",
+        "source_row": 128
+      }
+    },
+    {
+      "name": "modern-danish-724822-13",
+      "reference": "Jeg gør, hvad I beder mig om, men I\nguder, jeg kan ikke spille lykkelig.",
+      "prediction": "eg gær, hvad I boet: du om, rr. I",
+      "cer": 0.6805555555555556,
+      "wer": 0.7333333333333333,
+      "inference_status": "success",
+      "image_sha256": "a542c605c0b43c29c941d0afc279ffe0e92119d172fbd433407007171384a6a5",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 13,
+        "lang": "da",
+        "source_row": 13
+      }
+    },
+    {
+      "name": "modern-danish-724822-132",
+      "reference": "Og dermed afsløres det, at alle hans\nkonklusioner er udtryk for en politisk\npræference for staten, og intet, absolut\nintet, har med fagøkonomi at gøre.",
+      "prediction": "bg dimet pres del, al ole hans\nhot Ålasione!t Oy ullrgå År e, sø AvÅ\nJrækrncee fr sfåter, og sl, soll\nst, hur mod fågphmom; alf gøre,",
+      "cer": 0.46357615894039733,
+      "wer": 1.0,
+      "inference_status": "success",
+      "image_sha256": "06af38a235b3bfdf88b5a089ef65a3bd32af2cc485e43f225a98b329bfcc003a",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 132,
+        "lang": "da",
+        "source_row": 132
+      }
+    },
+    {
+      "name": "modern-danish-724822-133",
+      "reference": "Nakskov-pigen var simpelt hen så motiveret,\n\"tændt\" og trimmet til opgaven, at\nhun præsterede næstbedste individuelle\ntid af samtlige 32 piger i finalen.",
+      "prediction": "Jadokov - pigen ver  Siuperk hen så — motiveret\nTundk” og frimuet — fil Pure, af hun\n\npremiere Drude nast-bedske — indinduette fl\n\" $ småig 32 Piger | i finalen.",
+      "cer": 0.38562091503267976,
+      "wer": 1.0434782608695652,
+      "inference_status": "success",
+      "image_sha256": "4234c44d269bee2adfceafc611fb5b7e4774c0fe226bf72b70371c1b3600d973",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 133,
+        "lang": "da",
+        "source_row": 133
+      }
+    },
+    {
+      "name": "modern-danish-724822-135",
+      "reference": "På anklagestolene sad seks danske søfolk\nfra narko-skibet Nerma og tre amerikanske\nmedanklagede stumme af spænding. Foran\nsig havde de deres forsvarere.",
+      "prediction": "Ps avlilagestlene sad see danske så lt\n\nCrg narke- skibet Nevma og tr æmcr |eanghe\nMt ns Ulasvde, stum me af spænoling ; Corot\nSI havde de pe Porstartht,",
+      "cer": 0.3618421052631579,
+      "wer": 1.0454545454545454,
+      "inference_status": "success",
+      "image_sha256": "806ac8e59c826cf9757a3d5b3cf29f293092d213d1032ce6b9230845b4560929",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 135,
+        "lang": "da",
+        "source_row": 135
+      }
+    },
+    {
+      "name": "modern-danish-724822-136",
+      "reference": "Her fokuseres også på patienternes\ngode og dårlige erfaringer med behandlingsforløbet.\nSpørgeskemaerne afleveres i lukkede\nkuverter til sociologerne. På behandler-siden\nregistrerer Ole og Suzette van Hauen-Drucker\nalle behandlinger på skemaer, som siden\nbehandles via EDB.",
+      "prediction": "Her fokuseres også på på pætiudeny\n\ngode 3 davuige ey Jaringe« med kenandlingsfolop\nmak AxHNRITCD | lukke do\n\nveer Hil SOCLM . få kehandlu -2C0den )\nregiShe er Ole og JVZk van Mausns Drucker\n\n0 hehandlingr på Skema j 2om. Scdew )\nbahanden va EDB.",
+      "cer": 0.41911764705882354,
+      "wer": 0.9714285714285714,
+      "inference_status": "success",
+      "image_sha256": "03c67c5f60810cd8982d9577e0424a1976c529752684734d2ed67a330d0c292b",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 136,
+        "lang": "da",
+        "source_row": 136
+      }
+    },
+    {
+      "name": "modern-danish-724822-139",
+      "reference": "Det hævdes bl.a. at \"det har hidtil\nværet en selvfølge, at menneskelivet\ner ukrænkeligt\", ihvertfald i vores\nkulturkreds. Jeg må indrømme at jeg\nhar svært ved at genkende vores kultur\nud fra beskrivelsen.",
+      "prediction": "Mrottil\n- Den mb ” + vote\nACA\nbor avet | |\nÅLeotrervtfgen)\nAtol fore",
+      "cer": 0.8137254901960784,
+      "wer": 1.0,
+      "inference_status": "success",
+      "image_sha256": "3ad844c30f2e777ef8dac990a6f4bbcac865ed1c985a7ecdab428b497141289c",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 139,
+        "lang": "da",
+        "source_row": 139
+      }
+    },
+    {
+      "name": "modern-danish-724822-140",
+      "reference": "Så spænding om resultatet fik vi aldrig.\nTaberne havde ganske enkelt ikke kapacitet\ntil at straffe modstanderne for deres\nmeningsløse sjuskefejl i forsvaret\nefter pausen. Flemming Nielsen",
+      "prediction": "SE 5Ss Pansing om mMesultaetet Fr vr ald 73. ;\nTaberne havde gancte entrelt (Ale læpeUutet…\n\nff at straffe med ftenderne for dr et\n\nmencngslæle sjrefey/ c forgvaret\n\nefher pa Cen Femmeisp Nilen",
+      "cer": 0.3315508021390374,
+      "wer": 1.0,
+      "inference_status": "success",
+      "image_sha256": "779bee2c241dd0e52d669bb60ea5b90cdd939b3e54870061eba0d54e7704a371",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 140,
+        "lang": "da",
+        "source_row": 140
+      }
+    },
+    {
+      "name": "modern-danish-724822-142",
+      "reference": "— Nej, det kan jeg ikke, svarede han,\nmen jeg kan lave et, der er endnu bedre!\nDet blev optakten til det specielle\nkamera-firma Victor Hasselblad AB,\nsom i år kan fejre 50 års jubilæum.",
+      "prediction": "- Nøj, det kan j4 \"kla, Svart han,\nmen | & kan (ave ek, de & ononv her |\nDe4 blev op tnte— + det spelt\n\nSpur 1 Ar km fr sp AS folllæ…sm.",
+      "cer": 0.5027027027027027,
+      "wer": 0.8857142857142857,
+      "inference_status": "success",
+      "image_sha256": "130a853411e5211e4f3d0ae9c556544ecce17f17d06841586d4cd1ff304a99dc",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 142,
+        "lang": "da",
+        "source_row": 142
+      }
+    },
+    {
+      "name": "modern-danish-724822-143",
+      "reference": "Jeg er 42 år, arbejdsløs på 2. år og\nkontoruddannet. Da jeg blev arbejdsløs,\ngik jeg i gang med forskellige kurser\nog gennemførte disse med arbejdsformidlingens\nvelsignelse.",
+      "prediction": "og & 12 ne < MÆRSK ØS på 1\n\nKorte vidde et. fg w ft\n\nik f [9-09 ;\n\n7 FOA k … KU kycse\n\nV nej Mot maj\nUr geelsk ;",
+      "cer": 0.7225433526011561,
+      "wer": 1.1481481481481481,
+      "inference_status": "success",
+      "image_sha256": "addd5f065d076a8a0d41772868c9ac67673572fdb0d0987aa03b857c793ef16b",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 143,
+        "lang": "da",
+        "source_row": 143
+      }
+    },
+    {
+      "name": "modern-danish-724822-144",
+      "reference": "\" Fortsætter dette, betyder det en\nafbrydelse af afspændingen mellem Øst\nog Vest.",
+      "prediction": "Fortsætter dette, betyder At en\nafbydts ap ofapændngen mellem Jst\no6 Nut .",
+      "cer": 0.2222222222222222,
+      "wer": 0.6923076923076923,
+      "inference_status": "success",
+      "image_sha256": "0c739224efddec57386b38cfc9864e1df7e22d8ae3a8d4db0332bb75f6392d43",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 144,
+        "lang": "da",
+        "source_row": 144
+      }
+    },
+    {
+      "name": "modern-danish-724822-147",
+      "reference": "hans skriver at det er den\ntradition han ønsker videreført\ni relation til Lægevidenskabelig\nForskning",
+      "prediction": "hal kel at de ef del\n\n&rajit,oN hahønsker viAWEfør\n\n| retabol 4 La 987. den SKE\nFor sKlN9",
+      "cer": 0.49504950495049505,
+      "wer": 1.1333333333333333,
+      "inference_status": "success",
+      "image_sha256": "01209f8e429d8db87818dd85764bf588a82036543d37a6b33c81bcb12143920b",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 147,
+        "lang": "da",
+        "source_row": 147
+      }
+    },
+    {
+      "name": "modern-danish-724822-15",
+      "reference": "\"I sidder deroppe på podiet, vi står\nhernede.",
+      "prediction": "VT mødejderyat Nå odd, vi Ads",
+      "cer": 0.6222222222222222,
+      "wer": 0.875,
+      "inference_status": "success",
+      "image_sha256": "f5dd61d6de7d9c3566fd9ea1a9e41c0dcfa9b29ac1726804b78b6ca430ac4879",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 15,
+        "lang": "da",
+        "source_row": 15
+      }
+    },
+    {
+      "name": "modern-danish-724822-156",
+      "reference": "På væggene er udstillet smukke lædertasker,\nbrogede veste, bluser og mange andre\nting. I det yderste lokale gør vi efter\nmorgenmaden gymnastik afpasset til\nos gamle bedste- og oldemødre og —\nfædre. Derefter drikkes der saftevand.",
+      "prediction": "IE NVxagene er udslet smule Vxdestasles,\nbrogede veste, blusex og mme andre\nkog. I det våeste lobme gør vi after\nMotgen maden 9y Mmnasi= af rasse IN\n\nOS gamle bedste - 6 Slå emedve. og fm\nfxrave. Deefke AMS ÅR saftevedå",
+      "cer": 0.33624454148471616,
+      "wer": 0.8333333333333334,
+      "inference_status": "success",
+      "image_sha256": "e3b2dbf4fef6418c721cec64837425fd38e275cb49267f0f534b90dc1c636c9f",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 156,
+        "lang": "da",
+        "source_row": 156
+      }
+    },
+    {
+      "name": "modern-danish-724822-157",
+      "reference": "Jeg bryder mig ikke om engangsaffærer,\ndog har jeg haft en kort sommerromance.\nKærlighed vil altid være in.",
+      "prediction": "Jes (yder mig la om 2ngomgs affærer,\ndø har jeg dt gm hov U sonrameranedeae.\n\nVorigut il bd vere fur.",
+      "cer": 0.42990654205607476,
+      "wer": 0.8888888888888888,
+      "inference_status": "success",
+      "image_sha256": "5ba463405bce96dbe86715ada120a1015a7e0abe1059a4f51ce2de65da409924",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 157,
+        "lang": "da",
+        "source_row": 157
+      }
+    },
+    {
+      "name": "modern-danish-724822-159",
+      "reference": "Konsulenterne har forskellige uddannelser.",
+      "prediction": "Kwsvlenkr ne har foskellige Uddannelser.",
+      "cer": 0.19047619047619047,
+      "wer": 1.0,
+      "inference_status": "success",
+      "image_sha256": "4f6b8bb67171d0d804cdd129b7e81eb0d20f5e1201e4f938e173a436349cec52",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 159,
+        "lang": "da",
+        "source_row": 159
+      }
+    },
+    {
+      "name": "modern-danish-724822-161",
+      "reference": "\"Hvis vi sidder og venter på, at forbrugerne\nselv tager initiativet, kommer det\ntil at tage lang tid. Vi politikere,\nproducenter og detailhandlere må presse\npå. Vi kan med sindsro gøre det\".",
+      "prediction": "Hvis vi svdler q Veter po, at lorlrygerne\nScly tager Initiativer, kommer dr si) ar\n\nTage rer ud. VW politibere, Podraser\n\nog detorlhore vat presse PS. V; han red\nsiwdlsro Jøre det,",
+      "cer": 0.3,
+      "wer": 0.8125,
+      "inference_status": "success",
+      "image_sha256": "ecfc01daa0c3cef9db420a033ab56fd6d2c662d51afd13b63daf53799da19301",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 161,
+        "lang": "da",
+        "source_row": 161
+      }
+    },
+    {
+      "name": "modern-danish-724822-164",
+      "reference": "Det var tredje år i træk. Et godt gæt på\nudviklingen i år vil være et fornyet fald.\nNedgangen i vækst følger efter et tilsvarende\nåremål med stigende vækst.",
+      "prediction": "Det var Eredje år C træk, Et godt gæt på\nNedgang en ( vækst følger efter et tilsvarende\n\nåremål med stigende vækst,",
+      "cer": 0.3141025641025641,
+      "wer": 0.4827586206896552,
+      "inference_status": "success",
+      "image_sha256": "546d1a28e2ec023ccb8b1233c79c6957fa201ec332df4273aa955d885a95a52e",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 164,
+        "lang": "da",
+        "source_row": 164
+      }
+    },
+    {
+      "name": "modern-danish-724822-165",
+      "reference": "DET eneste, der virkelig lykkes for\ndenne film, er at være rodet og kedelig\npå samme tid. BUDSKABET er, at \"Jorden\ner et fedt sted!\", som Jesus bliver\nved med at sige.",
+      "prediction": "DET eeste, er vic tel [k es dør\ndere Diln €r ol være rodet & Ked i\nPå samme tid. BUDSVÅBET er, ar \"Sode\n\ner et ps sted\" som Tess ner",
+      "cer": 0.3712574850299401,
+      "wer": 0.8125,
+      "inference_status": "success",
+      "image_sha256": "baac87292be8981b0d2d92e4b8c6bfd1469cb11ab47fe1e29c95989d0658ac1a",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 165,
+        "lang": "da",
+        "source_row": 165
+      }
+    },
+    {
+      "name": "modern-danish-724822-166",
+      "reference": "\"Men det kan man ikke leve af, og det\nvar også meget besværligt med alle\nde regler, som gjaldt i fællesskaberne,\"\nfortæller Gladys Henriksen. Og på en\nferie i Malaysia fandt jeg på, at starte\nen import af krukker.",
+      "prediction": "\"Men dk Kon Man ikke Seve ST fé 3\n\nNor agpå Met hupvilig. tuf all\nde fur han 04 c forurddune\n\ni blus Hnkieten. % po\nfå Mdeyin ft] (PK\non np 4 do.",
+      "cer": 0.6056338028169014,
+      "wer": 0.9230769230769231,
+      "inference_status": "success",
+      "image_sha256": "5da322f36294842ee96fcc74c1bab4fc3e86f36de1915b4ab75b60fa1db11d2c",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 166,
+        "lang": "da",
+        "source_row": 166
+      }
+    },
+    {
+      "name": "modern-danish-724822-167",
+      "reference": "Til gengæld er det svært for flygtninge\noverhovedet at komme ind og søge asyl\ni Danmark.",
+      "prediction": "at KOmMWMe Aut sy ty or\nA Oman.",
+      "cer": 0.8068181818181818,
+      "wer": 0.9375,
+      "inference_status": "success",
+      "image_sha256": "4da21050a1db6a2ae290eb3cdd195bc4f99ba2ec1cbd5220c8552bf22d5a0f1f",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 167,
+        "lang": "da",
+        "source_row": 167
+      }
+    },
+    {
+      "name": "modern-danish-724822-17",
+      "reference": "Vi er ganske vist i Europa i færd med\nat opgive ideen, men kan alligevel\nikke rigtig bekvemme os … og nogle\ntaler stadig om en så umulig konstruktion\nsom fædrelandenes Europa.\"",
+      "prediction": "Vi es jarke vist i Evcopm I færd\nat ae \"Dee, VOL WE rr es\nsn tig helugnnå løj 00) we\nuler ste dig PÅ ss af sli Uro beivn\nGom Jødrelsude 09 boroga, \"",
+      "cer": 0.5454545454545454,
+      "wer": 0.96875,
+      "inference_status": "success",
+      "image_sha256": "b756682e6e14e23b0a969e85cd583c5b7a6fbdd7e39e7d8e5ec7fef54380ed54",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 17,
+        "lang": "da",
+        "source_row": 17
+      }
+    },
+    {
+      "name": "modern-danish-724822-170",
+      "reference": "Blandt dem, der kun har gennemført\nfolkeskolen, er det ni ud af ti, der\nmodtager hjælp af en eller anden slags.",
+      "prediction": "Bl nd clem, der KVM hal gerMemført Cole sKølen\ner det ni vd af ti der Modtager hjælp at\n\non eller unden Slags",
+      "cer": 0.21621621621621623,
+      "wer": 0.7142857142857143,
+      "inference_status": "success",
+      "image_sha256": "e2f00f8e2a5f0e75bdcdcc480249627b42e6d86364138027821306a2bd2917a7",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 170,
+        "lang": "da",
+        "source_row": 170
+      }
+    },
+    {
+      "name": "modern-danish-724822-173",
+      "reference": "Ikke at vi har fået dem, men at de\nlidt\" afsindige \"ikke er med mere.\nJeg tænker på for eksempel Henning\nDons, John Winther og Mikael Kold.\"\nHvad havde de, som nu savnes?",
+      "prediction": "Tkke at vi har tået dem, men æde\nlidt\" afsindige\" (Kke em med mere,\nJeg tanker på tor eksempel Henning\n\ntons John Winthef og Mikeal KOL\nhavde de, Som nu fan er?",
+      "cer": 0.19411764705882353,
+      "wer": 0.5454545454545454,
+      "inference_status": "success",
+      "image_sha256": "cf363d2a6c98e8445200d13e59051ab56bc5b7af4f1fb8e37e8c85dd05173333",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 173,
+        "lang": "da",
+        "source_row": 173
+      }
+    },
+    {
+      "name": "modern-danish-724822-179",
+      "reference": "Poul og Connie Thomsen, lærer og biblioteksassistent\ni en lille by i Vendsyssel, blev ikke\nsvigtet, selv om Danmarks Radio i TV-udsendelsen\nfik seerne til at tro, at Poul Thomsen\nkunne være morder.",
+      "prediction": "Poi SN Commit Ihonmsen, lever og bibli oyelsassisler\n] en kil by ) VenåsysseN, blev ile\n\nSvuigvet sv om DanmayleS Radio i TV-UÅåsenåelse\nAu Seesng Å4N av rs, så FS) Thowmsen\n\nlunne Nye moder.",
+      "cer": 0.3299492385786802,
+      "wer": 0.8181818181818182,
+      "inference_status": "success",
+      "image_sha256": "959ff00acc0b04477aea8c9f2613f6db2f869451600585f5d34dcc099ca23211",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 179,
+        "lang": "da",
+        "source_row": 179
+      }
+    },
+    {
+      "name": "modern-danish-724822-185",
+      "reference": "Han kalder Unibanks planer \"mere ekspansive\"\nend Den Danske Banks. Denne betegnes\ntil gengæld som \"en gammeldags, forsigtig\nbank, der ikke vil føre sig frem.\"",
+      "prediction": "Hau kd Unibank plirer More ekspøuvri ve \"\n3d Den Dame Bamts. Denne Detesnes\nul gen gæld Som \"en gammeldps, forsi gf]",
+      "cer": 0.43037974683544306,
+      "wer": 1.0,
+      "inference_status": "success",
+      "image_sha256": "6dae3cb44db12cb1098438d107179bacf753dbc9c439e6aa91d4b3ebf40e21e7",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 185,
+        "lang": "da",
+        "source_row": 185
+      }
+    },
+    {
+      "name": "modern-danish-724822-186",
+      "reference": "Og det er fuldstændig uden sentimentalitet\n(han har slet ikke alderen til at være\nsentimental) Lars Højer fortæller om\nsin fodboldbarndom. Der er såmænd bare\ntale om en ganske almindelig hverdagshistorie.",
+      "prediction": "Cd JEr ER FuDSTÆnde GV SENT YDE TEF\nF Bar Ba EF ÅR HUDERE 4 FiL AF VE\n\nSEN TI LEN Te PL) F Pe Hø\n\n| TLR Ps ILLER. of,\nrn Fe Bor Bender,\n\nder 2n SP ENJ rer\n7 GA CA AN ENS FE AULINDEL PE på Sj",
+      "cer": 0.8088235294117647,
+      "wer": 1.6129032258064515,
+      "inference_status": "success",
+      "image_sha256": "3b6aa39b8e755d073d9ecea36fea6353c4fe7e1e2d229d614633ddbdc44f34b7",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 186,
+        "lang": "da",
+        "source_row": 186
+      }
+    },
+    {
+      "name": "modern-danish-724822-187",
+      "reference": "Ingen ved bedre end en radiorådsforkvinde,\nhvordan man trykker på de rigtige knapper,\nnår kabalen skal gå op.",
+      "prediction": "em raduoråds forlene\nÅ\n\n2\n\nbelle\n\nUA\n\nLyn\n\npå dx Sha, enge,\nøvdøm huld\n\nHaba\nWav",
+      "cer": 0.7064220183486238,
+      "wer": 0.9444444444444444,
+      "inference_status": "success",
+      "image_sha256": "fc59208a8946b7e40aa261455cc568cb9960a56320983b4b5f2cc69eb5c5b22f",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 187,
+        "lang": "da",
+        "source_row": 187
+      }
+    },
+    {
+      "name": "modern-danish-724822-188",
+      "reference": "Den gamle var ikke til at stoppe kæften\npå. — Din mor lærte jeg aldrig rigtig\nat kende, Kent, jeg tror hun var mørk\ni sit sind, men som sagt kendte jeg\nhende ikke videre godt.",
+      "prediction": "Den Femme ver SN HI ad stoppe kublen .\n\nPå — Dia mor ede js oddny nyt\noÅ Vend, He, eg tvef hm ver provk\nho D+ LL, Men som Sgt Mendhe je4",
+      "cer": 0.5314285714285715,
+      "wer": 0.8888888888888888,
+      "inference_status": "success",
+      "image_sha256": "0049f428c57e382936599d5ee265be66a993a824cd844d08bb35a2102cf16090",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 188,
+        "lang": "da",
+        "source_row": 188
+      }
+    },
+    {
+      "name": "modern-danish-724822-189",
+      "reference": "Det er jo ikke meningen, at man skal\nsætte ind på gyngerne, hvad man vinder\npå karrusellerne. Der er i 1992 afsat to kvardrat-\nmeter pr. barn. Og her har det ligesom med\nudregningen af husleje, vi tager det hele med",
+      "prediction": "på Mormslarne.. fler øA (1982 afsat so krorre/'—",
+      "cer": 0.8511627906976744,
+      "wer": 0.9512195121951219,
+      "inference_status": "success",
+      "image_sha256": "475a03cfeedc7be27017edf3c65bdc07f47c51a7f84aee1a779f4a1c828e2751",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 189,
+        "lang": "da",
+        "source_row": 189
+      }
+    },
+    {
+      "name": "modern-danish-724822-190",
+      "reference": "Team Barcelona er ikke noget for ham,\nmen han glæder sig over, at dansk boksning\ner på vej hastigt frem.",
+      "prediction": "Vu, Borcele en be uger f havs,\nmen Un glæder sg ver, ot os belswug\nec på vej hoscigt ren.",
+      "cer": 0.36538461538461536,
+      "wer": 0.8,
+      "inference_status": "success",
+      "image_sha256": "ae77734b62a40191e42d2579b6a2f618c17914227a9ab76cbc0752cfeafc69c5",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 190,
+        "lang": "da",
+        "source_row": 190
+      }
+    },
+    {
+      "name": "modern-danish-724822-192",
+      "reference": "Men det viser blot, hvor lidt der skal\ntil for at blive slået ud af kurs af\nmanglende koncentration.",
+      "prediction": "Men dst user blot, horldE dur skal\nHL for at bli slået od af ks af\nmanglandse leoncubrætHon",
+      "cer": 0.26,
+      "wer": 0.5789473684210527,
+      "inference_status": "success",
+      "image_sha256": "d73fe6706bf6551cd5d2a8668c541af69b5d436c12accfaa17a44e76bcd8d484",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 192,
+        "lang": "da",
+        "source_row": 192
+      }
+    },
+    {
+      "name": "modern-danish-724822-193",
+      "reference": "Crisplant-ledelsen, blandt andre administrerende\ndirektør Mogens Petersen, overtager\n10 procent af aktierne i Kosan Holding.\nTeknova-direktør Erik Thygesen tegner\n24, 5 procent af aktierne i sin egen\nvirksomhed, mens Unibank overtager\nresten, indtil der er fundet alternative\ninvestorer.",
+      "prediction": "Car\n\nCrisplaul ledelsen, blaudt aud admi sfeferd.\nArche Moe Hderser, overlæge\n\nka, 1adk] da ec fue det: allematir",
+      "cer": 0.7386759581881533,
+      "wer": 1.0,
+      "inference_status": "success",
+      "image_sha256": "855f843a7bfadb6ac74c615b2c63757c99a88b383fa6a55f1e027927e76e526a",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 193,
+        "lang": "da",
+        "source_row": 193
+      }
+    },
+    {
+      "name": "modern-danish-724822-196",
+      "reference": "Allerede efter ti kilometer blev vi\nstandset første gang, \"fortsætter Steen\nStruve:\" Politifolkene og militæret\nvar fuldstændig udtryksløse i ansigterne,\nda de nægtede at lade os køre videre\nmod den slovensk-kroatiske grænse.",
+      "prediction": "Alercåe efter 6% kilometer blev vi\nSkanmåse) forste gang, lots dkr OAcen\nSkruve :\" Polk fllcesne ma rvymili brevet\n\nvær fuldshendig — udkiyldese ansiglune,\når de nxgheds… at lade o5 hør ure\nmed Åen d oven slelrvosåisler grænse ,",
+      "cer": 0.36444444444444446,
+      "wer": 0.96875,
+      "inference_status": "success",
+      "image_sha256": "5ec4a00793bf7243fcfcf0371e0221305b31d8740f5186cdba6853df285b99f3",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 196,
+        "lang": "da",
+        "source_row": 196
+      }
+    },
+    {
+      "name": "modern-danish-724822-20",
+      "reference": "Lejer er langt hen ad vejen godt hjulpet\naf lejeloven, men ikke fuldt ud. Oftest\ner lejer ikke er opmærksom på, at der\ner grænser for, hvad parterne frit\nkan aftale.",
+      "prediction": "Ler tr hæu aft vejts go0l\n(byd mt tr od See\nfan, ål",
+      "cer": 0.793939393939394,
+      "wer": 1.0,
+      "inference_status": "success",
+      "image_sha256": "c4bc3c7492eab4ca1afd5f2c2a7f67729c7880b7aa10d1330cff58730ea6f038",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 20,
+        "lang": "da",
+        "source_row": 20
+      }
+    },
+    {
+      "name": "modern-danish-724822-201",
+      "reference": "Det kunne ikke lade sig gøre for ham\nat skubbe hende ud af tankerne som\nen tøjte.",
+      "prediction": "Der hue klre hade så gere [br hu\nak shvubbe hede vd af denne. Sv\n\nEA Ep) be.",
+      "cer": 0.4444444444444444,
+      "wer": 1.0,
+      "inference_status": "success",
+      "image_sha256": "8a30ce62fc1e2c36a0cece95946a2e3549da8a2d9d9c3bd30b17c7e7fcb35573",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 201,
+        "lang": "da",
+        "source_row": 201
+      }
+    },
+    {
+      "name": "modern-danish-724822-204",
+      "reference": "I hvert fald harmonerer mærket dårligt\npå et brev med ordlyden: PS! Jeg kommer\ntil Barbados om tre dage, tusind kys\n…",
+      "prediction": "I hvert fuld harmonerer mærket derliot\n\nTz Et brer med ordlyden PS! Jes konmer-\n\nUl Barbadis om tre dne, tusind kys\n\n- dd",
+      "cer": 0.17094017094017094,
+      "wer": 0.5909090909090909,
+      "inference_status": "success",
+      "image_sha256": "777ec8a8a4c7090a935a1478db258e870141221f4f977cb08b777a19c0b9ef11",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 204,
+        "lang": "da",
+        "source_row": 204
+      }
+    },
+    {
+      "name": "modern-danish-724822-209",
+      "reference": "Så snart bogen er modtaget på biblioteket\nsættes den i cirkulation.",
+      "prediction": "St gnu bogen er modtaget På b?51?5teket\n\nSales den i CPhy la ton.",
+      "cer": 0.3283582089552239,
+      "wer": 0.7272727272727273,
+      "inference_status": "success",
+      "image_sha256": "f6e2f7163ecade9c9d0f5feebbc17e081cb9dd4278b13c0afb3f302f93deb8ce",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 209,
+        "lang": "da",
+        "source_row": 209
+      }
+    },
+    {
+      "name": "modern-danish-724822-211",
+      "reference": "Nu skal der handles.",
+      "prediction": "Mu skal der handles.",
+      "cer": 0.05,
+      "wer": 0.25,
+      "inference_status": "success",
+      "image_sha256": "b250d90b0dfec665b6818bb7f2d5fedb00ff049cb3b6e2a9a4cccb7a29dd2bae",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 211,
+        "lang": "da",
+        "source_row": 211
+      }
+    },
+    {
+      "name": "modern-danish-724822-212",
+      "reference": "Leif Kjærgaard behøver en produktionstilladelse\ntil gensplejsede frø inden to år, ellers\nstopper den del af aktiviteten blandt\nde 30 ansatte på bioteknologisk laboratorium\npå den lollandske afdeling af Maribo\nFrø. I virkeligheden er al frøforædling\nmutation.",
+      "prediction": "Dej Ejargxard blver tr /radukfons th\nW/7A preytejrde inden ltr år, øllepes\n\nd Fo ons få hirtefrotogesk (afratomar\npå dkr Uøllandste afddn$” af Mardo-\nfrø. I vjrhel goder i al Jrøfrodlyy\n\n11lyt DA",
+      "cer": 0.5387596899224806,
+      "wer": 0.8918918918918919,
+      "inference_status": "success",
+      "image_sha256": "03ef670ca8024c9fa8fa27383ead4ea486b761584ae3dcb2610024b242115b7e",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 212,
+        "lang": "da",
+        "source_row": 212
+      }
+    },
+    {
+      "name": "modern-danish-724822-213",
+      "reference": "— Det er en af tjenerne, udbrød Bertil,\nda Bülow havde rullet Henriks afsjælede\nlegeme om på ryggen. Hans øjne var\nvidt åbne, og ansigtet frosset i et\nforpint udtryk og farvet uhyggeligt\nblåviolet. — Han er død.",
+      "prediction": "— Det er en af Gename Udbrud Bert,\nda Bålow Uavde rullet Heuriks af fæ ledo\nlegme om på rygseu.…. Han Oue var\n\ndt Kobe , og ansigtet Gresset c et\nforpint udbyke og farvet ulgggeuge\nblæviol. — Han er død.",
+      "cer": 0.21800947867298578,
+      "wer": 0.5526315789473685,
+      "inference_status": "success",
+      "image_sha256": "9d9976c44618a6b26e28ef908c69f888f530e6eb716374626b5bb9c7d06656a2",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 213,
+        "lang": "da",
+        "source_row": 213
+      }
+    },
+    {
+      "name": "modern-danish-724822-214",
+      "reference": "— Har hun altid været stum? — Vi kan\nsnakke om det senere, sagde Daniel,\nog hans stemme lød direkte arrig nu.\n— Gå ud i køkkenet og hjælp Beate.",
+      "prediction": "- Har, hu altid, været stum 2 Vi kam\nsmakke om/ Let Senere, sagde Daniel\nGo Hans stunmirme/ Født AAHMTE ryg Mw.\n- GA ud i køkkenet sg bjælp Beate”",
+      "cer": 0.2708333333333333,
+      "wer": 0.8,
+      "inference_status": "success",
+      "image_sha256": "3ebe211e7b275bba65395f2ab82deb517182b9db93470a7a29c1d49910b977c5",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 214,
+        "lang": "da",
+        "source_row": 214
+      }
+    },
+    {
+      "name": "modern-danish-724822-221",
+      "reference": "Mandag den 13. juli: Dagen starter\nmed byrundtur i Bangkok. Første stop\npå turen bliver den danske ambassade,\nder ligger i et prægtigt gammelt anlæg\nfra århundredeskiftet.",
+      "prediction": "Nonda, dm 13.jukt D Stork\npå hirse liver dus dome omPasade,",
+      "cer": 0.7602339181286549,
+      "wer": 0.9629629629629629,
+      "inference_status": "success",
+      "image_sha256": "e00fb287b8cdab40a3bed392c9d477ebcab8da8b8600be52a7b1b35ff8226064",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 221,
+        "lang": "da",
+        "source_row": 221
+      }
+    },
+    {
+      "name": "modern-danish-724822-222",
+      "reference": "— Kris er en meget seriøs racerkører,\nhvor sejrsviljen ligger utroligt dybt\n— han er en type, der vil vinde. En\nuvurderlig egenskab for en racerkører.",
+      "prediction": "— KN5 en mæ ses racer,\nhor afesoil jen GI uuudvolot WT\n\n— han & cm Kpe, atv oil onde. EN\nVV derv Ejnskab Her en racesløw",
+      "cer": 0.47333333333333333,
+      "wer": 0.8846153846153846,
+      "inference_status": "success",
+      "image_sha256": "73b41722df22aef27f819dbfa04dce9cdfec119bec7f0b0207021c97b8fb71da",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 222,
+        "lang": "da",
+        "source_row": 222
+      }
+    },
+    {
+      "name": "modern-danish-724822-25",
+      "reference": "Store frugter hang i stærke gule og\nrøde farver, i det mandshøje græs kunne\nhan skimte blå blomster. - Ved gud,\ndet er den smukkeste grund jeg har\nset.",
+      "prediction": "Syose Frugt hang i Stræde gt o9\nYøde Cox ve, 1 ås mandshøt ge umma\nhan Simk 2 blomst. - Ved gud,\n\nMå e< den smukkeste Grund 35 hæc\n\nSel.",
+      "cer": 0.3509933774834437,
+      "wer": 0.7586206896551724,
+      "inference_status": "success",
+      "image_sha256": "bf8ed8c121067b1e604b69616a65a8df71fea203dba6d426b9fa1a5035198a83",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 25,
+        "lang": "da",
+        "source_row": 25
+      }
+    },
+    {
+      "name": "modern-danish-724822-26",
+      "reference": "Til Leila, der har efternavnet Jensen,\nkan fyrene efter et show godt finde\npå at sige: Det er bare fedt! Derhjemme\npå telefonsvareren kan hun omvendt\nblive mødt med bemærkningen: Dit perverse\nsvin!",
+      "prediction": "TJ heutu he fn\nFår frosden\npå dn Gb pa SETT\n\narm I 520.",
+      "cer": 0.8426395939086294,
+      "wer": 0.9696969696969697,
+      "inference_status": "success",
+      "image_sha256": "86e936d579f099a28ccb7ebf078459022cbdde3c3bed18a3d71f1cb2d54947ef",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 26,
+        "lang": "da",
+        "source_row": 26
+      }
+    },
+    {
+      "name": "modern-danish-724822-27",
+      "reference": "Men trods tilskuddet fra EF bliver\ndet ikke nogen helt billig tur. EF\nbetaler 75 pct. af udgifterne til rejse\nog ophold. Hver deltager skal selv\nop med 1500 kr.. Hertil kommer lommepenge\nog tabt arbejdsfortjeneste.",
+      "prediction": "Men tros tiduddet fie EF bliver\nAk Uke nogen hl billig dur. EF\n\nbetaler fS på. at vågifteæne + veje\n\nog ogha å.  blve« delta ger SJ Sav\n\nOp med 1500 kr... HedÅ kommer  lommegenss\n3 tabt arbedstortjen este.",
+      "cer": 0.2616822429906542,
+      "wer": 0.75,
+      "inference_status": "success",
+      "image_sha256": "dcd16a17f50b051b200cd0580a967d69d4f7fca8c2a840466f73ca81488eb50f",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 27,
+        "lang": "da",
+        "source_row": 27
+      }
+    },
+    {
+      "name": "modern-danish-724822-28",
+      "reference": "Og det håber vi så på, for vi vil jo\nså gerne have et, helst to børn. Og\nhelst snart. Bent og Kitt Christiansen\nkigger på hinanden. Dybt og intenst.",
+      "prediction": "Oy det hsber vi så på, or vi vil J\nSå gene hove et, mr børu. Og\nhelse omre. Den eg Kiw Crisiovsen\nKigger på hiusuden, Ve og iubenst.",
+      "cer": 0.28378378378378377,
+      "wer": 0.6666666666666666,
+      "inference_status": "success",
+      "image_sha256": "1bf93798494639a68eaaf89c60e5dcbc96db5fcd233cec67d82093220a0fb561",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 28,
+        "lang": "da",
+        "source_row": 28
+      }
+    },
+    {
+      "name": "modern-danish-724822-31",
+      "reference": "Fjerde skifte, ottende bakke …",
+      "prediction": "",
+      "cer": 1.0,
+      "wer": 1.0,
+      "inference_status": "success",
+      "image_sha256": "0fdebf46a41fcc0fe7e15749efc888a9d062e9ea81cd8dd29b4f2a2dd0aad77a",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 31,
+        "lang": "da",
+        "source_row": 31
+      }
+    },
+    {
+      "name": "modern-danish-724822-33",
+      "reference": "Enten for at blive en del af Danske\nSkønlitterære Forfattere (DSF), eller\nfor at stå frit. Forud var gået vilde\nstridigheder om dels bibliotekspengenes\nfordeling mellem forskellige typer\nforfattere, dels intern uenighed om\nforeningens struktur.",
+      "prediction": ". frdsli (DF), dk\n\nVD Ford rem ib vi\nhahed,… om dels bllestdsgv ”\n\nforleg van rel hje\n\nvA",
+      "cer": 0.7540983606557377,
+      "wer": 0.9428571428571428,
+      "inference_status": "success",
+      "image_sha256": "58c34ce61cc7ab4af7f166c895d75ffebbfa11d52d289942c076e503fbfed25e",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 33,
+        "lang": "da",
+        "source_row": 33
+      }
+    },
+    {
+      "name": "modern-danish-724822-35",
+      "reference": "ENTEN: En gang gammeldags ævl, hvilende\npå moralen fra dronning Victorias tid,\nhvor kvinder var kvinder og tog sig\naf hus, mand og børn.",
+      "prediction": "ENTEN: En gng ommedags xvl, hvilende\nFå masten faa — Dronnia Vichosias Vid\nhvo hvindts var luvinker sg Jog Sig\n\naf hus, mand og bern.",
+      "cer": 0.22794117647058823,
+      "wer": 0.7083333333333334,
+      "inference_status": "success",
+      "image_sha256": "4a33460c87da91ca1afacf0042d078d5f1aaa36e05266006d637ba8983269ff2",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 35,
+        "lang": "da",
+        "source_row": 35
+      }
+    },
+    {
+      "name": "modern-danish-724822-36",
+      "reference": "Den officielle forklaring på nedprioriteringen\naf de tamilske familiesammenføringssager\n— den såkaldt falske melodi — var netop\nressourcemangel i ministeriet.",
+      "prediction": "Jen officielle forklarin q st fetvdee\n\nåt de tam ar he fr ON rss\n— den såkaldt Følske mel pp od hetop\n\nTessoux CE MANY i WS len",
+      "cer": 0.4936708860759494,
+      "wer": 1.1,
+      "inference_status": "success",
+      "image_sha256": "0afa010db899702a258a2370688bb77e4768dce4aa27dbdf15a1033261e2d592",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 36,
+        "lang": "da",
+        "source_row": 36
+      }
+    },
+    {
+      "name": "modern-danish-724822-38",
+      "reference": "Det obligatoriske pandebånd syntes\numiddelbart at være hans eneste synlige,\negocentriske træk og alibi for at stå\nder.",
+      "prediction": "Det OW gatoriske ponoebånd Syntes\nUmiddelbart pt vare hans eneste Synlige\n,\n\neyocentnske trrek- % ab hot stk\n\ner.",
+      "cer": 0.2457627118644068,
+      "wer": 0.8888888888888888,
+      "inference_status": "success",
+      "image_sha256": "4673a8284845de8a64f2e5b1cff22f7fd8c710786fe972501c674850fd842ce0",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 38,
+        "lang": "da",
+        "source_row": 38
+      }
+    },
+    {
+      "name": "modern-danish-724822-40",
+      "reference": "1000-1200 — den tid hvor runeskriften\nafløstes af det latinske alfabet.",
+      "prediction": "pr",
+      "cer": 0.9859154929577465,
+      "wer": 1.0,
+      "inference_status": "success",
+      "image_sha256": "cf9d81639a793e358f9fa4a5c7a60ee9a93d1909e0dae999f0d10141d95ca980",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 40,
+        "lang": "da",
+        "source_row": 40
+      }
+    },
+    {
+      "name": "modern-danish-724822-41",
+      "reference": "Hun hviskede det. Var der en skjult\nbesked i de ord? Et \"trods alt\".",
+      "prediction": "Hun hviskede dut. Var ole <m skt\nbesked i de orå? EF VAvods alf\".",
+      "cer": 0.22058823529411764,
+      "wer": 0.5714285714285714,
+      "inference_status": "success",
+      "image_sha256": "34efeeb6fc6572488b19bd6761deefe0da4f096ea472f64f05761b6958254017",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 41,
+        "lang": "da",
+        "source_row": 41
+      }
+    },
+    {
+      "name": "modern-danish-724822-45",
+      "reference": "Min kunst lader jeg ikke ligge, jeg\nville gøre mig selv evige bebrejdelser\".\nHun blev hurtigt klar over, at hendes\nnervøsitet ikke var ubegrundet.",
+      "prediction": "Mis kunst lader 14 re hage, Jo\nville gøe åt selv evige bebæjdedser ,\nHu be hu rigt Var over, ut herdes\n\nVENVØSitet he. va vbegrvudet.",
+      "cer": 0.3082191780821918,
+      "wer": 0.8333333333333334,
+      "inference_status": "success",
+      "image_sha256": "15fb8db90e945d6d76ee8ab2fb225d58e3cda3f207132ab963e13ce1594f40cb",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 45,
+        "lang": "da",
+        "source_row": 45
+      }
+    },
+    {
+      "name": "modern-danish-724822-5",
+      "reference": "Resten går til folk, der holder af\nat være anderledes.",
+      "prediction": "Aeskan går H ham, der hade St\n& vere mndeledes",
+      "cer": 0.3888888888888889,
+      "wer": 0.8,
+      "inference_status": "success",
+      "image_sha256": "decb6cf7fe56dd15c2c434685eda565bb408dafef5b88696a7152e86bb0748aa",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 5,
+        "lang": "da",
+        "source_row": 5
+      }
+    },
+    {
+      "name": "modern-danish-724822-51",
+      "reference": "Fordi de er overvægtige. Eller slet og ret\ntykke og fede i mere eller mindre grad,\nsom en enkelt udtrykker det.",
+      "prediction": "",
+      "cer": 1.0,
+      "wer": 1.0,
+      "inference_status": "success",
+      "image_sha256": "4546ba7a7e8812b04b75d87dcee71019a21cd32ef279769a0d8f8634f2cc0253",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 51,
+        "lang": "da",
+        "source_row": 51
+      }
+    },
+    {
+      "name": "modern-danish-724822-52",
+      "reference": "Som følge af Den Kolde Krigs afslutning\nog mange soldaters hjemkomst fra Europa\nafskediges der nu også kraftigt i de militære\nrækker, og garnisonsbyens betydning som\nhovedmotor for områdets økonomi vil aftage\nmeget voldsomt. Sejr i Texas afgørende",
+      "prediction": "Som File ge Kilde Krs dfelorvine\n\nog mige sødkters hjenhosk dra Europa\n\"Jårelle der uv også po de uulitære\nFænNer, og Jarubouslbyes be ute SoOw\nhovedurctor Lr mredets pe il aftage\nvinget voldsoug. Seir i Jøkos afgørende",
+      "cer": 0.3805668016194332,
+      "wer": 0.7631578947368421,
+      "inference_status": "success",
+      "image_sha256": "2c7953b67970e05bde5bae9d054f8919d86cd846a947f0b889b4370c4d69a992",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 52,
+        "lang": "da",
+        "source_row": 52
+      }
+    },
+    {
+      "name": "modern-danish-724822-53",
+      "reference": "Talen forløb forbløffende godt, syntes\nJesus selv. Alle klappede og ville\nskåle med ham.",
+      "prediction": "Taler Jbdøb doddøferde dk, tes\nTesus zl, Ale Keppede ge ville\nskåle med pus.",
+      "cer": 0.3522727272727273,
+      "wer": 0.7857142857142857,
+      "inference_status": "success",
+      "image_sha256": "a409c8dce792af844e3e9fcd8e42b099077f072ef99e7b284517cc48b0ddbbf9",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 53,
+        "lang": "da",
+        "source_row": 53
+      }
+    },
+    {
+      "name": "modern-danish-724822-54",
+      "reference": "Et af hans hjertebørn var Dansk Skibsadoption,\nhvor han gennem farverig og omhyggelig brevveksling\nmed skoleklasser, skibsbesøg og besøg på\nadoptivskolerne viderebragte forståelsen\nfor dansk skibsfart blandt skoleelever og\nskolefolk. Bechs egen adoptivskole var Birkemosesk\ni Korsør.",
+      "prediction": "Et af hans — hjertebørn var Dansk Skbsadoptun,\nhvor han gennem farverig og omhygele brevveksline\nmed, Skøleklasser, Skibsbedøg 0% besøg på\nadophvskølerne videre bragt forskilsen\n\nfor dansk Skbsfert blandt — skoleelever 29\nSøle følk. Bechs em — adogtiv skole Ar Firkerosesk\n\ni Korsør.",
+      "cer": 0.15901060070671377,
+      "wer": 0.6216216216216216,
+      "inference_status": "success",
+      "image_sha256": "2bc43dc02da0e56e7b30a28cab5f2e089d1d19163f273aa951f3a202eaffa70e",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 54,
+        "lang": "da",
+        "source_row": 54
+      }
+    },
+    {
+      "name": "modern-danish-724822-55",
+      "reference": "Menneskenes børn er nu engang såre forskellige,\nog den boglige trang, (som Beinov er besjæl\naf), er i dag ikke så almindelig, som f. eks.\nfor 20 år siden",
+      "prediction": "! . Bl af",
+      "cer": 0.954248366013072,
+      "wer": 1.0,
+      "inference_status": "success",
+      "image_sha256": "ddb222db5c7dd2eb5d0e3575db53d39f3d4c7dd32c4fbcc96af3829613115256",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 55,
+        "lang": "da",
+        "source_row": 55
+      }
+    },
+    {
+      "name": "modern-danish-724822-56",
+      "reference": "Det er ikke nok for Den Danske Bank.\nMen det er det for Unibank. \"Vi\nskal fortsat som planlagt have\nreduceret medarbejdertallet med\n600 til 1200 i indeværende år.",
+      "prediction": "b/e4 Mm AMU nur Av Dem Glemt (nt",
+      "cer": 0.8888888888888888,
+      "wer": 1.0,
+      "inference_status": "success",
+      "image_sha256": "b52908ffefd6d5397ac157770d850ef768ae4c6478560200444394e548fadb3e",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 56,
+        "lang": "da",
+        "source_row": 56
+      }
+    },
+    {
+      "name": "modern-danish-724822-59",
+      "reference": "Tiderne afgør sammensætningerne.",
+      "prediction": "Tjaerhe WMJØF SKmEhsethin gerne",
+      "cer": 0.53125,
+      "wer": 1.3333333333333333,
+      "inference_status": "success",
+      "image_sha256": "c471b23af20a1a71968ad3c353becbfdb88ede6530c916ab12107210c765677c",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 59,
+        "lang": "da",
+        "source_row": 59
+      }
+    },
+    {
+      "name": "modern-danish-724822-6",
+      "reference": "Mødet tæller udenrigsministrene fra\nde ti lande, som har det tilfælles,\nat de har større eller mindre kyststrækninger\ntil Østersøen.",
+      "prediction": "MØDE; JU (ER VDRVNSMINKINSKE Fr\n\nOR 7! CAME, Som Han DET TILFÆLLES,\nATDB HAK Gøre peRA MINDRE IAYSYÆKNIVORE\nTI£ ØSTRASØEN,",
+      "cer": 0.7803030303030303,
+      "wer": 1.0,
+      "inference_status": "success",
+      "image_sha256": "80ff3c9b19927396ac8a2b3039dc8903d2dd6cba5949ed599f0a26eee88294e5",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 6,
+        "lang": "da",
+        "source_row": 6
+      }
+    },
+    {
+      "name": "modern-danish-724822-60",
+      "reference": "To store solfangere ved kollegiets\nindgang skal levere varmt brugsvand\ntil beboerne, ligesom solen gennem\net glastag opvarmer et langt fælles\nspise- og opholdsrum. Byggeriet er\ntegnet af Arne Kjærs Tegnestue, Aalborg.\n(RB)",
+      "prediction": "TD Skne So Hrungere Wed kollegrett\nInolean Fhal levere Vant bupvand\n4 bekome | USM Soleu fparmæne,\ner Glartuy Opramer ef lange fæller\nSpise - Gå oholdgvn . By gere tg tr\nvr af Amme kjær Tegnashug  Aabber\nKB",
+      "cer": 0.42792792792792794,
+      "wer": 1.121212121212121,
+      "inference_status": "success",
+      "image_sha256": "a3fbe2c1bbedc9839a79744d981f5fbba7053aeb0e8c260c37f99837f7fdc741",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 60,
+        "lang": "da",
+        "source_row": 60
+      }
+    },
+    {
+      "name": "modern-danish-724822-61",
+      "reference": "— Ja, jeg kan garantere dig for, at\nden var på bristepunktet. Jeg nåede\nlige akkurat at få den ind i munden\npå hende.",
+      "prediction": "—Ja,15 kon Gøwantoe de dov, af\ndem ver på pi pultet. Jeg hæs\nge. oberet ale fm vd morder",
+      "cer": 0.5299145299145299,
+      "wer": 0.9583333333333334,
+      "inference_status": "success",
+      "image_sha256": "139b8ad7e383b6a634a0878a8b1a4c644aa47c2bdf52741b60d3838ffeb0ff42",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 61,
+        "lang": "da",
+        "source_row": 61
+      }
+    },
+    {
+      "name": "modern-danish-724822-65",
+      "reference": "JACOB ASBÆK er ugens glade mand. Her\nmed sine sønner, PILOU, 10 år, MARTIN,\n17 år, og THOMAS, 19 år.",
+      "prediction": "med me Søuier Pilo\n\no, (0 oo, Marta,\n|",
+      "cer": 0.8,
+      "wer": 0.95,
+      "inference_status": "success",
+      "image_sha256": "5e1a46224ce0f5c45e174ed633f7786aacb99c22ebb76f131cf615bf79a42759",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 65,
+        "lang": "da",
+        "source_row": 65
+      }
+    },
+    {
+      "name": "modern-danish-724822-66",
+      "reference": "Den amerikanske avis International\nHerald Tribune skrev i går, at der\nkan ventes en beslutning herom på et\nNATO-udenrigsministermøde i Oslo i\njuni.",
+      "prediction": "Den amonkomske avis Tulormøton ek\nHørzld Tri buns Skevi cen ak dur\nkan ventr em beslubmva hoørvn pet\n\nNATO — udeumssuitsermæde i Oslo (\n| Yum |",
+      "cer": 0.41496598639455784,
+      "wer": 0.9565217391304348,
+      "inference_status": "success",
+      "image_sha256": "9213bc1ce27c796a26bd39e80ce2d9f0259a219df827dd8c639878346bc6d23b",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 66,
+        "lang": "da",
+        "source_row": 66
+      }
+    },
+    {
+      "name": "modern-danish-724822-69",
+      "reference": "Hvad det sidstnævnte angår, så vil\njeg rette en særlig tak til NN14 og\nNN10: Jeres præstationer har virkelig\nværet i særklasse!",
+      "prediction": "Hvad VA sidsfnæsné anja, Så od\nis pl su/ sæd kl ÅL! NWY 3\n\nMW: fr ræs\n7 sol r!",
+      "cer": 0.6535433070866141,
+      "wer": 0.9545454545454546,
+      "inference_status": "success",
+      "image_sha256": "5c4c8374b08a53d9051fe31f2d53ea3d190dacba4cc482b6a402dbe2fcf45031",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 69,
+        "lang": "da",
+        "source_row": 69
+      }
+    },
+    {
+      "name": "modern-danish-724822-7",
+      "reference": "En historiker, der falder over et arkivskab\nmed hidtil oversete kildeskrifter,\nkan skrive en sandfærdig historie om,\nhvad der skete; men alt vil få farve\naf hans egne tanker.",
+      "prediction": "fn historwer der Lilær Over ek. afKWSKSD\nMed mdk overseke vilde surfter,\nLan Surve en sand færdig histore om,\nWwad der skete; Men Sk vi €8 farve\n\naf hans er bd tankes.",
+      "cer": 0.28735632183908044,
+      "wer": 0.8275862068965517,
+      "inference_status": "success",
+      "image_sha256": "89173b0e5ab9012d8bfb393cf8626104dfa98573c1f1d69c0ef3a62d387f7af6",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 7,
+        "lang": "da",
+        "source_row": 7
+      }
+    },
+    {
+      "name": "modern-danish-724822-71",
+      "reference": "Fra nej til ja",
+      "prediction": "fra ne, 8l ja",
+      "cer": 0.2857142857142857,
+      "wer": 0.75,
+      "inference_status": "success",
+      "image_sha256": "6474e70af4fa070b0e23f011f0da14b890ff93e216e8699ea4d63559ca744ed0",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 71,
+        "lang": "da",
+        "source_row": 71
+      }
+    },
+    {
+      "name": "modern-danish-724822-74",
+      "reference": "LV \"glemmer\" ganske enkelt det stærkt\nregulerede og subsidierede lejeboligmarked.\nI Danmark er prisen på over 90 pct.\naf udlejningsboligerne reguleret i\nform af maksimalpriser.",
+      "prediction": "LV \"glemmer\" gansic«. enlcelt Det stærke\nMt Ulste 0% Sbyørcor lechslig Marieedt.\n| Danmarie er pnsen på our AO pct.\n\nW udlejnnssboligene reguleret |\n\nform af Meusi Mal prist.",
+      "cer": 0.3409090909090909,
+      "wer": 0.84,
+      "inference_status": "success",
+      "image_sha256": "1842daa5f2b739d157f416de4421e8663efbc9e14ece19ee49207323a28e67c1",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 74,
+        "lang": "da",
+        "source_row": 74
+      }
+    },
+    {
+      "name": "modern-danish-724822-77",
+      "reference": "At hendes mor lå på intensivafdelingen\nmed et hjertetilfælde, fordi hun havde\nhaft et ophidset skænderi med en fiskehandler.",
+      "prediction": "A+ hendes mr 2 på (In kniv orfole Ugen\nmed et hjerk.klfalde fordi huu onde\nhaft et oplidset  skauden med en fiske handler",
+      "cer": 0.27419354838709675,
+      "wer": 0.7368421052631579,
+      "inference_status": "success",
+      "image_sha256": "42244deff27ccb09aca0d7996f29d283b3b83edb415d318f6f3ceff513276b5f",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 77,
+        "lang": "da",
+        "source_row": 77
+      }
+    },
+    {
+      "name": "modern-danish-724822-78",
+      "reference": "Begrebet er vildledende, da falkejagt\nforegår frit som i naturen og ikke\nen kamp som i romerske arenaer.",
+      "prediction": "Begrebet er ldledimole, da Jollen\n\nen ka",
+      "cer": 0.7019230769230769,
+      "wer": 0.7777777777777778,
+      "inference_status": "success",
+      "image_sha256": "879b0ee59ea11097ffb5d6a491a2f37682c13dea6ce534f511b5c2a7b15162e3",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 78,
+        "lang": "da",
+        "source_row": 78
+      }
+    },
+    {
+      "name": "modern-danish-724822-79",
+      "reference": "Lehder har to store lidenskaber: Beatles-musik\nog politik.",
+      "prediction": "eter fer Me pbere Ldenaheter : hut - mør\nulikt.\någ, /”",
+      "cer": 0.6724137931034483,
+      "wer": 1.5,
+      "inference_status": "success",
+      "image_sha256": "266d9035868035dc5b6556401aebc6ed7116611f6871c50f59e6288e3e6598f1",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 79,
+        "lang": "da",
+        "source_row": 79
+      }
+    },
+    {
+      "name": "modern-danish-724822-80",
+      "reference": "Pragtfuldt udsmykket er også skibets\nagterspejl og de nær dette liggende\ndele af skibssiderne.",
+      "prediction": "Tag lus Våsmytalter — ee også Rubers\n\naersget — Og gnuer de. kaopinde.\n\nJo af — SANSS me",
+      "cer": 0.6170212765957447,
+      "wer": 1.1428571428571428,
+      "inference_status": "success",
+      "image_sha256": "291c3651b42035e500abd89396aa1d03353ede392cd08091fb28fc38d49bc7bc",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 80,
+        "lang": "da",
+        "source_row": 80
+      }
+    },
+    {
+      "name": "modern-danish-724822-84",
+      "reference": "Dette vil samtidig kunne udvide antallet\naf UTB-praktikpladser og ATB-jobs,\nligesom de langtidsledige herved får\nmulighed for at kunne gå ind i egentlige\njobs i stedet for de traditionelle\nATB-jobs, der ofte bærer præg af rutineprægede\nopgaver.",
+      "prediction": "Detta vil famtidu kinne bdvdr Antaljel\nY VT praktipladie 20 ATA Jøbs, Å\n15850 m le bure 45 ledige her vo går\nim lig het for at konne GE ind i 4jenTlige\nføbs i Slidel fer dt tradic helle\n\nATB- jobs, det oftr borer prag af (eTnpæyt\n;.\nPG aver",
+      "cer": 0.36065573770491804,
+      "wer": 1.162162162162162,
+      "inference_status": "success",
+      "image_sha256": "c73423ec11be790a23770b3c8bc17df704817c02033c09c8b84a0669344e18b8",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 84,
+        "lang": "da",
+        "source_row": 84
+      }
+    },
+    {
+      "name": "modern-danish-724822-88",
+      "reference": "Kun Frigodan, producent af dybfrosne\ngrøntsager, trak sektorens regnskabsresultat\ni den forkerte retning som følge af\nsidste års fejlslagne ærtehøst i Danmark.\nIntet gennembrud for Nutrio",
+      "prediction": "så, Poder of sn\n| og brak Sekborene egSkabsres HA\n\nCorherte reb.\n\n& . øv Som kr e ol\n\n: \" års fejlsuyne ærehød | p\nh Gemem brul ES Nulrio\n\nonmerk",
+      "cer": 0.6042780748663101,
+      "wer": 1.1923076923076923,
+      "inference_status": "success",
+      "image_sha256": "3b403cdc8778d9a36cf4f1658594e72543e5d306dac055c5afcdbfc2d9bc37e9",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 88,
+        "lang": "da",
+        "source_row": 88
+      }
+    },
+    {
+      "name": "modern-danish-724822-9",
+      "reference": "På rastepladserne kommer mange tyske\nbilister hen og kikker, og det er helt\nsikkert, de lige skal slå med knoerne\npå forskærmene — og så nikker de:\"\nkvalitet, kvalitet. \" \"",
+      "prediction": "ed\n\nPR\n\nArotiked husk, 4så , \"",
+      "cer": 0.872093023255814,
+      "wer": 0.967741935483871,
+      "inference_status": "success",
+      "image_sha256": "fb57dbeca9ea7fa4744a1dc8c0f015a86e2b049441a3fd95956e5e072b3e7346",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 9,
+        "lang": "da",
+        "source_row": 9
+      }
+    },
+    {
+      "name": "modern-danish-724822-95",
+      "reference": "Men ser verden udenfor grå og håbløs\nud, kan man altid begynde med at pynte\npå sin egen verden og sit hjem. For\neksempel kan man male badeværelset\ni en skøn farve.",
+      "prediction": "Man su verden udMnfir Wi % Nobles\n\nud kon mon ar De Ude, Mæj a+ puste\npå si en vd 0 8 Hen, Fr\nsul lam mn Mie Moeeselset",
+      "cer": 0.50920245398773,
+      "wer": 0.96875,
+      "inference_status": "success",
+      "image_sha256": "b9cf806fcdfc36ae38bc294360d950618bdcfafc0430726041bf1204bcf9e2ac",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 95,
+        "lang": "da",
+        "source_row": 95
+      }
+    },
+    {
+      "name": "modern-danish-724822-96",
+      "reference": "De manglede ligesindede at tale med,\"\nmener cand. mag. i historie Carl Erik\nAndresen, arkivar ved Lokalhistorisk\nMuseum i Greve. Men unge samlede sig\nogså af andre grunde. Under anden verdenskrig\ngjaldt det den illegale modstandskamp.",
+      "prediction": "Ve wear Ugeoindsde oå au med,\"\nMmLiver Cand. man: | mskortt. Cort, Era\nAndrtæen, afliver ved Lowell dlovi Sl\nHuscum LL Greve. Menm unge some. 8!\nOgså af andre rv. Under avden verdlnsle 8\n9 FANdÅ dak elesn gate mo Skudkamp",
+      "cer": 0.4188034188034188,
+      "wer": 0.9444444444444444,
+      "inference_status": "success",
+      "image_sha256": "de4ad0b6fe1c9f295ac649cca4210635307ceb2be617b0f7768fcf13f0d81f23",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 96,
+        "lang": "da",
+        "source_row": 96
+      }
+    },
+    {
+      "name": "modern-danish-724822-97",
+      "reference": "Kunderne kommer væltende dernede fra.\nEndnu inden brummetonen er færdig med\nat angive, at nu er det altså nu, vælter,\nsnubler, løber, puffer, ivrer folk\nop ad trappen ved egen benkraft.",
+      "prediction": "Kouder uE kommer vølte.de knude la.\nEuduv inder brummetone er fred med\n+ an we af uv er der sfet UV, vælter,\nSwubler, løber, per NE (0%\n\nop ad troppe ved egen. bes kraft",
+      "cer": 0.32432432432432434,
+      "wer": 0.8064516129032258,
+      "inference_status": "success",
+      "image_sha256": "f3ca9ec26e21044e4273ff5ae9217c4f5dd594bae1bd2a679934923978cb4bb0",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 97,
+        "lang": "da",
+        "source_row": 97
+      }
+    },
+    {
+      "name": "modern-danish-724822-98",
+      "reference": "På Christiansborg savner hun opbakning\ntil en holdningsdiskussion om flygtninge.\nBlandt andet fra justitsminister Hans\nEngell. \"Justitsministeren går ikke\nengang ud og forsvarer den udlændingelov,\nhan selv står bag.",
+      "prediction": "Ps Christiansborg Sower hun opbakning\nHen holdningsdiskussion om i innge.\nEngell » ”utteriisbere. opr ikke\n\nEngang od 6 reverer den udlændtu el,\nhon selv rr . )",
+      "cer": 0.4046511627906977,
+      "wer": 0.7931034482758621,
+      "inference_status": "success",
+      "image_sha256": "52643641a1de858c4df0fb93a0e48dcbee339c74580b1bcf984354aaec97a47d",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 98,
+        "lang": "da",
+        "source_row": 98
+      }
+    },
+    {
+      "name": "modern-danish-724822-99",
+      "reference": "Nemlig, at mange ældre har skjulte\nlidelser, der indskrænker deres daglige\nfunktion.",
+      "prediction": "ulte\nNem l& 2a BF ø tlde har sljv\n\nforbitten,",
+      "cer": 0.75,
+      "wer": 1.0,
+      "inference_status": "success",
+      "image_sha256": "53ef0e26a724373983dc3922f12c43e0625a567f12facdbe64f114f0c34698ae",
+      "metadata": {
+        "source": "RA-Data-Science/modern-danish-handwriting",
+        "split": "train",
+        "doc_id": 724822,
+        "sequence": 99,
+        "lang": "da",
+        "source_row": 99
+      }
+    }
+  ]
+}
