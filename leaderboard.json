@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-10-02T09:07:56.354255+00:00",
+  "generated_at": "2026-11-04T21:34:50.616154+00:00",
   "run": {
-    "id": "mvp_20260917 + new_models_20260919 + mistral_20261001 + gpt61_sol_full_20261002",
-    "git_commit": "e47e83f4fc4555ca046684e3178576e5b340aa07, 19cb4597093fdebe339cfe66d40e0c68f8f23d35",
+    "id": "mvp_20260917 + new_models_20260919 + mistral_20261001 + gpt61_sol_full_20261002 + danish_fraktur_top5_20261104",
+    "git_commit": "e47e83f4fc4555ca046684e3178576e5b340aa07, 19cb4597093fdebe339cfe66d40e0c68f8f23d35, 4e0f28836389caa9014af38e5fda4b7a6f980bcb",
     "seed": 20260917,
     "targets": {
       "line-recognition": 1000,
@@ -12,17 +12,17 @@
     "metric_policy": "Corpus CER/WER fractions; lower is better and values may exceed 1. Failed attempts are empty predictions scored against all selected references and are not retried. Complete means every selected sample was attempted, not that every prediction succeeded. Text is NFC-normalized and whitespace-collapsed; case and punctuation are preserved. Page metrics do not score layout structure.",
     "counts": {
       "models": 22,
-      "datasets": 9,
-      "sample_sets": 11,
-      "jobs": 222,
-      "completed": 222,
+      "datasets": 10,
+      "sample_sets": 12,
+      "jobs": 227,
+      "completed": 227,
       "running": 0,
       "pending": 0,
       "failed": 0,
       "blocked": 0,
-      "successful_samples": 138979,
+      "successful_samples": 139079,
       "failed_samples": 1515,
-      "recorded_samples": 140494
+      "recorded_samples": 140594
     },
     "warnings": []
   },
@@ -454,6 +454,21 @@
         "source-train-split",
         "pdf-reference"
       ]
+    },
+    {
+      "id": "danish-fraktur",
+      "label": "Danish Fraktur books · pilot",
+      "language_codes": [
+        "da"
+      ],
+      "document_type": "printed",
+      "source_url": "https://github.com/V4ldeSalnikov/OCR-eval/tree/main/ocr_datasets/data/danish_fraktur",
+      "tasks": [
+        "page-transcription"
+      ],
+      "warnings": [
+        "draft-pilot"
+      ]
     }
   ],
   "sample_sets": [
@@ -588,6 +603,18 @@
       "sampling_method": "Seeded balanced pages across the 19 configured Norwegian PDFs",
       "manifest_sha256": "c5473b4c55cae1e6b6595088683aa7b4bb941b2f6a231864edc08417429757d2",
       "reference_type": "pdf_text"
+    },
+    {
+      "id": "page-transcription/danish-fraktur",
+      "dataset_id": "danish-fraktur",
+      "task": "page-transcription",
+      "selected_samples": 20,
+      "target_samples": 20,
+      "source_revision": "1.0.0-draft",
+      "split": "test",
+      "sampling_method": "All 20 pages in the frozen Danish Fraktur 1.0.0-draft manifest, original order",
+      "manifest_sha256": "2e951a866b3cc326d2fe6db71de7dc78271d686cba36684c1adc3d80f1079268",
+      "reference_type": "annotated_text"
     }
   ],
   "results": [
@@ -14043,6 +14070,553 @@
         "reasoning_tokens": 0
       },
       "public_report_url": "https://github.com/V4ldeSalnikov/resultsScandiOCReval/blob/main/reports/OpenAI--gpt-6.1-sol/page-transcription/oj4ocrmt-swedish.json"
+    },
+    {
+      "run_id": "danish_fraktur_top5_20261104",
+      "model_id": "Qwen/Qwen3.5-4B",
+      "sample_set_id": "page-transcription/danish-fraktur",
+      "status": "completed",
+      "completed_samples": 20,
+      "selected_samples": 20,
+      "target_samples": 20,
+      "successful_samples": 20,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.02243317275904411,
+        "wer": 0.10395068646679742
+      },
+      "batch_size": 1,
+      "started_at": "2026-11-04T17:42:59.509396+00:00",
+      "finished_at": "2026-11-04T17:48:34.675495+00:00",
+      "model_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+      "code_revision": "4e0f28836389caa9014af38e5fda4b7a6f980bcb",
+      "implementation_sha256": {
+        "models/model_registry.py": "4ebf18554c687dcb6b472afef84462abf4ae2574c06063f786624c908f93ffc4",
+        "models/model_interface.py": "fa4d3444c33f6c6fd645d4bbabecac86b4a9cc4e9a5caeac9ca0caf295b4d217",
+        "models/model_meta.py": "73b139e69d68231e7de96a4709ee476a0c9dec3d01c5f8131e365afb6e7b6f10",
+        "models/models_implementations/qwen3_5.py": "3613674187b8a32780047d8ee6129429e68246d2228ad74c1cd9b519760ee4cc",
+        "models/models_implementations/glm_ocr.py": "8c908fa159282839d276176f382e0ddc64f379b897a9b8e219570810344ed693",
+        "models/models_implementations/gemma4.py": "3b526edcdfadc272742e230f319ba044e248780081f87b0ba1f0f4fae8a8f897",
+        "models/models_implementations/qwen2_vl.py": "7d7493216d48c9b6decfbbf5534c25699b1be9fc390370b8ad1ada66e6d4d139",
+        "tasks/page_transcription.py": "4d36cc2eec18e29f49fb443c3c6f961c76bd1dc1bc7e6327de75cc9e67b3a76b",
+        "tasks/task_interface.py": "bdc907933da33a6919fbc312e4ec2ac99e96cc9bb5bb861257f02ba9911fab35",
+        "tasks/task_registry.py": "5845449c4c176343316bb8ddbd8ef981d7e01b7a625d669e10a5dddb135039f3",
+        "metrics/metrics.py": "43b3c5bbd4875ef39fe89101c71f17c7140c6a3c16093f2dee2724b120f264ad",
+        "reports/evaluation_report.py": "8ad80d6c08dc1131f9e7476f987ae4e3948390768c717ac26cf22ca67ef4ab2a",
+        "ocr_datasets/datasets/danish_fraktur.py": "eba304c2d370c716c9e116503c8e53925aebf2e728c0dc47f482e74e6fc19a7b",
+        "ocr_datasets/data/danish_fraktur/manifest.jsonl": "b27752b9d18ed2e61fe5d313fbe934754fd83ef31ea5a1635ffec6103ca36cdb",
+        "pyproject.toml": "237b8473f5acb77e1566eb7eaeb3ac328170051336d319cfdca3b873daa549ed",
+        "uv.lock": "bd1cf0e1dd6ad2e12cfc15ad199db382ffa54db5e8dac183c282ff7d0261f93b",
+        "runs/danish_fraktur_top5_20261104/run_benchmark.py": "519a8398df7f1218d380fad2dcc42c92d360380468040b4319e9a50227add9cb",
+        "runs/danish_fraktur_top5_20261104/runtime_guards.py": "df7c14c8a3ada8504187352ac79181bcb49588779c9a188e47b8e1374da06cb2",
+        "runs/danish_fraktur_top5_20261104/failure_policy.py": "dc0d2ae5934616ae9f5a257475d0ed6a18497a712e5089dcde379131e6a20a61",
+        "runs/danish_fraktur_top5_20261104/low_ram_loading.py": "8e69e822ffbc67c82844c805ab789469424ff0adda538fb32dbd4338c2cdcc17",
+        "runs/danish_fraktur_top5_20261104/models.json": "946d425671ffe425e51014017531d34b25084c2993db4664cfa089858121dda1"
+      },
+      "inference_settings": {
+        "model_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+        "dtype": "torch.bfloat16",
+        "attention_implementation": "sdpa",
+        "max_new_tokens": 4096,
+        "do_sample": false,
+        "chat_template_options": {
+          "enable_thinking": false
+        },
+        "prompt": "Transcribe all text on this page in natural reading order. Preserve line breaks. Return only the original text, without explanation or translation.",
+        "image_options": {
+          "size": {
+            "longest_edge": 2097152,
+            "shortest_edge": 65536
+          }
+        },
+        "image_processor": {
+          "size": {
+            "longest_edge": 16777216,
+            "shortest_edge": 65536
+          },
+          "patch_size": 16,
+          "temporal_patch_size": 2,
+          "merge_size": 2,
+          "image_mean": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "image_std": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "image_processor_type": "Qwen2VLImageProcessor",
+          "do_convert_rgb": true,
+          "do_resize": true,
+          "resample": 3,
+          "do_rescale": true,
+          "rescale_factor": 0.00392156862745098,
+          "do_normalize": true
+        },
+        "eos_token_id": [
+          248044,
+          248046
+        ],
+        "postprocessing": "none"
+      },
+      "runtime_guards": {
+        "generation_seconds": 180,
+        "stall_seconds": 300,
+        "min_available_ram_gib": 3,
+        "load_headroom_gib": 7,
+        "empty_cuda_cache_after_page": true,
+        "weight_loading": {
+          "safetensors_backend": "pread",
+          "async_loading": false
+        }
+      },
+      "failure_policy": {
+        "version": "empty_prediction_v1",
+        "failed_prediction": "",
+        "corpus_denominator": "all_selected_references",
+        "retry_failed_samples": false,
+        "completion": "all_selected_samples_have_an_attempt_record"
+      },
+      "gpu_memory": {
+        "device": "NVIDIA GeForce RTX 3090",
+        "total_gib": 24.0,
+        "torch_peak_allocated_gib": 9.059,
+        "torch_peak_reserved_gib": 9.15
+      },
+      "warnings": [
+        "draft-pilot"
+      ],
+      "public_report_url": "https://github.com/V4ldeSalnikov/resultsScandiOCReval/blob/main/reports/Qwen--Qwen3.5-4B/page-transcription/danish-fraktur.json"
+    },
+    {
+      "run_id": "danish_fraktur_top5_20261104",
+      "model_id": "zai-org/GLM-OCR",
+      "sample_set_id": "page-transcription/danish-fraktur",
+      "status": "completed",
+      "completed_samples": 20,
+      "selected_samples": 20,
+      "target_samples": 20,
+      "successful_samples": 20,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.06706337961651082,
+        "wer": 0.2841131969739423
+      },
+      "batch_size": 1,
+      "started_at": "2026-11-04T17:36:33.462041+00:00",
+      "finished_at": "2026-11-04T17:39:21.112928+00:00",
+      "model_revision": "2e85a62840ccac27daa451df36c736c4636b8628",
+      "code_revision": "4e0f28836389caa9014af38e5fda4b7a6f980bcb",
+      "implementation_sha256": {
+        "models/model_registry.py": "4ebf18554c687dcb6b472afef84462abf4ae2574c06063f786624c908f93ffc4",
+        "models/model_interface.py": "fa4d3444c33f6c6fd645d4bbabecac86b4a9cc4e9a5caeac9ca0caf295b4d217",
+        "models/model_meta.py": "73b139e69d68231e7de96a4709ee476a0c9dec3d01c5f8131e365afb6e7b6f10",
+        "models/models_implementations/qwen3_5.py": "3613674187b8a32780047d8ee6129429e68246d2228ad74c1cd9b519760ee4cc",
+        "models/models_implementations/glm_ocr.py": "8c908fa159282839d276176f382e0ddc64f379b897a9b8e219570810344ed693",
+        "models/models_implementations/gemma4.py": "3b526edcdfadc272742e230f319ba044e248780081f87b0ba1f0f4fae8a8f897",
+        "models/models_implementations/qwen2_vl.py": "7d7493216d48c9b6decfbbf5534c25699b1be9fc390370b8ad1ada66e6d4d139",
+        "tasks/page_transcription.py": "4d36cc2eec18e29f49fb443c3c6f961c76bd1dc1bc7e6327de75cc9e67b3a76b",
+        "tasks/task_interface.py": "bdc907933da33a6919fbc312e4ec2ac99e96cc9bb5bb861257f02ba9911fab35",
+        "tasks/task_registry.py": "5845449c4c176343316bb8ddbd8ef981d7e01b7a625d669e10a5dddb135039f3",
+        "metrics/metrics.py": "43b3c5bbd4875ef39fe89101c71f17c7140c6a3c16093f2dee2724b120f264ad",
+        "reports/evaluation_report.py": "8ad80d6c08dc1131f9e7476f987ae4e3948390768c717ac26cf22ca67ef4ab2a",
+        "ocr_datasets/datasets/danish_fraktur.py": "eba304c2d370c716c9e116503c8e53925aebf2e728c0dc47f482e74e6fc19a7b",
+        "ocr_datasets/data/danish_fraktur/manifest.jsonl": "b27752b9d18ed2e61fe5d313fbe934754fd83ef31ea5a1635ffec6103ca36cdb",
+        "pyproject.toml": "237b8473f5acb77e1566eb7eaeb3ac328170051336d319cfdca3b873daa549ed",
+        "uv.lock": "bd1cf0e1dd6ad2e12cfc15ad199db382ffa54db5e8dac183c282ff7d0261f93b",
+        "runs/danish_fraktur_top5_20261104/run_benchmark.py": "519a8398df7f1218d380fad2dcc42c92d360380468040b4319e9a50227add9cb",
+        "runs/danish_fraktur_top5_20261104/runtime_guards.py": "df7c14c8a3ada8504187352ac79181bcb49588779c9a188e47b8e1374da06cb2",
+        "runs/danish_fraktur_top5_20261104/failure_policy.py": "dc0d2ae5934616ae9f5a257475d0ed6a18497a712e5089dcde379131e6a20a61",
+        "runs/danish_fraktur_top5_20261104/low_ram_loading.py": "8e69e822ffbc67c82844c805ab789469424ff0adda538fb32dbd4338c2cdcc17",
+        "runs/danish_fraktur_top5_20261104/models.json": "946d425671ffe425e51014017531d34b25084c2993db4664cfa089858121dda1"
+      },
+      "inference_settings": {
+        "model_revision": "2e85a62840ccac27daa451df36c736c4636b8628",
+        "dtype": "torch.bfloat16",
+        "attention_implementation": "sdpa",
+        "max_new_tokens": 8192,
+        "do_sample": false,
+        "prompt": "Text Recognition:",
+        "image_processor": {
+          "do_convert_rgb": true,
+          "do_normalize": true,
+          "do_rescale": true,
+          "do_resize": true,
+          "image_mean": [
+            0.48145466,
+            0.4578275,
+            0.40821073
+          ],
+          "image_processor_type": "Glm46VImageProcessor",
+          "image_std": [
+            0.26862954,
+            0.26130258,
+            0.27577711
+          ],
+          "merge_size": 2,
+          "patch_size": 14,
+          "resample": 3,
+          "rescale_factor": 0.00392156862745098,
+          "size": {
+            "longest_edge": 9633792,
+            "shortest_edge": 12544
+          },
+          "temporal_patch_size": 2
+        },
+        "eos_token_id": [
+          59246,
+          59253
+        ],
+        "postprocessing": "none"
+      },
+      "runtime_guards": {
+        "generation_seconds": 180,
+        "stall_seconds": 300,
+        "min_available_ram_gib": 3,
+        "load_headroom_gib": 7,
+        "empty_cuda_cache_after_page": true,
+        "weight_loading": {
+          "safetensors_backend": "pread",
+          "async_loading": false
+        }
+      },
+      "failure_policy": {
+        "version": "empty_prediction_v1",
+        "failed_prediction": "",
+        "corpus_denominator": "all_selected_references",
+        "retry_failed_samples": false,
+        "completion": "all_selected_samples_have_an_attempt_record"
+      },
+      "gpu_memory": {
+        "device": "NVIDIA GeForce RTX 3090",
+        "total_gib": 24.0,
+        "torch_peak_allocated_gib": 2.813,
+        "torch_peak_reserved_gib": 3.055
+      },
+      "warnings": [
+        "draft-pilot"
+      ],
+      "public_report_url": "https://github.com/V4ldeSalnikov/resultsScandiOCReval/blob/main/reports/zai-org--GLM-OCR/page-transcription/danish-fraktur.json"
+    },
+    {
+      "run_id": "danish_fraktur_top5_20261104",
+      "model_id": "Qwen/Qwen3.5-2B",
+      "sample_set_id": "page-transcription/danish-fraktur",
+      "status": "completed",
+      "completed_samples": 20,
+      "selected_samples": 20,
+      "target_samples": 20,
+      "successful_samples": 20,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.02299990554453575,
+        "wer": 0.10647240123283833
+      },
+      "batch_size": 1,
+      "started_at": "2026-11-04T17:49:13.065331+00:00",
+      "finished_at": "2026-11-04T17:53:20.653359+00:00",
+      "model_revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+      "code_revision": "4e0f28836389caa9014af38e5fda4b7a6f980bcb",
+      "implementation_sha256": {
+        "models/model_registry.py": "4ebf18554c687dcb6b472afef84462abf4ae2574c06063f786624c908f93ffc4",
+        "models/model_interface.py": "fa4d3444c33f6c6fd645d4bbabecac86b4a9cc4e9a5caeac9ca0caf295b4d217",
+        "models/model_meta.py": "73b139e69d68231e7de96a4709ee476a0c9dec3d01c5f8131e365afb6e7b6f10",
+        "models/models_implementations/qwen3_5.py": "3613674187b8a32780047d8ee6129429e68246d2228ad74c1cd9b519760ee4cc",
+        "models/models_implementations/glm_ocr.py": "8c908fa159282839d276176f382e0ddc64f379b897a9b8e219570810344ed693",
+        "models/models_implementations/gemma4.py": "3b526edcdfadc272742e230f319ba044e248780081f87b0ba1f0f4fae8a8f897",
+        "models/models_implementations/qwen2_vl.py": "7d7493216d48c9b6decfbbf5534c25699b1be9fc390370b8ad1ada66e6d4d139",
+        "tasks/page_transcription.py": "4d36cc2eec18e29f49fb443c3c6f961c76bd1dc1bc7e6327de75cc9e67b3a76b",
+        "tasks/task_interface.py": "bdc907933da33a6919fbc312e4ec2ac99e96cc9bb5bb861257f02ba9911fab35",
+        "tasks/task_registry.py": "5845449c4c176343316bb8ddbd8ef981d7e01b7a625d669e10a5dddb135039f3",
+        "metrics/metrics.py": "43b3c5bbd4875ef39fe89101c71f17c7140c6a3c16093f2dee2724b120f264ad",
+        "reports/evaluation_report.py": "8ad80d6c08dc1131f9e7476f987ae4e3948390768c717ac26cf22ca67ef4ab2a",
+        "ocr_datasets/datasets/danish_fraktur.py": "eba304c2d370c716c9e116503c8e53925aebf2e728c0dc47f482e74e6fc19a7b",
+        "ocr_datasets/data/danish_fraktur/manifest.jsonl": "b27752b9d18ed2e61fe5d313fbe934754fd83ef31ea5a1635ffec6103ca36cdb",
+        "pyproject.toml": "237b8473f5acb77e1566eb7eaeb3ac328170051336d319cfdca3b873daa549ed",
+        "uv.lock": "bd1cf0e1dd6ad2e12cfc15ad199db382ffa54db5e8dac183c282ff7d0261f93b",
+        "runs/danish_fraktur_top5_20261104/run_benchmark.py": "519a8398df7f1218d380fad2dcc42c92d360380468040b4319e9a50227add9cb",
+        "runs/danish_fraktur_top5_20261104/runtime_guards.py": "df7c14c8a3ada8504187352ac79181bcb49588779c9a188e47b8e1374da06cb2",
+        "runs/danish_fraktur_top5_20261104/failure_policy.py": "dc0d2ae5934616ae9f5a257475d0ed6a18497a712e5089dcde379131e6a20a61",
+        "runs/danish_fraktur_top5_20261104/low_ram_loading.py": "8e69e822ffbc67c82844c805ab789469424ff0adda538fb32dbd4338c2cdcc17",
+        "runs/danish_fraktur_top5_20261104/models.json": "946d425671ffe425e51014017531d34b25084c2993db4664cfa089858121dda1"
+      },
+      "inference_settings": {
+        "model_revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+        "dtype": "torch.bfloat16",
+        "attention_implementation": "sdpa",
+        "max_new_tokens": 4096,
+        "do_sample": false,
+        "chat_template_options": {
+          "enable_thinking": false
+        },
+        "prompt": "Transcribe all text on this page in natural reading order. Preserve line breaks. Return only the original text, without explanation or translation.",
+        "image_options": {
+          "size": {
+            "longest_edge": 2097152,
+            "shortest_edge": 65536
+          }
+        },
+        "image_processor": {
+          "size": {
+            "longest_edge": 16777216,
+            "shortest_edge": 65536
+          },
+          "patch_size": 16,
+          "temporal_patch_size": 2,
+          "merge_size": 2,
+          "image_mean": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "image_std": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "image_processor_type": "Qwen2VLImageProcessor",
+          "do_convert_rgb": true,
+          "do_resize": true,
+          "resample": 3,
+          "do_rescale": true,
+          "rescale_factor": 0.00392156862745098,
+          "do_normalize": true
+        },
+        "eos_token_id": [
+          248044,
+          248046
+        ],
+        "postprocessing": "none"
+      },
+      "runtime_guards": {
+        "generation_seconds": 180,
+        "stall_seconds": 300,
+        "min_available_ram_gib": 3,
+        "load_headroom_gib": 7,
+        "empty_cuda_cache_after_page": true,
+        "weight_loading": {
+          "safetensors_backend": "pread",
+          "async_loading": false
+        }
+      },
+      "failure_policy": {
+        "version": "empty_prediction_v1",
+        "failed_prediction": "",
+        "corpus_denominator": "all_selected_references",
+        "retry_failed_samples": false,
+        "completion": "all_selected_samples_have_an_attempt_record"
+      },
+      "gpu_memory": {
+        "device": "NVIDIA GeForce RTX 3090",
+        "total_gib": 24.0,
+        "torch_peak_allocated_gib": 4.442,
+        "torch_peak_reserved_gib": 4.502
+      },
+      "warnings": [
+        "draft-pilot"
+      ],
+      "public_report_url": "https://github.com/V4ldeSalnikov/resultsScandiOCReval/blob/main/reports/Qwen--Qwen3.5-2B/page-transcription/danish-fraktur.json"
+    },
+    {
+      "run_id": "danish_fraktur_top5_20261104",
+      "model_id": "google/gemma-4-E4B-it",
+      "sample_set_id": "page-transcription/danish-fraktur",
+      "status": "completed",
+      "completed_samples": 20,
+      "selected_samples": 20,
+      "target_samples": 20,
+      "successful_samples": 20,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.02521960895437801,
+        "wer": 0.10927430652843934
+      },
+      "batch_size": 1,
+      "started_at": "2026-11-04T18:16:16.099271+00:00",
+      "finished_at": "2026-11-04T18:23:38.827075+00:00",
+      "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+      "code_revision": "4e0f28836389caa9014af38e5fda4b7a6f980bcb",
+      "implementation_sha256": {
+        "models/model_registry.py": "4ebf18554c687dcb6b472afef84462abf4ae2574c06063f786624c908f93ffc4",
+        "models/model_interface.py": "fa4d3444c33f6c6fd645d4bbabecac86b4a9cc4e9a5caeac9ca0caf295b4d217",
+        "models/model_meta.py": "73b139e69d68231e7de96a4709ee476a0c9dec3d01c5f8131e365afb6e7b6f10",
+        "models/models_implementations/qwen3_5.py": "3613674187b8a32780047d8ee6129429e68246d2228ad74c1cd9b519760ee4cc",
+        "models/models_implementations/glm_ocr.py": "8c908fa159282839d276176f382e0ddc64f379b897a9b8e219570810344ed693",
+        "models/models_implementations/gemma4.py": "3b526edcdfadc272742e230f319ba044e248780081f87b0ba1f0f4fae8a8f897",
+        "models/models_implementations/qwen2_vl.py": "7d7493216d48c9b6decfbbf5534c25699b1be9fc390370b8ad1ada66e6d4d139",
+        "tasks/page_transcription.py": "4d36cc2eec18e29f49fb443c3c6f961c76bd1dc1bc7e6327de75cc9e67b3a76b",
+        "tasks/task_interface.py": "bdc907933da33a6919fbc312e4ec2ac99e96cc9bb5bb861257f02ba9911fab35",
+        "tasks/task_registry.py": "5845449c4c176343316bb8ddbd8ef981d7e01b7a625d669e10a5dddb135039f3",
+        "metrics/metrics.py": "43b3c5bbd4875ef39fe89101c71f17c7140c6a3c16093f2dee2724b120f264ad",
+        "reports/evaluation_report.py": "8ad80d6c08dc1131f9e7476f987ae4e3948390768c717ac26cf22ca67ef4ab2a",
+        "ocr_datasets/datasets/danish_fraktur.py": "eba304c2d370c716c9e116503c8e53925aebf2e728c0dc47f482e74e6fc19a7b",
+        "ocr_datasets/data/danish_fraktur/manifest.jsonl": "b27752b9d18ed2e61fe5d313fbe934754fd83ef31ea5a1635ffec6103ca36cdb",
+        "pyproject.toml": "237b8473f5acb77e1566eb7eaeb3ac328170051336d319cfdca3b873daa549ed",
+        "uv.lock": "bd1cf0e1dd6ad2e12cfc15ad199db382ffa54db5e8dac183c282ff7d0261f93b",
+        "runs/danish_fraktur_top5_20261104/run_benchmark.py": "519a8398df7f1218d380fad2dcc42c92d360380468040b4319e9a50227add9cb",
+        "runs/danish_fraktur_top5_20261104/runtime_guards.py": "df7c14c8a3ada8504187352ac79181bcb49588779c9a188e47b8e1374da06cb2",
+        "runs/danish_fraktur_top5_20261104/failure_policy.py": "dc0d2ae5934616ae9f5a257475d0ed6a18497a712e5089dcde379131e6a20a61",
+        "runs/danish_fraktur_top5_20261104/low_ram_loading.py": "8e69e822ffbc67c82844c805ab789469424ff0adda538fb32dbd4338c2cdcc17",
+        "runs/danish_fraktur_top5_20261104/models.json": "946d425671ffe425e51014017531d34b25084c2993db4664cfa089858121dda1"
+      },
+      "inference_settings": {
+        "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+        "dtype": "torch.bfloat16",
+        "attention_implementation": "sdpa",
+        "max_new_tokens": 4096,
+        "do_sample": false,
+        "chat_template_options": {
+          "enable_thinking": false
+        },
+        "prompt": "Transcribe all text on this page in natural reading order. Preserve line breaks. Return only the original text, without explanation or translation.",
+        "image_options": {
+          "max_soft_tokens": 1120
+        },
+        "image_processor": {
+          "do_convert_rgb": true,
+          "do_normalize": false,
+          "do_rescale": true,
+          "do_resize": true,
+          "image_mean": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "image_processor_type": "Gemma4ImageProcessor",
+          "image_seq_length": 280,
+          "image_std": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "max_soft_tokens": 280,
+          "patch_size": 16,
+          "pooling_kernel_size": 3,
+          "resample": 3,
+          "rescale_factor": 0.00392156862745098
+        },
+        "eos_token_id": [
+          1,
+          106,
+          50
+        ],
+        "postprocessing": "none"
+      },
+      "runtime_guards": {
+        "generation_seconds": 180,
+        "stall_seconds": 300,
+        "min_available_ram_gib": 3,
+        "load_headroom_gib": 7,
+        "empty_cuda_cache_after_page": true,
+        "weight_loading": {
+          "safetensors_backend": "pread",
+          "async_loading": false,
+          "tensor_chunk_bytes": 67108864,
+          "tensor_chunk_axis": 0,
+          "tensor_chunk_source": "file_readinto"
+        }
+      },
+      "failure_policy": {
+        "version": "empty_prediction_v1",
+        "failed_prediction": "",
+        "corpus_denominator": "all_selected_references",
+        "retry_failed_samples": false,
+        "completion": "all_selected_samples_have_an_attempt_record"
+      },
+      "gpu_memory": {
+        "device": "NVIDIA GeForce RTX 3090",
+        "total_gib": 24.0,
+        "torch_peak_allocated_gib": 15.237,
+        "torch_peak_reserved_gib": 15.352
+      },
+      "warnings": [
+        "draft-pilot"
+      ],
+      "public_report_url": "https://github.com/V4ldeSalnikov/resultsScandiOCReval/blob/main/reports/google--gemma-4-E4B-it/page-transcription/danish-fraktur.json"
+    },
+    {
+      "run_id": "danish_fraktur_top5_20261104",
+      "model_id": "Qwen/Qwen2-VL-7B-Instruct",
+      "sample_set_id": "page-transcription/danish-fraktur",
+      "status": "completed",
+      "completed_samples": 20,
+      "selected_samples": 20,
+      "target_samples": 20,
+      "successful_samples": 20,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.032964957022763766,
+        "wer": 0.14317736060521155
+      },
+      "batch_size": 1,
+      "started_at": "2026-11-04T18:42:18.777154+00:00",
+      "finished_at": "2026-11-04T18:47:08.086574+00:00",
+      "model_revision": "eed13092ef92e448dd6875b2a00151bd3f7db0ac",
+      "code_revision": "4e0f28836389caa9014af38e5fda4b7a6f980bcb",
+      "implementation_sha256": {
+        "models/model_registry.py": "4ebf18554c687dcb6b472afef84462abf4ae2574c06063f786624c908f93ffc4",
+        "models/model_interface.py": "fa4d3444c33f6c6fd645d4bbabecac86b4a9cc4e9a5caeac9ca0caf295b4d217",
+        "models/model_meta.py": "73b139e69d68231e7de96a4709ee476a0c9dec3d01c5f8131e365afb6e7b6f10",
+        "models/models_implementations/qwen3_5.py": "3613674187b8a32780047d8ee6129429e68246d2228ad74c1cd9b519760ee4cc",
+        "models/models_implementations/glm_ocr.py": "8c908fa159282839d276176f382e0ddc64f379b897a9b8e219570810344ed693",
+        "models/models_implementations/gemma4.py": "3b526edcdfadc272742e230f319ba044e248780081f87b0ba1f0f4fae8a8f897",
+        "models/models_implementations/qwen2_vl.py": "7d7493216d48c9b6decfbbf5534c25699b1be9fc390370b8ad1ada66e6d4d139",
+        "tasks/page_transcription.py": "4d36cc2eec18e29f49fb443c3c6f961c76bd1dc1bc7e6327de75cc9e67b3a76b",
+        "tasks/task_interface.py": "bdc907933da33a6919fbc312e4ec2ac99e96cc9bb5bb861257f02ba9911fab35",
+        "tasks/task_registry.py": "5845449c4c176343316bb8ddbd8ef981d7e01b7a625d669e10a5dddb135039f3",
+        "metrics/metrics.py": "43b3c5bbd4875ef39fe89101c71f17c7140c6a3c16093f2dee2724b120f264ad",
+        "reports/evaluation_report.py": "8ad80d6c08dc1131f9e7476f987ae4e3948390768c717ac26cf22ca67ef4ab2a",
+        "ocr_datasets/datasets/danish_fraktur.py": "eba304c2d370c716c9e116503c8e53925aebf2e728c0dc47f482e74e6fc19a7b",
+        "ocr_datasets/data/danish_fraktur/manifest.jsonl": "b27752b9d18ed2e61fe5d313fbe934754fd83ef31ea5a1635ffec6103ca36cdb",
+        "pyproject.toml": "237b8473f5acb77e1566eb7eaeb3ac328170051336d319cfdca3b873daa549ed",
+        "uv.lock": "bd1cf0e1dd6ad2e12cfc15ad199db382ffa54db5e8dac183c282ff7d0261f93b",
+        "runs/danish_fraktur_top5_20261104/run_benchmark.py": "519a8398df7f1218d380fad2dcc42c92d360380468040b4319e9a50227add9cb",
+        "runs/danish_fraktur_top5_20261104/runtime_guards.py": "df7c14c8a3ada8504187352ac79181bcb49588779c9a188e47b8e1374da06cb2",
+        "runs/danish_fraktur_top5_20261104/failure_policy.py": "dc0d2ae5934616ae9f5a257475d0ed6a18497a712e5089dcde379131e6a20a61",
+        "runs/danish_fraktur_top5_20261104/low_ram_loading.py": "8e69e822ffbc67c82844c805ab789469424ff0adda538fb32dbd4338c2cdcc17",
+        "runs/danish_fraktur_top5_20261104/models.json": "946d425671ffe425e51014017531d34b25084c2993db4664cfa089858121dda1"
+      },
+      "inference_settings": {
+        "max_pixels": 3211264,
+        "min_pixels": 3136,
+        "image_patch_size": 14,
+        "max_new_tokens": 4096,
+        "do_sample": false,
+        "dtype": "torch.bfloat16",
+        "model_revision": "eed13092ef92e448dd6875b2a00151bd3f7db0ac",
+        "system_prompt": "You are an OCR engine. Transcribe all text on the page in natural reading order. Return ONLY the text from the image. Preserve line breaks. Do not include coordinates, bounding boxes, labels, or explanations.",
+        "user_prompt": "Transcribe all text on this page in natural reading order. Preserve line breaks and output text only."
+      },
+      "runtime_guards": {
+        "generation_seconds": 180,
+        "stall_seconds": 300,
+        "min_available_ram_gib": 3,
+        "load_headroom_gib": 7,
+        "empty_cuda_cache_after_page": true,
+        "weight_loading": {
+          "safetensors_backend": "pread",
+          "async_loading": false
+        }
+      },
+      "failure_policy": {
+        "version": "empty_prediction_v1",
+        "failed_prediction": "",
+        "corpus_denominator": "all_selected_references",
+        "retry_failed_samples": false,
+        "completion": "all_selected_samples_have_an_attempt_record"
+      },
+      "gpu_memory": {
+        "device": "NVIDIA GeForce RTX 3090",
+        "total_gib": 24.0,
+        "torch_peak_allocated_gib": 16.679,
+        "torch_peak_reserved_gib": 16.992
+      },
+      "warnings": [
+        "draft-pilot"
+      ],
+      "public_report_url": "https://github.com/V4ldeSalnikov/resultsScandiOCReval/blob/main/reports/Qwen--Qwen2-VL-7B-Instruct/page-transcription/danish-fraktur.json"
     }
   ],
   "warnings": [
@@ -14069,6 +14643,10 @@
     {
       "id": "line-crop",
       "message": "A small inspection of modern Danish line crops found neighboring-line text inside some rectangular crops. This can contribute insertion errors; every model used the same frozen images."
+    },
+    {
+      "id": "draft-pilot",
+      "message": "Danish Fraktur is a 20-page draft pilot from two books. References have Wikisource validation and an additional AI scan review, not an independent human audit. Initial models were selected by Swedish Fraktur line CER; Danish inputs are whole pages. The pilot is outside Scandinavian OCR v1."
     }
   ],
   "source_runs": [
@@ -14175,6 +14753,81 @@
         "recorded_samples": 6477
       },
       "estimated_cost_usd": 27.6775625
+    },
+    {
+      "id": "danish_fraktur_top5_20261104",
+      "git_commit": "4e0f28836389caa9014af38e5fda4b7a6f980bcb",
+      "seed": null,
+      "targets": {
+        "page-transcription": 20
+      },
+      "metric_policy": "Corpus CER/WER fractions; lower is better and values may exceed 1. Failed attempts are empty predictions scored against all selected references and are not retried. Complete means every selected sample was attempted, not that every prediction succeeded. Text is NFC-normalized and whitespace-collapsed; case and punctuation are preserved. Page metrics do not score layout structure.",
+      "warnings": [
+        "draft-pilot"
+      ],
+      "counts": {
+        "models": 5,
+        "datasets": 1,
+        "sample_sets": 1,
+        "jobs": 5,
+        "completed": 5,
+        "running": 0,
+        "pending": 0,
+        "failed": 0,
+        "blocked": 0,
+        "successful_samples": 100,
+        "failed_samples": 0,
+        "recorded_samples": 100
+      },
+      "model_selection": [
+        {
+          "rank": 1,
+          "model": "Qwen/Qwen3.5-4B",
+          "license": "Apache-2.0",
+          "swedish_cer": 0.061224956545604246,
+          "swedish_wer": 0.2512784090909091,
+          "model_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+          "selection_report_sha256": "492ceb0a85aaea0366624d0fdc0f4d81ca3553fc62a9e011d1baae86643b4ed9"
+        },
+        {
+          "rank": 2,
+          "model": "zai-org/GLM-OCR",
+          "license": "MIT",
+          "swedish_cer": 0.0655703961211234,
+          "swedish_wer": 0.25696022727272727,
+          "model_revision": "2e85a62840ccac27daa451df36c736c4636b8628",
+          "selection_report_sha256": "d8a5a256e89a4b973c95d90d59d9b09d40f47d2ba1677ed54d0ab2d1c5322e09"
+        },
+        {
+          "rank": 3,
+          "model": "Qwen/Qwen3.5-2B",
+          "license": "Apache-2.0",
+          "swedish_cer": 0.06595919860945934,
+          "swedish_wer": 0.2703125,
+          "model_revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+          "selection_report_sha256": "6ec6b723d06cf3b7642ab19b38f985554a0e46b80cac102fd8df5c0f83cf58f1"
+        },
+        {
+          "rank": 4,
+          "model": "google/gemma-4-E4B-it",
+          "license": "Apache-2.0",
+          "swedish_cer": 0.06721708901289909,
+          "swedish_wer": 0.2636363636363636,
+          "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+          "selection_report_sha256": "1de8e850bee733069ff56f2d4d2e9231414f0c861e66ddafe8ddf172e98b9491"
+        },
+        {
+          "rank": 5,
+          "model": "Qwen/Qwen2-VL-7B-Instruct",
+          "license": "Apache-2.0",
+          "swedish_cer": 0.0708306650809624,
+          "swedish_wer": 0.27372159090909093,
+          "model_revision": "eed13092ef92e448dd6875b2a00151bd3f7db0ac",
+          "selection_report_sha256": "c1f8390576ee6358f37fd8b6dc76119415358d0a62fd0abf8471a38374a9f3f7"
+        }
+      ],
+      "selection_method": "Lowest corpus CER among open models in the saved Swedish Fraktur reports; openness checked against website/src/data/ocr-openness.ts",
+      "task_note": "Selection uses Swedish cropped-line recognition; Danish evaluation uses full-page transcription. Scores describe different datasets and tasks."
     }
   ]
 }

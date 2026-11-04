@@ -2,10 +2,10 @@
   "schema_version": 1,
   "counts": {
     "models": 22,
-    "datasets": 9,
-    "tasks": 11,
-    "reports": 222,
-    "predictions": 140494,
+    "datasets": 10,
+    "tasks": 12,
+    "reports": 227,
+    "predictions": 140594,
     "failed_predictions": 1515
   },
   "reports": [
@@ -2893,6 +2893,71 @@
       "corpus_metrics": {
         "cer": 0.013785471906900661,
         "wer": 0.02911695479263047
+      }
+    },
+    {
+      "model_id": "Qwen/Qwen3.5-4B",
+      "run_id": "danish_fraktur_top5_20261104",
+      "sample_set_id": "page-transcription/danish-fraktur",
+      "report": "reports/Qwen--Qwen3.5-4B/page-transcription/danish-fraktur.json",
+      "sha256": "115e8345f9ac903f7e1b7d81159e7e48c55582761d5118967dec9683117010ef",
+      "samples": 20,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.02243317275904411,
+        "wer": 0.10395068646679742
+      }
+    },
+    {
+      "model_id": "zai-org/GLM-OCR",
+      "run_id": "danish_fraktur_top5_20261104",
+      "sample_set_id": "page-transcription/danish-fraktur",
+      "report": "reports/zai-org--GLM-OCR/page-transcription/danish-fraktur.json",
+      "sha256": "f147618798c768ba9ef9588725d918b27355604084e64a732678b2dead2e2e43",
+      "samples": 20,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.06706337961651082,
+        "wer": 0.2841131969739423
+      }
+    },
+    {
+      "model_id": "Qwen/Qwen3.5-2B",
+      "run_id": "danish_fraktur_top5_20261104",
+      "sample_set_id": "page-transcription/danish-fraktur",
+      "report": "reports/Qwen--Qwen3.5-2B/page-transcription/danish-fraktur.json",
+      "sha256": "62430516e0701847132814a7da759f31a4f63cc903055fab52ec5733bfa30d09",
+      "samples": 20,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.02299990554453575,
+        "wer": 0.10647240123283833
+      }
+    },
+    {
+      "model_id": "google/gemma-4-E4B-it",
+      "run_id": "danish_fraktur_top5_20261104",
+      "sample_set_id": "page-transcription/danish-fraktur",
+      "report": "reports/google--gemma-4-E4B-it/page-transcription/danish-fraktur.json",
+      "sha256": "387efa51ff8d9ac94c316cc48a84c3148ce6847e0745a21438ff9523190712a4",
+      "samples": 20,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.02521960895437801,
+        "wer": 0.10927430652843934
+      }
+    },
+    {
+      "model_id": "Qwen/Qwen2-VL-7B-Instruct",
+      "run_id": "danish_fraktur_top5_20261104",
+      "sample_set_id": "page-transcription/danish-fraktur",
+      "report": "reports/Qwen--Qwen2-VL-7B-Instruct/page-transcription/danish-fraktur.json",
+      "sha256": "910b4d71bce2c95310199d2f21f9e579728e0568a3a0eec0b774c72f01905dfb",
+      "samples": 20,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.032964957022763766,
+        "wer": 0.14317736060521155
       }
     }
   ],
