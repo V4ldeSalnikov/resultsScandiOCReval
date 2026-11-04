@@ -4,11 +4,11 @@ Full prediction reports for the [ScandiOCR benchmark](https://v4ldesalnikov.gith
 
 **22 model configurations · 10 datasets · 12 tasks · 227 reports · 140,594 predictions.**
 
-The [Danish Fraktur pilot](https://v4ldesalnikov.github.io/OCR-eval/?benchmark=danish-fraktur&metric=cer)
+The [Danish Fraktur task](https://v4ldesalnikov.github.io/OCR-eval/?benchmark=danish&sample=page-transcription%2Fdanish-fraktur&metric=cer)
 adds five evaluations of all 20 pages. Models were selected by saved Swedish
-Fraktur CER. It is separate from the fixed Scandinavian OCR v1 benchmark; see the
+Fraktur CER. It is included in the Danish and Scandinavian OCR benchmarks; see the
 [dataset card](https://github.com/V4ldeSalnikov/OCR-eval/tree/main/ocr_datasets/data/danish_fraktur)
-for selection, draft reference review and attribution.
+for selection, reference review and attribution.
 
 ## Files
 
