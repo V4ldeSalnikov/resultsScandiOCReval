@@ -2,11 +2,11 @@
 
 Full prediction reports for the [ScandiOCR benchmark](https://v4ldesalnikov.github.io/OCR-eval/). Evaluation code and website source: [OCR-eval](https://github.com/V4ldeSalnikov/OCR-eval).
 
-**22 model configurations · 10 datasets · 12 tasks · 227 reports · 140,594 predictions.**
+**30 model configurations · 10 datasets · 12 tasks · 307 reports · 187,530 predictions.**
 
 The [Danish Fraktur task](https://v4ldesalnikov.github.io/OCR-eval/?benchmark=danish&sample=page-transcription%2Fdanish-fraktur&metric=cer)
-adds five evaluations of all 20 pages. Models were selected by saved Swedish
-Fraktur CER. It is included in the Danish and Scandinavian OCR benchmarks; see the
+covers 20 pages. The initial five models were selected by saved Swedish
+Fraktur CER. Six additional configurations have since completed the task. See the
 [dataset card](https://github.com/V4ldeSalnikov/OCR-eval/tree/main/ocr_datasets/data/danish_fraktur)
 for selection, reference review and attribution.
 
@@ -24,9 +24,17 @@ for selection, reference review and attribution.
 | [google/gemma-4-E2B-it](reports/google--gemma-4-E2B-it/) | 11 | 6,477 |
 | [google/gemma-4-E4B-it](reports/google--gemma-4-E4B-it/) | 12 | 6,497 |
 | [HuggingFaceTB/SmolVLM2-2.2B-Instruct](reports/HuggingFaceTB--SmolVLM2-2.2B-Instruct/) | 11 | 6,477 |
+| [lightonai/LightOnOCR-2-1B](reports/lightonai--LightOnOCR-2-1B/) | 12 | 6,497 |
+| [lightonai/LightOnOCR-3-0.8B](reports/lightonai--LightOnOCR-3-0.8B/) | 12 | 6,497 |
+| [lightonai/LightOnOCR-3-1B](reports/lightonai--LightOnOCR-3-1B/) | 12 | 6,497 |
+| [lightonai/LightOnOCR-3-4B](reports/lightonai--LightOnOCR-3-4B/) | 12 | 6,497 |
 | [Mistral/mistral-ocr-4-1](reports/Mistral--mistral-ocr-4-1/) | 11 | 6,477 |
 | [OpenAI/gpt-6.1-sol](reports/OpenAI--gpt-6.1-sol/) | 11 | 6,477 |
 | [PaddlePaddle/PaddleOCR-VL-1.6](reports/PaddlePaddle--PaddleOCR-VL-1.6/) | 6 | 5,977 |
+| [PleIAs/Pleias-OCR](reports/PleIAs--Pleias-OCR/) | 12 | 6,497 |
+| [PleIAs/Pleias-OCR-Extended](reports/PleIAs--Pleias-OCR-Extended/) | 12 | 6,497 |
+| [PleIAs/Pleias-OCR-Handwriting](reports/PleIAs--Pleias-OCR-Handwriting/) | 4 | 3,977 |
+| [PleIAs/Pleias-OCR-Handwriting-LM](reports/PleIAs--Pleias-OCR-Handwriting-LM/) | 4 | 3,977 |
 | [Qwen/Qwen2-VL-2B-Instruct](reports/Qwen--Qwen2-VL-2B-Instruct/) | 11 | 6,477 |
 | [Qwen/Qwen2-VL-7B-Instruct](reports/Qwen--Qwen2-VL-7B-Instruct/) | 12 | 6,497 |
 | [Qwen/Qwen3-VL-2B-Instruct](reports/Qwen--Qwen3-VL-2B-Instruct/) | 11 | 6,477 |
@@ -45,11 +53,15 @@ for selection, reference review and attribution.
 
 CER and WER are fractions: `0.1` means 10%. Lower is better, and insertion errors can make scores exceed 100%. Scoring normalizes Unicode to NFC and collapses whitespace, preserving case and punctuation.
 
-Every selected image has an attempt record. The 1,515 failed attempts remain in these reports as empty predictions and contribute errors against their reference text. A completed report means every selected sample was attempted. Model/task combinations that were not evaluated have no report.
+Every selected image has an attempt record. The 2,012 failed attempts remain in these reports as empty predictions and contribute errors against their reference text. A completed report means every selected sample was attempted. Model/task combinations that were not evaluated have no report.
+
+LightOnOCR reports combine 13,214 local attempts and 12,774 on Hugging Face. They include 497 failures, including 40 EU pages affected by local resource limits on the 4B model. All LightOnOCR-3-1B reports use the corrected checkpoint mapping.
+
+Pleias-OCR and Extended use automatic routing. The two Handwriting configurations use the same Latin handwriting reader directly on four handwritten line tasks. Handwriting uses greedy decoding and Handwriting-LM uses Engram. Both automatic pipelines returned blank text on the same 130 Swedish archival lines. The standalone reader returned text on all 1,000 lines. [Compare one example](https://v4ldesalnikov.github.io/OCR-eval/compare/?model=PleIAs%2FPleias-OCR-Extended&model=PleIAs%2FPleias-OCR-Handwriting-LM&view=examples&task=line-recognition&dataset=riksarkivet-ood&example=75f9254f6bf7c85e8f0e).
 
 Reports contain the original saved text. An inference setting recorded as `null` was not retained by that run; it has not been guessed from the current implementation. Input images and private runtime logs are not included. See [dataset sources and attribution](DATASETS.md) to obtain the original material.
 
-All 227 reports were checked against the frozen sample manifests and website scores. Per-example and corpus CER/WER were recomputed from the saved texts before publication. Report hashes in the index allow downloads to be checked.
+All 307 reports were checked against the frozen sample manifests and website scores. Per-example and corpus CER/WER were recomputed from the saved texts before publication. Report hashes in the index allow downloads to be checked.
 
 This repository contains the canonical completed evaluations used by the leaderboard. Abandoned attempts, smoke tests and API caches are not additional benchmark results.
 
@@ -59,6 +71,7 @@ From the evaluator checkout, with the original frozen runs available locally:
 
 ```sh
 python scripts/publish_danish_fraktur.py --output ../resultsScandiOCReval
+python scripts/publish_lighton_pleias.py --output ../resultsScandiOCReval
 ```
 
 Source texts remain subject to their original dataset terms. See [DATASETS.md](DATASETS.md); this repository does not grant new rights to the underlying material.

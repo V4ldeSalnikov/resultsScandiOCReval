@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "counts": {
-    "models": 22,
+    "models": 30,
     "datasets": 10,
     "tasks": 12,
-    "reports": 227,
-    "predictions": 140594,
-    "failed_predictions": 1515
+    "reports": 307,
+    "predictions": 187530,
+    "failed_predictions": 2012
   },
   "reports": [
     {
@@ -2958,6 +2958,1046 @@
       "corpus_metrics": {
         "cer": 0.032964957022763766,
         "wer": 0.14317736060521155
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-2-1B",
+      "run_id": "lighton_hf_20261125",
+      "sample_set_id": "line-recognition/norhand",
+      "report": "reports/lightonai--LightOnOCR-2-1B/line-recognition/norhand.json",
+      "sha256": "e1f89dc0b3a3d43ea35dd72a12263ecf9a9eababd0ae0f4cbaab645abd119830",
+      "samples": 1000,
+      "failed_samples": 39,
+      "corpus_metrics": {
+        "cer": 0.6683412167672484,
+        "wer": 0.8854262144821264
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-2-1B",
+      "run_id": "lighton_hf_20261125",
+      "sample_set_id": "line-recognition/danish-typewritten",
+      "report": "reports/lightonai--LightOnOCR-2-1B/line-recognition/danish-typewritten.json",
+      "sha256": "5012f9bbce66f91c4be3c31a22bb0a625f3513292f221a246373c3783fd33be8",
+      "samples": 1000,
+      "failed_samples": 15,
+      "corpus_metrics": {
+        "cer": 0.019266073554035788,
+        "wer": 0.0545287717918469
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-2-1B",
+      "run_id": "lighton_hf_20261125",
+      "sample_set_id": "line-recognition/modern-danish",
+      "report": "reports/lightonai--LightOnOCR-2-1B/line-recognition/modern-danish.json",
+      "sha256": "7d7728fd3f11c327bb49b9f4f443cd71069a6e2b3e0b5d0767a07c78164c4a60",
+      "samples": 977,
+      "failed_samples": 27,
+      "corpus_metrics": {
+        "cer": 0.4334595003785011,
+        "wer": 0.6731178977272727
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-2-1B",
+      "run_id": "lighton_hf_20261125",
+      "sample_set_id": "line-recognition/riksarkivet-ood",
+      "report": "reports/lightonai--LightOnOCR-2-1B/line-recognition/riksarkivet-ood.json",
+      "sha256": "221f7e9584d62deae8dce596d1c1ef404925a49e30c361133786c1ba760a5e90",
+      "samples": 1000,
+      "failed_samples": 76,
+      "corpus_metrics": {
+        "cer": 1.0351038686403782,
+        "wer": 1.2149272220501703
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-2-1B",
+      "run_id": "lighton_hf_20261125",
+      "sample_set_id": "line-recognition/swedish-fraktur",
+      "report": "reports/lightonai--LightOnOCR-2-1B/line-recognition/swedish-fraktur.json",
+      "sha256": "68aae9be260e996b58b076b30860a512510f1dab431104c153a68a3a289155d8",
+      "samples": 1000,
+      "failed_samples": 22,
+      "corpus_metrics": {
+        "cer": 0.18582471868996434,
+        "wer": 0.39019886363636364
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-2-1B",
+      "run_id": "lighton_hf_20261125",
+      "sample_set_id": "line-recognition/historical-danish",
+      "report": "reports/lightonai--LightOnOCR-2-1B/line-recognition/historical-danish.json",
+      "sha256": "27d5eb14f282078e62199a5344ef20097be6a2244f1f585e6488f117a50621c6",
+      "samples": 1000,
+      "failed_samples": 97,
+      "corpus_metrics": {
+        "cer": 0.9865759333630819,
+        "wer": 1.2024189867640347
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-2-1B",
+      "run_id": "lighton_hf_20261125",
+      "sample_set_id": "page-transcription/modern-danish",
+      "report": "reports/lightonai--LightOnOCR-2-1B/page-transcription/modern-danish.json",
+      "sha256": "b2f2ab00195ba1f88d6975861006a80c8a987e7e64093495e3889218bd3f051d",
+      "samples": 100,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.19615075107296137,
+        "wer": 0.37393767705382436
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-2-1B",
+      "run_id": "lighton_hf_20261125",
+      "sample_set_id": "page-transcription/historical-danish",
+      "report": "reports/lightonai--LightOnOCR-2-1B/page-transcription/historical-danish.json",
+      "sha256": "dfdfd1e41647122f5b74cd4d0fa84a4751974354cd2784d56acb3ea0d9de8e86",
+      "samples": 100,
+      "failed_samples": 14,
+      "corpus_metrics": {
+        "cer": 0.7440196959111023,
+        "wer": 0.9893430889136313
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-2-1B",
+      "run_id": "lighton_hf_20261125",
+      "sample_set_id": "page-transcription/oj4ocrmt-danish",
+      "report": "reports/lightonai--LightOnOCR-2-1B/page-transcription/oj4ocrmt-danish.json",
+      "sha256": "0e01cd1606524f1339639eb1cf2cb23f064ebd35da937f901b71b72ef17084ee",
+      "samples": 100,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.026434966366541135,
+        "wer": 0.054490657022302595
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-2-1B",
+      "run_id": "lighton_hf_20261125",
+      "sample_set_id": "page-transcription/oj4ocrmt-swedish",
+      "report": "reports/lightonai--LightOnOCR-2-1B/page-transcription/oj4ocrmt-swedish.json",
+      "sha256": "acd49a0094030a874293bd631335dcb91bbc2d7b720ddf1985e103dd4d03e205",
+      "samples": 100,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.027412457583707615,
+        "wer": 0.05801071341611882
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-2-1B",
+      "run_id": "lighton_hf_20261125",
+      "sample_set_id": "page-transcription/nasjonalt-vitenarkiv",
+      "report": "reports/lightonai--LightOnOCR-2-1B/page-transcription/nasjonalt-vitenarkiv.json",
+      "sha256": "3f53afe97e9e10a8c8362946c4835b00e232b949cf511c7c27be95df42cbf0f0",
+      "samples": 100,
+      "failed_samples": 2,
+      "corpus_metrics": {
+        "cer": 0.14500656366757547,
+        "wer": 0.15043549825114874
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-2-1B",
+      "run_id": "lighton_hf_20261125",
+      "sample_set_id": "page-transcription/danish-fraktur",
+      "report": "reports/lightonai--LightOnOCR-2-1B/page-transcription/danish-fraktur.json",
+      "sha256": "b9f6a49730bc743bd00cf7748825f078fc607d16afc0ab5eadd43b521e03b244",
+      "samples": 20,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.02956456030981392,
+        "wer": 0.13645278789576912
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-3-0.8B",
+      "run_id": "lighton_hf_20261125",
+      "sample_set_id": "line-recognition/norhand",
+      "report": "reports/lightonai--LightOnOCR-3-0.8B/line-recognition/norhand.json",
+      "sha256": "eeae7f5573e5b7d3a04e89e063e601337d28fdc5b48382fc8abbbbd811105f8d",
+      "samples": 1000,
+      "failed_samples": 9,
+      "corpus_metrics": {
+        "cer": 1.5400750285434677,
+        "wer": 1.855545371219065
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-3-0.8B",
+      "run_id": "lighton_hf_20261125",
+      "sample_set_id": "line-recognition/danish-typewritten",
+      "report": "reports/lightonai--LightOnOCR-3-0.8B/line-recognition/danish-typewritten.json",
+      "sha256": "784ef23baca2b23b888b0691dd05c0eac49dd22e165bfa993c18a33f59ddb06b",
+      "samples": 1000,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.08158324759426254,
+        "wer": 0.1368462445930004
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-3-0.8B",
+      "run_id": "lighton_hf_20261125",
+      "sample_set_id": "line-recognition/modern-danish",
+      "report": "reports/lightonai--LightOnOCR-3-0.8B/line-recognition/modern-danish.json",
+      "sha256": "2c9392f6a75763de8295a8ded71a9d67b1d7d8c9ba724a81149a4a8bd9f0bfdf",
+      "samples": 977,
+      "failed_samples": 7,
+      "corpus_metrics": {
+        "cer": 0.4462982588947767,
+        "wer": 0.7244318181818182
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-3-0.8B",
+      "run_id": "lighton_hf_20261125",
+      "sample_set_id": "line-recognition/riksarkivet-ood",
+      "report": "reports/lightonai--LightOnOCR-3-0.8B/line-recognition/riksarkivet-ood.json",
+      "sha256": "ca18418f2f137dcde441fc79684050d895e7c0fdacf59137bc050983feff2adb",
+      "samples": 1000,
+      "failed_samples": 43,
+      "corpus_metrics": {
+        "cer": 2.5884313969399178,
+        "wer": 3.1373490244657787
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-3-0.8B",
+      "run_id": "lighton_hf_20261125",
+      "sample_set_id": "line-recognition/swedish-fraktur",
+      "report": "reports/lightonai--LightOnOCR-3-0.8B/line-recognition/swedish-fraktur.json",
+      "sha256": "636edefc6d9c7e88f959666c493286d2c6ae5cddfc6bcb8f2b725f9241fd0125",
+      "samples": 1000,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.07746317811728112,
+        "wer": 0.28806818181818183
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-3-0.8B",
+      "run_id": "lighton_hf_20261125",
+      "sample_set_id": "line-recognition/historical-danish",
+      "report": "reports/lightonai--LightOnOCR-3-0.8B/line-recognition/historical-danish.json",
+      "sha256": "9626cf92c708f3e0bd512ef82847b3a513e0aa4d5fce185f7a2fbcc6d100d625",
+      "samples": 1000,
+      "failed_samples": 23,
+      "corpus_metrics": {
+        "cer": 2.5599062918340025,
+        "wer": 3.0317206754906434
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-3-0.8B",
+      "run_id": "lighton_hf_20261125",
+      "sample_set_id": "page-transcription/modern-danish",
+      "report": "reports/lightonai--LightOnOCR-3-0.8B/page-transcription/modern-danish.json",
+      "sha256": "05ce638b9948784b4997da2cc4fcfd4dfbc7872d0c858fc8a4112f42d157490a",
+      "samples": 100,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.09160407725321888,
+        "wer": 0.2424119789558883
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-3-0.8B",
+      "run_id": "lighton_hf_20261125",
+      "sample_set_id": "page-transcription/historical-danish",
+      "report": "reports/lightonai--LightOnOCR-3-0.8B/page-transcription/historical-danish.json",
+      "sha256": "7932a7433e54b65b3754387cc581fc41b3ed74fb8874f59c0c990e3a5b2306b2",
+      "samples": 100,
+      "failed_samples": 12,
+      "corpus_metrics": {
+        "cer": 0.517109159264065,
+        "wer": 0.794920735910079
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-3-0.8B",
+      "run_id": "lighton_hf_20261125",
+      "sample_set_id": "page-transcription/oj4ocrmt-danish",
+      "report": "reports/lightonai--LightOnOCR-3-0.8B/page-transcription/oj4ocrmt-danish.json",
+      "sha256": "c4696ac9115f050b36d1214e7ac526542656577cc38065c85a2e59384c11981b",
+      "samples": 100,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.018775973759969262,
+        "wer": 0.04468555354631304
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-3-0.8B",
+      "run_id": "lighton_hf_20261125",
+      "sample_set_id": "page-transcription/oj4ocrmt-swedish",
+      "report": "reports/lightonai--LightOnOCR-3-0.8B/page-transcription/oj4ocrmt-swedish.json",
+      "sha256": "6850b9132cbebd8ec6e888dfdb8ffdab148b905644f82e1aa81b3dc04a9c9d67",
+      "samples": 100,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.018967405608714478,
+        "wer": 0.04766252739225712
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-3-0.8B",
+      "run_id": "lighton_hf_20261125",
+      "sample_set_id": "page-transcription/nasjonalt-vitenarkiv",
+      "report": "reports/lightonai--LightOnOCR-3-0.8B/page-transcription/nasjonalt-vitenarkiv.json",
+      "sha256": "82c5a5c9641ffb8cb9b278fb8103df909631ad0dccc2f5cbbcc06f13c3aaca69",
+      "samples": 100,
+      "failed_samples": 2,
+      "corpus_metrics": {
+        "cer": 0.1497333660314575,
+        "wer": 0.1627460393662986
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-3-0.8B",
+      "run_id": "lighton_hf_20261125",
+      "sample_set_id": "page-transcription/danish-fraktur",
+      "report": "reports/lightonai--LightOnOCR-3-0.8B/page-transcription/danish-fraktur.json",
+      "sha256": "c3a0351b8e93b053c5f9bddd43c16201625e40a09f7d022f42942f5578011820",
+      "samples": 20,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.0473694153206763,
+        "wer": 0.1992154665172317
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-3-1B",
+      "run_id": "lighton_hf_20261125",
+      "sample_set_id": "line-recognition/norhand",
+      "report": "reports/lightonai--LightOnOCR-3-1B/line-recognition/norhand.json",
+      "sha256": "a3cb51c09418d25b6aee9bc1119cdf7600a10319ab90c91441501e2d91dac225",
+      "samples": 1000,
+      "failed_samples": 3,
+      "corpus_metrics": {
+        "cer": 0.5965747838851737,
+        "wer": 0.9440879926672777
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-3-1B",
+      "run_id": "lighton_hf_20261125",
+      "sample_set_id": "line-recognition/danish-typewritten",
+      "report": "reports/lightonai--LightOnOCR-3-1B/line-recognition/danish-typewritten.json",
+      "sha256": "aec06874cbcac7522d3e56de11704ff2363bc9e481a608deeea73ce14d4ef507",
+      "samples": 1000,
+      "failed_samples": 7,
+      "corpus_metrics": {
+        "cer": 0.06695717081240292,
+        "wer": 0.10617381046008652
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-3-1B",
+      "run_id": "lighton_hf_20261125",
+      "sample_set_id": "line-recognition/modern-danish",
+      "report": "reports/lightonai--LightOnOCR-3-1B/line-recognition/modern-danish.json",
+      "sha256": "66ce7e2b40dc288f5fced86e2bd4111aab0666f1f12c6cab79a79805c7b61250",
+      "samples": 977,
+      "failed_samples": 5,
+      "corpus_metrics": {
+        "cer": 0.2577138531415594,
+        "wer": 0.5197088068181818
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-3-1B",
+      "run_id": "lighton_hf_20261125",
+      "sample_set_id": "line-recognition/riksarkivet-ood",
+      "report": "reports/lightonai--LightOnOCR-3-1B/line-recognition/riksarkivet-ood.json",
+      "sha256": "bc03d0ba7c76f43bf9ee37b54dfea6777a98caeb6d72576930c0d078ee1a156b",
+      "samples": 1000,
+      "failed_samples": 18,
+      "corpus_metrics": {
+        "cer": 1.0941410623211842,
+        "wer": 1.5376277485289562
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-3-1B",
+      "run_id": "lighton_hf_20261125",
+      "sample_set_id": "line-recognition/swedish-fraktur",
+      "report": "reports/lightonai--LightOnOCR-3-1B/line-recognition/swedish-fraktur.json",
+      "sha256": "29dd3eed88ee5932f3f4730c923cf1f1c22922ae894fe11c9302e295398f4a65",
+      "samples": 1000,
+      "failed_samples": 11,
+      "corpus_metrics": {
+        "cer": 0.08919586497118287,
+        "wer": 0.28025568181818183
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-3-1B",
+      "run_id": "lighton_hf_20261125",
+      "sample_set_id": "line-recognition/historical-danish",
+      "report": "reports/lightonai--LightOnOCR-3-1B/line-recognition/historical-danish.json",
+      "sha256": "36818f8d6aa6fe1f0a430804cff660d8ffdb1e9ebc2fe936f3cf89d48578fce7",
+      "samples": 1000,
+      "failed_samples": 12,
+      "corpus_metrics": {
+        "cer": 1.1580767514502455,
+        "wer": 1.5885440438156093
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-3-1B",
+      "run_id": "lighton_hf_20261125",
+      "sample_set_id": "page-transcription/modern-danish",
+      "report": "reports/lightonai--LightOnOCR-3-1B/page-transcription/modern-danish.json",
+      "sha256": "d64a9dec4ad44fc08ca6c0e13bfb5d982398f6fc1d71bde8be3768b7c394b1a6",
+      "samples": 100,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.1440450643776824,
+        "wer": 0.29380817482800486
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-3-1B",
+      "run_id": "lighton_hf_20261125",
+      "sample_set_id": "page-transcription/historical-danish",
+      "report": "reports/lightonai--LightOnOCR-3-1B/page-transcription/historical-danish.json",
+      "sha256": "1e8d7555292aeadf1d9962dd937b4de43f2bb86a7b5a7d99526baa060b2e7e33",
+      "samples": 100,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.44348238347140434,
+        "wer": 0.7504374105296644
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-3-1B",
+      "run_id": "lighton_hf_20261125",
+      "sample_set_id": "page-transcription/oj4ocrmt-danish",
+      "report": "reports/lightonai--LightOnOCR-3-1B/page-transcription/oj4ocrmt-danish.json",
+      "sha256": "509e022bc5f7183fedd4af924b54cf51d2ad9b9dd19cfe0929738ecb665e09f8",
+      "samples": 100,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.017660037913567236,
+        "wer": 0.039200321478802494
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-3-1B",
+      "run_id": "lighton_hf_20261125",
+      "sample_set_id": "page-transcription/oj4ocrmt-swedish",
+      "report": "reports/lightonai--LightOnOCR-3-1B/page-transcription/oj4ocrmt-swedish.json",
+      "sha256": "2161e1cece2a0fd280941d44eca5428cf61770a21bc4ce9be5da90ba1acd14df",
+      "samples": 100,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.018115542121960815,
+        "wer": 0.043462381300219136
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-3-1B",
+      "run_id": "lighton_hf_20261125",
+      "sample_set_id": "page-transcription/nasjonalt-vitenarkiv",
+      "report": "reports/lightonai--LightOnOCR-3-1B/page-transcription/nasjonalt-vitenarkiv.json",
+      "sha256": "f2064a0fc55b0360c62a5d3cffb8a72a84ee26444ed01bc700859a1025b6cab3",
+      "samples": 100,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.1916927530378,
+        "wer": 0.18290926548247718
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-3-1B",
+      "run_id": "lighton_hf_20261125",
+      "sample_set_id": "page-transcription/danish-fraktur",
+      "report": "reports/lightonai--LightOnOCR-3-1B/page-transcription/danish-fraktur.json",
+      "sha256": "b7e3de8eaffea9da05efa094419318724a3399e9b8e41d7871652eaddf398382",
+      "samples": 20,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.03409842259374705,
+        "wer": 0.1605491734379378
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-3-4B",
+      "run_id": "lighton_hf_20261125",
+      "sample_set_id": "line-recognition/norhand",
+      "report": "reports/lightonai--LightOnOCR-3-4B/line-recognition/norhand.json",
+      "sha256": "eba5952a21d6e46818828aac47d044202a13e7017c4bc663f0d15784d81b930e",
+      "samples": 1000,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 1.9638558147121188,
+        "wer": 2.1613198900091657
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-3-4B",
+      "run_id": "lighton_hf_20261125",
+      "sample_set_id": "line-recognition/danish-typewritten",
+      "report": "reports/lightonai--LightOnOCR-3-4B/line-recognition/danish-typewritten.json",
+      "sha256": "46fe21d399cefa4b09cfe24608158874e88e48119c7e19b86e7dd7adaec8fc49",
+      "samples": 1000,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.13982529403457805,
+        "wer": 0.19085070127146414
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-3-4B",
+      "run_id": "lighton_hf_20261125",
+      "sample_set_id": "line-recognition/modern-danish",
+      "report": "reports/lightonai--LightOnOCR-3-4B/line-recognition/modern-danish.json",
+      "sha256": "883ec9238f4509191882b10ff5f186c93efdfeaff4b8563a72d692fe8132ee3e",
+      "samples": 977,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.27533686601059804,
+        "wer": 0.44584517045454547
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-3-4B",
+      "run_id": "lighton_hf_20261125",
+      "sample_set_id": "line-recognition/riksarkivet-ood",
+      "report": "reports/lightonai--LightOnOCR-3-4B/line-recognition/riksarkivet-ood.json",
+      "sha256": "2d334f82d3f2acf28d3d121a5b63a8d62cd7d87f9f8a7c799edbf5172ade55be",
+      "samples": 1000,
+      "failed_samples": 7,
+      "corpus_metrics": {
+        "cer": 1.1821370817265828,
+        "wer": 1.5726231031279034
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-3-4B",
+      "run_id": "lighton_hf_20261125",
+      "sample_set_id": "line-recognition/swedish-fraktur",
+      "report": "reports/lightonai--LightOnOCR-3-4B/line-recognition/swedish-fraktur.json",
+      "sha256": "548a8d904d4689a7dca860614738506b0534b97ed48a23d13c0a1a178afd3632",
+      "samples": 1000,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.06474704967523556,
+        "wer": 0.25142045454545453
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-3-4B",
+      "run_id": "lighton_hf_20261125",
+      "sample_set_id": "line-recognition/historical-danish",
+      "report": "reports/lightonai--LightOnOCR-3-4B/line-recognition/historical-danish.json",
+      "sha256": "2792f965bcaeb46f8a22318a095e15a07bb6ff5e484822c95a1f881f4c6a45db",
+      "samples": 1000,
+      "failed_samples": 2,
+      "corpus_metrics": {
+        "cer": 1.5153577272051169,
+        "wer": 1.9096303057964399
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-3-4B",
+      "run_id": "lighton_hf_20261125",
+      "sample_set_id": "page-transcription/modern-danish",
+      "report": "reports/lightonai--LightOnOCR-3-4B/page-transcription/modern-danish.json",
+      "sha256": "484b24464ec81796c0a935cc06f0598330c82fb2fc2047049859aabec7cd22ab",
+      "samples": 100,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.059884656652360514,
+        "wer": 0.1537838931606637
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-3-4B",
+      "run_id": "lighton_hf_20261125",
+      "sample_set_id": "page-transcription/historical-danish",
+      "report": "reports/lightonai--LightOnOCR-3-4B/page-transcription/historical-danish.json",
+      "sha256": "0dd60a6e3ab3d1bcf7963879d752166a706244d68e4df70f7ec985ea4eaadc01",
+      "samples": 100,
+      "failed_samples": 3,
+      "corpus_metrics": {
+        "cer": 0.39410120770535984,
+        "wer": 0.635650283654101
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-3-4B",
+      "run_id": "lighton_hf_20261125",
+      "sample_set_id": "page-transcription/oj4ocrmt-danish",
+      "report": "reports/lightonai--LightOnOCR-3-4B/page-transcription/oj4ocrmt-danish.json",
+      "sha256": "d003a0e784cbda1de9f1472c965327a3911a960684325f4203326827ea3175fe",
+      "samples": 100,
+      "failed_samples": 22,
+      "corpus_metrics": {
+        "cer": 0.27844153202453364,
+        "wer": 0.30116536065903154
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-3-4B",
+      "run_id": "lighton_hf_20261125",
+      "sample_set_id": "page-transcription/oj4ocrmt-swedish",
+      "report": "reports/lightonai--LightOnOCR-3-4B/page-transcription/oj4ocrmt-swedish.json",
+      "sha256": "63dee9cd0d6db6a8ba098085873df71564387df93ef07d44ff0ddbc4bbb76f81",
+      "samples": 100,
+      "failed_samples": 18,
+      "corpus_metrics": {
+        "cer": 0.22739377884944656,
+        "wer": 0.25277980683386087
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-3-4B",
+      "run_id": "lighton_hf_20261125",
+      "sample_set_id": "page-transcription/nasjonalt-vitenarkiv",
+      "report": "reports/lightonai--LightOnOCR-3-4B/page-transcription/nasjonalt-vitenarkiv.json",
+      "sha256": "6a198f200c9a44d63c9dffddab72a60183ce37691761de3494c9c80f5e524c7d",
+      "samples": 100,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.17617076114501137,
+        "wer": 0.1772169261367533
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-3-4B",
+      "run_id": "lighton_hf_20261125",
+      "sample_set_id": "page-transcription/danish-fraktur",
+      "report": "reports/lightonai--LightOnOCR-3-4B/page-transcription/danish-fraktur.json",
+      "sha256": "86e20680168921fa23ce0400f70a3c6435d043df58a64fc52b5ebe585446a385",
+      "samples": 20,
+      "failed_samples": 1,
+      "corpus_metrics": {
+        "cer": 0.09436100878435817,
+        "wer": 0.20902213505183526
+      }
+    },
+    {
+      "model_id": "PleIAs/Pleias-OCR",
+      "run_id": "pleias_20261214",
+      "sample_set_id": "line-recognition/norhand",
+      "report": "reports/PleIAs--Pleias-OCR/line-recognition/norhand.json",
+      "sha256": "cea132f195cb1c102e3464e6845813c9df1c6f6775a4b8c67ddc8929bcf5c79e",
+      "samples": 1000,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.14529440548034578,
+        "wer": 0.41136571952337303
+      }
+    },
+    {
+      "model_id": "PleIAs/Pleias-OCR",
+      "run_id": "pleias_20261214",
+      "sample_set_id": "line-recognition/danish-typewritten",
+      "report": "reports/PleIAs--Pleias-OCR/line-recognition/danish-typewritten.json",
+      "sha256": "ffc52625bf30efbbb50d67f9587e0ec28498eb58e5faa3af52d63bc5c7bc8981",
+      "samples": 1000,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.07022534245193568,
+        "wer": 0.25022938786210513
+      }
+    },
+    {
+      "model_id": "PleIAs/Pleias-OCR",
+      "run_id": "pleias_20261214",
+      "sample_set_id": "line-recognition/modern-danish",
+      "report": "reports/PleIAs--Pleias-OCR/line-recognition/modern-danish.json",
+      "sha256": "646d01c8402091c2bbc3bac05b307af1d4766ab5ba6e00940c06d74968c51421",
+      "samples": 977,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.24211960635881907,
+        "wer": 0.5852272727272727
+      }
+    },
+    {
+      "model_id": "PleIAs/Pleias-OCR",
+      "run_id": "pleias_20261214",
+      "sample_set_id": "line-recognition/riksarkivet-ood",
+      "report": "reports/PleIAs--Pleias-OCR/line-recognition/riksarkivet-ood.json",
+      "sha256": "784e4d9bf5bc1d3b54b7992a0db2294d71658cac4489870dd2ef1cf080ce071d",
+      "samples": 1000,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.45483269063316334,
+        "wer": 0.6796221740476928
+      }
+    },
+    {
+      "model_id": "PleIAs/Pleias-OCR",
+      "run_id": "pleias_20261214",
+      "sample_set_id": "line-recognition/swedish-fraktur",
+      "report": "reports/PleIAs--Pleias-OCR/line-recognition/swedish-fraktur.json",
+      "sha256": "fce6e46df318ba8c8c32766283bcdd88a173dbb0a8ca4d607fd9e3dce19ec572",
+      "samples": 1000,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.07483304363736164,
+        "wer": 0.29644886363636364
+      }
+    },
+    {
+      "model_id": "PleIAs/Pleias-OCR",
+      "run_id": "pleias_20261214",
+      "sample_set_id": "line-recognition/historical-danish",
+      "report": "reports/PleIAs--Pleias-OCR/line-recognition/historical-danish.json",
+      "sha256": "1c6164045144c0c64fe5e574f253a6db05488b31504000ee905d20928449315a",
+      "samples": 1000,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.18600327234865388,
+        "wer": 0.5401643085349156
+      }
+    },
+    {
+      "model_id": "PleIAs/Pleias-OCR",
+      "run_id": "pleias_20261214",
+      "sample_set_id": "page-transcription/modern-danish",
+      "report": "reports/PleIAs--Pleias-OCR/page-transcription/modern-danish.json",
+      "sha256": "311720502ac96298f589c709f3e0d3833214923ae3b891a5141a20905120083a",
+      "samples": 100,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.21834763948497854,
+        "wer": 0.5609065155807366
+      }
+    },
+    {
+      "model_id": "PleIAs/Pleias-OCR",
+      "run_id": "pleias_20261214",
+      "sample_set_id": "page-transcription/historical-danish",
+      "report": "reports/PleIAs--Pleias-OCR/page-transcription/historical-danish.json",
+      "sha256": "f2e83a84bb9654a8eba848fa2bbac7e7cc54c686c4d848f630b9eba0e40c4db2",
+      "samples": 100,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.5250856705592707,
+        "wer": 0.8989979322411324
+      }
+    },
+    {
+      "model_id": "PleIAs/Pleias-OCR",
+      "run_id": "pleias_20261214",
+      "sample_set_id": "page-transcription/oj4ocrmt-danish",
+      "report": "reports/PleIAs--Pleias-OCR/page-transcription/oj4ocrmt-danish.json",
+      "sha256": "5df832ca9198352f146aced8162617b356d247ed484d835adefa69b564d07730",
+      "samples": 100,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.025728677856160106,
+        "wer": 0.052742616033755275
+      }
+    },
+    {
+      "model_id": "PleIAs/Pleias-OCR",
+      "run_id": "pleias_20261214",
+      "sample_set_id": "page-transcription/oj4ocrmt-swedish",
+      "report": "reports/PleIAs--Pleias-OCR/page-transcription/oj4ocrmt-swedish.json",
+      "sha256": "f51bcda6b922a9d8a74e6429f88289e5dd7a1aadf8a7495c2fef42b575908b3c",
+      "samples": 100,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.022785225687221765,
+        "wer": 0.04959013067121175
+      }
+    },
+    {
+      "model_id": "PleIAs/Pleias-OCR",
+      "run_id": "pleias_20261214",
+      "sample_set_id": "page-transcription/nasjonalt-vitenarkiv",
+      "report": "reports/PleIAs--Pleias-OCR/page-transcription/nasjonalt-vitenarkiv.json",
+      "sha256": "ffe90c98dde2f79c0028185e1781f2c6a18b67e218b194f02985c1caa5c70dcc",
+      "samples": 100,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.17193923919158696,
+        "wer": 0.16158013853645153
+      }
+    },
+    {
+      "model_id": "PleIAs/Pleias-OCR",
+      "run_id": "pleias_20261214",
+      "sample_set_id": "page-transcription/danish-fraktur",
+      "report": "reports/PleIAs--Pleias-OCR/page-transcription/danish-fraktur.json",
+      "sha256": "b718462adf8df8df1bd8b8589d8d3641e4b574c195af1c8f87ba389a9e7550c0",
+      "samples": 20,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.05936525928024936,
+        "wer": 0.2841131969739423
+      }
+    },
+    {
+      "model_id": "PleIAs/Pleias-OCR-Extended",
+      "run_id": "pleias_20261214",
+      "sample_set_id": "line-recognition/norhand",
+      "report": "reports/PleIAs--Pleias-OCR-Extended/line-recognition/norhand.json",
+      "sha256": "6b8005459dd7e9e69278696b731dd366e5cf6f1a413f830122c19547aeaf00ba",
+      "samples": 1000,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.1168814222802153,
+        "wer": 0.29422548120989916
+      }
+    },
+    {
+      "model_id": "PleIAs/Pleias-OCR-Extended",
+      "run_id": "pleias_20261214",
+      "sample_set_id": "line-recognition/danish-typewritten",
+      "report": "reports/PleIAs--Pleias-OCR-Extended/line-recognition/danish-typewritten.json",
+      "sha256": "44ae360a009d6d11376aab7338448c540b4904ce3abb13acf388b43a5704c4f2",
+      "samples": 1000,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.07024551635094514,
+        "wer": 0.2503604666404509
+      }
+    },
+    {
+      "model_id": "PleIAs/Pleias-OCR-Extended",
+      "run_id": "pleias_20261214",
+      "sample_set_id": "line-recognition/modern-danish",
+      "report": "reports/PleIAs--Pleias-OCR-Extended/line-recognition/modern-danish.json",
+      "sha256": "bbed4ab5b53b0daf6529a8a6e47446a0a2a93b5e412967419ad99720997f3d32",
+      "samples": 977,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.2231339894019682,
+        "wer": 0.5106534090909091
+      }
+    },
+    {
+      "model_id": "PleIAs/Pleias-OCR-Extended",
+      "run_id": "pleias_20261214",
+      "sample_set_id": "line-recognition/riksarkivet-ood",
+      "report": "reports/PleIAs--Pleias-OCR-Extended/line-recognition/riksarkivet-ood.json",
+      "sha256": "639097d95a3289f11dfb16f07e61396d67a4e06e43844537306e242c41221696",
+      "samples": 1000,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.43530289837044406,
+        "wer": 0.6008052028491793
+      }
+    },
+    {
+      "model_id": "PleIAs/Pleias-OCR-Extended",
+      "run_id": "pleias_20261214",
+      "sample_set_id": "line-recognition/swedish-fraktur",
+      "report": "reports/PleIAs--Pleias-OCR-Extended/line-recognition/swedish-fraktur.json",
+      "sha256": "18d0b689cfbefa700ad325d2f70d8d3f1b73ffa1b7bf545bf97e57607a350290",
+      "samples": 1000,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.07462720702588967,
+        "wer": 0.29573863636363634
+      }
+    },
+    {
+      "model_id": "PleIAs/Pleias-OCR-Extended",
+      "run_id": "pleias_20261214",
+      "sample_set_id": "line-recognition/historical-danish",
+      "report": "reports/PleIAs--Pleias-OCR-Extended/line-recognition/historical-danish.json",
+      "sha256": "062522b2228a73f7eebb42fd3d276691c1631a22f68323a855e34f4596551133",
+      "samples": 1000,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.1594898110962368,
+        "wer": 0.43655864901871294
+      }
+    },
+    {
+      "model_id": "PleIAs/Pleias-OCR-Extended",
+      "run_id": "pleias_20261214",
+      "sample_set_id": "page-transcription/modern-danish",
+      "report": "reports/PleIAs--Pleias-OCR-Extended/page-transcription/modern-danish.json",
+      "sha256": "552a006b5f77da9f17ce141b869574f6045631f49bc4d474450b1e548c2fb066",
+      "samples": 100,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.18864002145922748,
+        "wer": 0.4496155402670983
+      }
+    },
+    {
+      "model_id": "PleIAs/Pleias-OCR-Extended",
+      "run_id": "pleias_20261214",
+      "sample_set_id": "page-transcription/historical-danish",
+      "report": "reports/PleIAs--Pleias-OCR-Extended/page-transcription/historical-danish.json",
+      "sha256": "818d1ce61ab5e24f9a54ad34174b208fa953db8a433f0f3a14b32188191ec350",
+      "samples": 100,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.4810027614199687,
+        "wer": 0.7841047664492868
+      }
+    },
+    {
+      "model_id": "PleIAs/Pleias-OCR-Extended",
+      "run_id": "pleias_20261214",
+      "sample_set_id": "page-transcription/oj4ocrmt-danish",
+      "report": "reports/PleIAs--Pleias-OCR-Extended/page-transcription/oj4ocrmt-danish.json",
+      "sha256": "9be7ab95f9325c582bb16a01851e650d7e836f0ede1d907a8fda6e5af4bb9369",
+      "samples": 100,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.025728677856160106,
+        "wer": 0.052742616033755275
+      }
+    },
+    {
+      "model_id": "PleIAs/Pleias-OCR-Extended",
+      "run_id": "pleias_20261214",
+      "sample_set_id": "page-transcription/oj4ocrmt-swedish",
+      "report": "reports/PleIAs--Pleias-OCR-Extended/page-transcription/oj4ocrmt-swedish.json",
+      "sha256": "450fb04c94ae8b2007bd08ce223fce8c0c305a9a75358cd3d97f4cb42bf21b50",
+      "samples": 100,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.022785225687221765,
+        "wer": 0.04959013067121175
+      }
+    },
+    {
+      "model_id": "PleIAs/Pleias-OCR-Extended",
+      "run_id": "pleias_20261214",
+      "sample_set_id": "page-transcription/nasjonalt-vitenarkiv",
+      "report": "reports/PleIAs--Pleias-OCR-Extended/page-transcription/nasjonalt-vitenarkiv.json",
+      "sha256": "a89b2fe1aeac992f9d195c5cd1029fbf8d426289ded4dff474d806e485c9ff3d",
+      "samples": 100,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.17193923919158696,
+        "wer": 0.16158013853645153
+      }
+    },
+    {
+      "model_id": "PleIAs/Pleias-OCR-Extended",
+      "run_id": "pleias_20261214",
+      "sample_set_id": "page-transcription/danish-fraktur",
+      "report": "reports/PleIAs--Pleias-OCR-Extended/page-transcription/danish-fraktur.json",
+      "sha256": "56853836f8a04887185014bac4f2bfa1d2876f7d335efba6c720ea7df1e24e35",
+      "samples": 20,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.05936525928024936,
+        "wer": 0.2841131969739423
+      }
+    },
+    {
+      "model_id": "PleIAs/Pleias-OCR-Handwriting",
+      "run_id": "pleias_handwriting_20261215",
+      "sample_set_id": "line-recognition/norhand",
+      "report": "reports/PleIAs--Pleias-OCR-Handwriting/line-recognition/norhand.json",
+      "sha256": "8dc83118ccd234750748340e88a21d5e30a49e038810fa98f1705fbd3fbdb434",
+      "samples": 1000,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.11084651769694992,
+        "wer": 0.3770852428964253
+      }
+    },
+    {
+      "model_id": "PleIAs/Pleias-OCR-Handwriting",
+      "run_id": "pleias_handwriting_20261215",
+      "sample_set_id": "line-recognition/modern-danish",
+      "report": "reports/PleIAs--Pleias-OCR-Handwriting/line-recognition/modern-danish.json",
+      "sha256": "434ca1a371551d8939d6ae80ee24c4420741b625910d4e879e886e6ff3374006",
+      "samples": 977,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.14576835730507193,
+        "wer": 0.43359375
+      }
+    },
+    {
+      "model_id": "PleIAs/Pleias-OCR-Handwriting",
+      "run_id": "pleias_handwriting_20261215",
+      "sample_set_id": "line-recognition/riksarkivet-ood",
+      "report": "reports/PleIAs--Pleias-OCR-Handwriting/line-recognition/riksarkivet-ood.json",
+      "sha256": "bf751d371b5eb4595ee16c5b643f74b2e5004d25b1832906f825f83d65c64013",
+      "samples": 1000,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.16865281751461625,
+        "wer": 0.5442861567048621
+      }
+    },
+    {
+      "model_id": "PleIAs/Pleias-OCR-Handwriting",
+      "run_id": "pleias_handwriting_20261215",
+      "sample_set_id": "line-recognition/historical-danish",
+      "report": "reports/PleIAs--Pleias-OCR-Handwriting/line-recognition/historical-danish.json",
+      "sha256": "a979ff57aeed4642709ee10e46565bf39bbf37696202a58a6eab4b339e2e663e",
+      "samples": 1000,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.17183549010858248,
+        "wer": 0.5193975353719763
+      }
+    },
+    {
+      "model_id": "PleIAs/Pleias-OCR-Handwriting-LM",
+      "run_id": "pleias_handwriting_20261215",
+      "sample_set_id": "line-recognition/norhand",
+      "report": "reports/PleIAs--Pleias-OCR-Handwriting-LM/line-recognition/norhand.json",
+      "sha256": "78a4f74b743aeed08f4aeb6089d3d4337cfcc84b17ea3ff2de88338ee4f9234b",
+      "samples": 1000,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.0800195726635133,
+        "wer": 0.2507791017415215
+      }
+    },
+    {
+      "model_id": "PleIAs/Pleias-OCR-Handwriting-LM",
+      "run_id": "pleias_handwriting_20261215",
+      "sample_set_id": "line-recognition/modern-danish",
+      "report": "reports/PleIAs--Pleias-OCR-Handwriting-LM/line-recognition/modern-danish.json",
+      "sha256": "631f0f6248a31572e5504c62c380b092b632f316a3659a7c2c3664fdf78ee163",
+      "samples": 977,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.1132778198334595,
+        "wer": 0.3064630681818182
+      }
+    },
+    {
+      "model_id": "PleIAs/Pleias-OCR-Handwriting-LM",
+      "run_id": "pleias_handwriting_20261215",
+      "sample_set_id": "line-recognition/riksarkivet-ood",
+      "report": "reports/PleIAs--Pleias-OCR-Handwriting-LM/line-recognition/riksarkivet-ood.json",
+      "sha256": "2108c515c30227d573a33ed66e29f7fbd175225c5fc46fce760beb4ad550167c",
+      "samples": 1000,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.1359870630675457,
+        "wer": 0.41591824094146795
+      }
+    },
+    {
+      "model_id": "PleIAs/Pleias-OCR-Handwriting-LM",
+      "run_id": "pleias_handwriting_20261215",
+      "sample_set_id": "line-recognition/historical-danish",
+      "report": "reports/PleIAs--Pleias-OCR-Handwriting-LM/line-recognition/historical-danish.json",
+      "sha256": "837f39ddd6d5a5ff193f7810e7c209ad48d23d9c24de19e98dba4bfec14220bd",
+      "samples": 1000,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.14457831325301204,
+        "wer": 0.41259698767685987
       }
     }
   ],
