@@ -66,7 +66,7 @@
       "run_id": "mvp_20260917",
       "sample_set_id": "line-recognition/swedish-fraktur",
       "report": "reports/EasyOCR--Scandinavian/line-recognition/swedish-fraktur.json",
-      "sha256": "1c7de562a3a17343bfd45eceacb5cd9c67f21fab1c25ebb16fc53b2eb8b2a956",
+      "sha256": "d56b29d5e9ba734eb1de90e9a9d864f162d1387d861599b60ca5d60cb9d74af1",
       "samples": 1000,
       "failed_samples": 0,
       "corpus_metrics": {
@@ -144,12 +144,12 @@
       "run_id": "mvp_20260917",
       "sample_set_id": "line-recognition/swedish-fraktur",
       "report": "reports/Riksarkivet--trocr-base-handwritten-hist-swe-2/line-recognition/swedish-fraktur.json",
-      "sha256": "4654cec42f01ea94fa3e70357a8d2f7f1b063931c87d33f3a93e867e73655977",
+      "sha256": "0899f5eaeddbb5bbb7bd226951e2e25c1e4bd6782551e953f85508900876a8d2",
       "samples": 1000,
       "failed_samples": 0,
       "corpus_metrics": {
-        "cer": 0.14415424023419632,
-        "wer": 0.4211647727272727
+        "cer": 0.12889946025066326,
+        "wer": 0.36164772727272726
       }
     },
     {
@@ -222,12 +222,12 @@
       "run_id": "mvp_20260917",
       "sample_set_id": "line-recognition/swedish-fraktur",
       "report": "reports/Sprakbanken--TrOCR-norhand-v3/line-recognition/swedish-fraktur.json",
-      "sha256": "77939755b7dd893baf21b82d62200ce83973172f746631115c216af9b1dd6a4d",
+      "sha256": "6984976bf34068aaaddf33831318902479a27fff58770e365d981a629c613e4c",
       "samples": 1000,
       "failed_samples": 0,
       "corpus_metrics": {
-        "cer": 0.17926081785746958,
-        "wer": 0.5007102272727273
+        "cer": 0.17514408562803038,
+        "wer": 0.48863636363636365
       }
     },
     {
@@ -300,12 +300,12 @@
       "run_id": "mvp_20260917",
       "sample_set_id": "line-recognition/swedish-fraktur",
       "report": "reports/stepfun-ai--GOT-OCR-2.0-hf/line-recognition/swedish-fraktur.json",
-      "sha256": "986dbda18bfd8f5553127ea585d5f367a57c16563cf19370d339c5646e3e6e31",
+      "sha256": "2261cf79f063732f0e70842b431bfa29b2d19e2ded9515a0f20e066d6d04e9bb",
       "samples": 1000,
       "failed_samples": 0,
       "corpus_metrics": {
-        "cer": 1.1267267404629038,
-        "wer": 1.3438920454545455
+        "cer": 1.1265666453206478,
+        "wer": 1.34375
       }
     },
     {
@@ -443,12 +443,12 @@
       "run_id": "mvp_20260917",
       "sample_set_id": "line-recognition/swedish-fraktur",
       "report": "reports/zai-org--GLM-OCR/line-recognition/swedish-fraktur.json",
-      "sha256": "d8a5a256e89a4b973c95d90d59d9b09d40f47d2ba1677ed54d0ab2d1c5322e09",
+      "sha256": "e983baa69ae5877015ae64276d3563573493263e3148955e4e3f198ec8396afe",
       "samples": 1000,
       "failed_samples": 0,
       "corpus_metrics": {
-        "cer": 0.0655703961211234,
-        "wer": 0.25696022727272727
+        "cer": 0.05980697099990852,
+        "wer": 0.23494318181818183
       }
     },
     {
@@ -586,12 +586,12 @@
       "run_id": "mvp_20260917",
       "sample_set_id": "line-recognition/swedish-fraktur",
       "report": "reports/PaddlePaddle--PaddleOCR-VL-1.6/line-recognition/swedish-fraktur.json",
-      "sha256": "f55f7e9d3fce8f1e6fa9eb79239ebf133d6cabc5c53da0ee778911fe156494b4",
+      "sha256": "9f4d2ac49ba6d6d791dda616ca695b8cf44a5834c57312b241b29629cdf6b5b8",
       "samples": 1000,
       "failed_samples": 0,
       "corpus_metrics": {
-        "cer": 0.1364696734059098,
-        "wer": 0.4323863636363636
+        "cer": 0.12695544780898363,
+        "wer": 0.4041193181818182
       }
     },
     {
@@ -664,12 +664,12 @@
       "run_id": "mvp_20260917",
       "sample_set_id": "line-recognition/swedish-fraktur",
       "report": "reports/Qwen--Qwen2-VL-2B-Instruct/line-recognition/swedish-fraktur.json",
-      "sha256": "7be1fcc9c9aa17ba02f6937314c8a731e4c6dd12ceadba80d3659da8ee2d7d8d",
+      "sha256": "dde2d25f4226ae3172729160e7ab529e5472e88394430980201926833115a00d",
       "samples": 1000,
       "failed_samples": 0,
       "corpus_metrics": {
-        "cer": 0.13347360717226237,
-        "wer": 0.3886363636363636
+        "cer": 0.12075747873021682,
+        "wer": 0.33636363636363636
       }
     },
     {
@@ -807,12 +807,12 @@
       "run_id": "mvp_20260917",
       "sample_set_id": "line-recognition/swedish-fraktur",
       "report": "reports/Qwen--Qwen3-VL-2B-Instruct/line-recognition/swedish-fraktur.json",
-      "sha256": "b9c1027c249f0cdf2926e93a68ecfccf2f96a1e5fac9c927c44840cbe742e0cf",
+      "sha256": "94c66ad837ee71fe1fb4fb176a52a33a14423470a17f9f85e68d4c480dc9a00c",
       "samples": 1000,
       "failed_samples": 0,
       "corpus_metrics": {
-        "cer": 0.2889488610374165,
-        "wer": 0.45340909090909093
+        "cer": 0.2791830573598024,
+        "wer": 0.41321022727272727
       }
     },
     {
@@ -950,12 +950,12 @@
       "run_id": "mvp_20260917",
       "sample_set_id": "line-recognition/swedish-fraktur",
       "report": "reports/Qwen--Qwen3-VL-4B-Instruct/line-recognition/swedish-fraktur.json",
-      "sha256": "1fb7ab803950f2e5ed381c9360aa2e82ca0011a1b5e78dec8d3c8dc33037318f",
+      "sha256": "9a94488e426ddaa8da2ecfa3b2a580336cd7b746641fe0197407a1fa9c9bc04c",
       "samples": 1000,
       "failed_samples": 2,
       "corpus_metrics": {
-        "cer": 0.307268319458421,
-        "wer": 0.4580965909090909
+        "cer": 0.2994693989570945,
+        "wer": 0.4269886363636364
       }
     },
     {
@@ -1093,12 +1093,12 @@
       "run_id": "mvp_20260917",
       "sample_set_id": "line-recognition/swedish-fraktur",
       "report": "reports/Qwen--Qwen2-VL-7B-Instruct/line-recognition/swedish-fraktur.json",
-      "sha256": "c1f8390576ee6358f37fd8b6dc76119415358d0a62fd0abf8471a38374a9f3f7",
+      "sha256": "2dc6bd498c67fc56cc143503e0104a1f20bb59af1e87c0ded48876de89250d8e",
       "samples": 1000,
       "failed_samples": 0,
       "corpus_metrics": {
-        "cer": 0.0708306650809624,
-        "wer": 0.27372159090909093
+        "cer": 0.05797731223126887,
+        "wer": 0.2177556818181818
       }
     },
     {
@@ -1236,7 +1236,7 @@
       "run_id": "mvp_20260917",
       "sample_set_id": "line-recognition/swedish-fraktur",
       "report": "reports/Tesseract--tessdata_best-dan/line-recognition/swedish-fraktur.json",
-      "sha256": "23da3b298132db8a68c5bbb47d18d5f3d129d96874b50931204e1ff07fe8fbb6",
+      "sha256": "14c5e5fdccf271955d8fa39fbce1fa0b060e5dacd04da3d571338f03b537fe23",
       "samples": 1000,
       "failed_samples": 0,
       "corpus_metrics": {
@@ -1379,12 +1379,12 @@
       "run_id": "mvp_20260917",
       "sample_set_id": "line-recognition/swedish-fraktur",
       "report": "reports/Tesseract--tessdata_best-nor/line-recognition/swedish-fraktur.json",
-      "sha256": "bff33dcfc516f80e31a6c9f528a929d4ad280694af6f8c01b869fe091c2f05e6",
+      "sha256": "facda0b72dfcce06214840d5067de8d11e3518666edc0fd99b1187486ced274f",
       "samples": 1000,
       "failed_samples": 0,
       "corpus_metrics": {
-        "cer": 0.17777422010794985,
-        "wer": 0.48480113636363636
+        "cer": 0.17768273716951788,
+        "wer": 0.48465909090909093
       }
     },
     {
@@ -1522,11 +1522,11 @@
       "run_id": "mvp_20260917",
       "sample_set_id": "line-recognition/swedish-fraktur",
       "report": "reports/Tesseract--tessdata_best-swe/line-recognition/swedish-fraktur.json",
-      "sha256": "056481d3823eae7434985d5ca6259819cb3828d15f8e22a8eb08cc8abf3e29ff",
+      "sha256": "65899d3dab0c5a0cf7ec52f406c0b2fb56d7387f2b953a7999f38520dcb80952",
       "samples": 1000,
       "failed_samples": 0,
       "corpus_metrics": {
-        "cer": 0.17198792425212697,
+        "cer": 0.171919312048303,
         "wer": 0.4342329545454545
       }
     },
@@ -2068,12 +2068,12 @@
       "run_id": "new_models_20260919",
       "sample_set_id": "line-recognition/swedish-fraktur",
       "report": "reports/HuggingFaceTB--SmolVLM2-2.2B-Instruct/line-recognition/swedish-fraktur.json",
-      "sha256": "b9578ad9bebe534aeaf3f9182c3df8ff58895f19e4d93a022f45d0723d87ccd6",
+      "sha256": "e7662664a839ec47dc7f9934243acda162436281950c66418ed7d9e0bf6092b1",
       "samples": 1000,
       "failed_samples": 53,
       "corpus_metrics": {
-        "cer": 0.5021269783185436,
-        "wer": 0.813778409090909
+        "cer": 0.5014408562803038,
+        "wer": 0.8134943181818182
       }
     },
     {
@@ -2081,12 +2081,12 @@
       "run_id": "new_models_20260919",
       "sample_set_id": "line-recognition/swedish-fraktur",
       "report": "reports/google--gemma-4-E2B-it/line-recognition/swedish-fraktur.json",
-      "sha256": "0a2891b4358cb30bdb22dded6eaab17d97e624869416677339a7fda040beca50",
+      "sha256": "3f82030b8598edf1dd64e3e8fe49838df7cbc5138a6f55a11b7a6889785a0106",
       "samples": 1000,
       "failed_samples": 0,
       "corpus_metrics": {
-        "cer": 0.08267770560790412,
-        "wer": 0.30170454545454545
+        "cer": 0.06781172811270698,
+        "wer": 0.24630681818181818
       }
     },
     {
@@ -2094,12 +2094,12 @@
       "run_id": "new_models_20260919",
       "sample_set_id": "line-recognition/swedish-fraktur",
       "report": "reports/google--gemma-3-4b-it/line-recognition/swedish-fraktur.json",
-      "sha256": "27235176ce4c617ce4b56455fcd64843e4e7c361caec8d404c5a7c4762847164",
+      "sha256": "74eb364d8f56411d5f7a8d8182ad1ab35b674046ccb2abeb2477d86835338aeb",
       "samples": 1000,
       "failed_samples": 44,
       "corpus_metrics": {
-        "cer": 0.7296679169334919,
-        "wer": 1.0482954545454546
+        "cer": 0.7286616046107401,
+        "wer": 1.0478693181818182
       }
     },
     {
@@ -2107,12 +2107,12 @@
       "run_id": "new_models_20260919",
       "sample_set_id": "line-recognition/swedish-fraktur",
       "report": "reports/Qwen--Qwen3.5-2B/line-recognition/swedish-fraktur.json",
-      "sha256": "6ec6b723d06cf3b7642ab19b38f985554a0e46b80cac102fd8df5c0f83cf58f1",
+      "sha256": "acc0697123645d24f7bf800d1b443001626bb729823a996a001c6a9d3f224600",
       "samples": 1000,
       "failed_samples": 0,
       "corpus_metrics": {
-        "cer": 0.06595919860945934,
-        "wer": 0.2703125
+        "cer": 0.050475711279846305,
+        "wer": 0.2044034090909091
       }
     },
     {
@@ -2120,12 +2120,12 @@
       "run_id": "new_models_20260919",
       "sample_set_id": "line-recognition/swedish-fraktur",
       "report": "reports/datalab-to--chandra-ocr-2/line-recognition/swedish-fraktur.json",
-      "sha256": "92aa5f3005676e9a1962cbfb4e157636086821ee257a0d04baecc9bab48e8971",
+      "sha256": "4d03da48800c3785db8d06e8101944093098bef29c77d1e8fe8374ea7d9cc0aa",
       "samples": 1000,
       "failed_samples": 4,
       "corpus_metrics": {
-        "cer": 0.1010429054981246,
-        "wer": 0.29261363636363635
+        "cer": 0.08519348641478364,
+        "wer": 0.22443181818181818
       }
     },
     {
@@ -2133,12 +2133,12 @@
       "run_id": "new_models_20260919",
       "sample_set_id": "line-recognition/swedish-fraktur",
       "report": "reports/Qwen--Qwen3.5-4B/line-recognition/swedish-fraktur.json",
-      "sha256": "492ceb0a85aaea0366624d0fdc0f4d81ca3553fc62a9e011d1baae86643b4ed9",
+      "sha256": "e2333e93e55183ec144eafef6518ec5a1047e19e13b0cbd9b3c8362a3edc41ed",
       "samples": 1000,
       "failed_samples": 0,
       "corpus_metrics": {
-        "cer": 0.061224956545604246,
-        "wer": 0.2512784090909091
+        "cer": 0.046130271704327146,
+        "wer": 0.1846590909090909
       }
     },
     {
@@ -2146,12 +2146,12 @@
       "run_id": "new_models_20260919",
       "sample_set_id": "line-recognition/swedish-fraktur",
       "report": "reports/google--gemma-4-E4B-it/line-recognition/swedish-fraktur.json",
-      "sha256": "1de8e850bee733069ff56f2d4d2e9231414f0c861e66ddafe8ddf172e98b9491",
+      "sha256": "88e5bf565166e90ff10d9feea57c70a4ff2e5cb17bcaa41ddfba7444029a29cd",
       "samples": 1000,
       "failed_samples": 0,
       "corpus_metrics": {
-        "cer": 0.06721708901289909,
-        "wer": 0.2636363636363636
+        "cer": 0.051985179763974015,
+        "wer": 0.19744318181818182
       }
     },
     {
@@ -2744,12 +2744,12 @@
       "run_id": "mistral_20261001",
       "sample_set_id": "line-recognition/swedish-fraktur",
       "report": "reports/Mistral--mistral-ocr-4-1/line-recognition/swedish-fraktur.json",
-      "sha256": "25fb13c271d795ea7b405ef299fad19e2ae7d96fec1d6249ffcc10ce4ced8b83",
+      "sha256": "434be26f2f877ee02aa431d4aeceea9ad081a411a7db44110854045e50a19223",
       "samples": 1000,
       "failed_samples": 0,
       "corpus_metrics": {
-        "cer": 0.0817857469581923,
-        "wer": 0.2701704545454545
+        "cer": 0.0682920135394749,
+        "wer": 0.21306818181818182
       }
     },
     {
@@ -2822,12 +2822,12 @@
       "run_id": "gpt61_sol_full_20261002",
       "sample_set_id": "line-recognition/swedish-fraktur",
       "report": "reports/OpenAI--gpt-6.1-sol/line-recognition/swedish-fraktur.json",
-      "sha256": "77bbd99110ca895bf5799640012b5f3326d2123769f41276c4b22adfacce4fd6",
+      "sha256": "847d43facc626d388328ead182b7ea7f511df3726ecb0aa551ec5299020dc3cc",
       "samples": 1000,
       "failed_samples": 0,
       "corpus_metrics": {
-        "cer": 0.0499954258530784,
-        "wer": 0.20923295454545454
+        "cer": 0.03320830665080962,
+        "wer": 0.1262784090909091
       }
     },
     {
@@ -2900,7 +2900,7 @@
       "run_id": "danish_fraktur_top5_20261104",
       "sample_set_id": "page-transcription/danish-fraktur",
       "report": "reports/Qwen--Qwen3.5-4B/page-transcription/danish-fraktur.json",
-      "sha256": "115e8345f9ac903f7e1b7d81159e7e48c55582761d5118967dec9683117010ef",
+      "sha256": "de800c704666a19cb9153a03a655caabbfbbcef2da251391f452e65f039e7eba",
       "samples": 20,
       "failed_samples": 0,
       "corpus_metrics": {
@@ -2913,7 +2913,7 @@
       "run_id": "danish_fraktur_top5_20261104",
       "sample_set_id": "page-transcription/danish-fraktur",
       "report": "reports/zai-org--GLM-OCR/page-transcription/danish-fraktur.json",
-      "sha256": "f147618798c768ba9ef9588725d918b27355604084e64a732678b2dead2e2e43",
+      "sha256": "dfb97d12c8a783c2b5abba08a6d388221e5ebf19c3ee9089fadad10738f39e34",
       "samples": 20,
       "failed_samples": 0,
       "corpus_metrics": {
@@ -2926,7 +2926,7 @@
       "run_id": "danish_fraktur_top5_20261104",
       "sample_set_id": "page-transcription/danish-fraktur",
       "report": "reports/Qwen--Qwen3.5-2B/page-transcription/danish-fraktur.json",
-      "sha256": "62430516e0701847132814a7da759f31a4f63cc903055fab52ec5733bfa30d09",
+      "sha256": "a3cbf226643d4d6eae795eff04a2dfeb8772ec04d781215305934927b79780f3",
       "samples": 20,
       "failed_samples": 0,
       "corpus_metrics": {
@@ -2939,12 +2939,12 @@
       "run_id": "danish_fraktur_top5_20261104",
       "sample_set_id": "page-transcription/danish-fraktur",
       "report": "reports/google--gemma-4-E4B-it/page-transcription/danish-fraktur.json",
-      "sha256": "387efa51ff8d9ac94c316cc48a84c3148ce6847e0745a21438ff9523190712a4",
+      "sha256": "6cf3f505e622f260d3f4e21b370b4549c1ba900d69a204a5e356257c7c8de4ac",
       "samples": 20,
       "failed_samples": 0,
       "corpus_metrics": {
-        "cer": 0.02521960895437801,
-        "wer": 0.10927430652843934
+        "cer": 0.024747331633134976,
+        "wer": 0.10759316335107873
       }
     },
     {
@@ -2952,7 +2952,7 @@
       "run_id": "danish_fraktur_top5_20261104",
       "sample_set_id": "page-transcription/danish-fraktur",
       "report": "reports/Qwen--Qwen2-VL-7B-Instruct/page-transcription/danish-fraktur.json",
-      "sha256": "910b4d71bce2c95310199d2f21f9e579728e0568a3a0eec0b774c72f01905dfb",
+      "sha256": "78d93193286e0e9629553b2b0b3728ac5e3e982636e4bd7d0f0b28cba8ab3634",
       "samples": 20,
       "failed_samples": 0,
       "corpus_metrics": {
@@ -3017,12 +3017,12 @@
       "run_id": "lighton_hf_20261125",
       "sample_set_id": "line-recognition/swedish-fraktur",
       "report": "reports/lightonai--LightOnOCR-2-1B/line-recognition/swedish-fraktur.json",
-      "sha256": "68aae9be260e996b58b076b30860a512510f1dab431104c153a68a3a289155d8",
+      "sha256": "171668ee6b642a8dce510b6edef348539968c0a400610fcc897b6ae2eb0df645",
       "samples": 1000,
       "failed_samples": 22,
       "corpus_metrics": {
-        "cer": 0.18582471868996434,
-        "wer": 0.39019886363636364
+        "cer": 0.17306284877870276,
+        "wer": 0.3392045454545455
       }
     },
     {
@@ -3173,12 +3173,12 @@
       "run_id": "lighton_hf_20261125",
       "sample_set_id": "line-recognition/swedish-fraktur",
       "report": "reports/lightonai--LightOnOCR-3-0.8B/line-recognition/swedish-fraktur.json",
-      "sha256": "636edefc6d9c7e88f959666c493286d2c6ae5cddfc6bcb8f2b725f9241fd0125",
+      "sha256": "ee73fefe2c6ff85b79f84ca3206cb6339e7441075e033fef643591163496c82c",
       "samples": 1000,
       "failed_samples": 0,
       "corpus_metrics": {
-        "cer": 0.07746317811728112,
-        "wer": 0.28806818181818183
+        "cer": 0.06376360808709176,
+        "wer": 0.23423295454545454
       }
     },
     {
@@ -3329,12 +3329,12 @@
       "run_id": "lighton_hf_20261125",
       "sample_set_id": "line-recognition/swedish-fraktur",
       "report": "reports/lightonai--LightOnOCR-3-1B/line-recognition/swedish-fraktur.json",
-      "sha256": "29dd3eed88ee5932f3f4730c923cf1f1c22922ae894fe11c9302e295398f4a65",
+      "sha256": "2b7f63e416f8f3de26a17ee1277fe0e6083760057085be4dd08bb00d1e1dfc24",
       "samples": 1000,
       "failed_samples": 11,
       "corpus_metrics": {
-        "cer": 0.08919586497118287,
-        "wer": 0.28025568181818183
+        "cer": 0.07542768273716952,
+        "wer": 0.22642045454545454
       }
     },
     {
@@ -3485,12 +3485,12 @@
       "run_id": "lighton_hf_20261125",
       "sample_set_id": "line-recognition/swedish-fraktur",
       "report": "reports/lightonai--LightOnOCR-3-4B/line-recognition/swedish-fraktur.json",
-      "sha256": "548a8d904d4689a7dca860614738506b0534b97ed48a23d13c0a1a178afd3632",
+      "sha256": "248e1a19c2da1da706a8909a65fa1011d60d7507eb78f1a17b597b1cec42918e",
       "samples": 1000,
       "failed_samples": 0,
       "corpus_metrics": {
-        "cer": 0.06474704967523556,
-        "wer": 0.25142045454545453
+        "cer": 0.05026987466837435,
+        "wer": 0.18764204545454546
       }
     },
     {
@@ -3641,11 +3641,11 @@
       "run_id": "pleias_20261214",
       "sample_set_id": "line-recognition/swedish-fraktur",
       "report": "reports/PleIAs--Pleias-OCR/line-recognition/swedish-fraktur.json",
-      "sha256": "fce6e46df318ba8c8c32766283bcdd88a173dbb0a8ca4d607fd9e3dce19ec572",
+      "sha256": "55ee543d8d46cfbe42fcb83edf603d879a881b540fb3b1389fff790e2f43e929",
       "samples": 1000,
       "failed_samples": 0,
       "corpus_metrics": {
-        "cer": 0.07483304363736164,
+        "cer": 0.07469581922971366,
         "wer": 0.29644886363636364
       }
     },
@@ -3732,12 +3732,12 @@
       "run_id": "pleias_20261214",
       "sample_set_id": "page-transcription/danish-fraktur",
       "report": "reports/PleIAs--Pleias-OCR/page-transcription/danish-fraktur.json",
-      "sha256": "b718462adf8df8df1bd8b8589d8d3641e4b574c195af1c8f87ba389a9e7550c0",
+      "sha256": "2c3e29ef19fb21e8a470ab1082016d656cd6c474018da8d9de4503d5d5e31cb7",
       "samples": 20,
       "failed_samples": 0,
       "corpus_metrics": {
-        "cer": 0.05936525928024936,
-        "wer": 0.2841131969739423
+        "cer": 0.027533767828468877,
+        "wer": 0.1319697394228075
       }
     },
     {
@@ -3797,12 +3797,12 @@
       "run_id": "pleias_20261214",
       "sample_set_id": "line-recognition/swedish-fraktur",
       "report": "reports/PleIAs--Pleias-OCR-Extended/line-recognition/swedish-fraktur.json",
-      "sha256": "18d0b689cfbefa700ad325d2f70d8d3f1b73ffa1b7bf545bf97e57607a350290",
+      "sha256": "2d525450a9cae883b169f7c1dc164429ec2d86ab17e06ecbe2fa60221c1025a9",
       "samples": 1000,
       "failed_samples": 0,
       "corpus_metrics": {
-        "cer": 0.07462720702588967,
-        "wer": 0.29573863636363634
+        "cer": 0.0744899826182417,
+        "wer": 0.29545454545454547
       }
     },
     {
@@ -3888,12 +3888,12 @@
       "run_id": "pleias_20261214",
       "sample_set_id": "page-transcription/danish-fraktur",
       "report": "reports/PleIAs--Pleias-OCR-Extended/page-transcription/danish-fraktur.json",
-      "sha256": "56853836f8a04887185014bac4f2bfa1d2876f7d335efba6c720ea7df1e24e35",
+      "sha256": "09abfe259d82d2aeb1e2461409112b2bd79858a5ed73bbe331b1e904c8e3b7bd",
       "samples": 20,
       "failed_samples": 0,
       "corpus_metrics": {
-        "cer": 0.05936525928024936,
-        "wer": 0.2841131969739423
+        "cer": 0.027533767828468877,
+        "wer": 0.1319697394228075
       }
     },
     {

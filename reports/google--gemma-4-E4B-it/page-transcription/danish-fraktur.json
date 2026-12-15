@@ -12,8 +12,8 @@
   "successful_samples": 20,
   "failed_samples": 0,
   "corpus_metrics": {
-    "cer": 0.02521960895437801,
-    "wer": 0.10927430652843934
+    "cer": 0.024747331633134976,
+    "wer": 0.10759316335107873
   },
   "manifest_sha256": "2e951a866b3cc326d2fe6db71de7dc78271d686cba36684c1adc3d80f1079268",
   "source_revision": "1.0.0-draft",
@@ -22,15 +22,11 @@
   "reference_type": "annotated_text",
   "seed": null,
   "sampling_method": "All 20 pages in the frozen Danish Fraktur 1.0.0-draft manifest, original order",
-  "started_at": "2026-11-04T18:16:16.099271+00:00",
-  "code_revision": "4e0f28836389caa9014af38e5fda4b7a6f980bcb",
   "batch_size": 1,
-  "gpu_memory": {
-    "device": "NVIDIA GeForce RTX 3090",
-    "total_gib": 24.0,
-    "torch_peak_allocated_gib": 15.237,
-    "torch_peak_reserved_gib": 15.352
-  },
+  "started_at": "2026-11-04T18:16:16.099271+00:00",
+  "finished_at": "2026-11-04T18:23:38.827075+00:00",
+  "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+  "code_revision": "4e0f28836389caa9014af38e5fda4b7a6f980bcb",
   "implementation_sha256": {
     "models/model_registry.py": "4ebf18554c687dcb6b472afef84462abf4ae2574c06063f786624c908f93ffc4",
     "models/model_interface.py": "fa4d3444c33f6c6fd645d4bbabecac86b4a9cc4e9a5caeac9ca0caf295b4d217",
@@ -68,7 +64,6 @@
       "tensor_chunk_source": "file_readinto"
     }
   },
-  "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
   "failure_policy": {
     "version": "empty_prediction_v1",
     "failed_prediction": "",
@@ -76,7 +71,12 @@
     "retry_failed_samples": false,
     "completion": "all_selected_samples_have_an_attempt_record"
   },
-  "finished_at": "2026-11-04T18:23:38.827075+00:00",
+  "gpu_memory": {
+    "device": "NVIDIA GeForce RTX 3090",
+    "total_gib": 24.0,
+    "torch_peak_allocated_gib": 15.237,
+    "torch_peak_reserved_gib": 15.352
+  },
   "inference_settings": {
     "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
     "dtype": "torch.bfloat16",
@@ -426,8 +426,8 @@
       "name": "kierkegaard-1838-p033",
       "reference": "17 Fremtiden, og som nødvendigviis maa gribe Sam-\ntiden meget mere, end den har gjort, og derved maaskee komme til at virke heldbringende for den prosaiske Maade, paa hvilken Politiken hidtil er bleven behandlet. Efter saaledes at have givet vor Kikkert de be-\nhørige Udtræk, maae vi bede de ærede Læsere at lade Øiet følge med, naar vi rette den hen paa vor egent-\nlige Gjenstand: den af en temmelig betydelig literair Virksomhed ikke ufordeelagtigt bekjendte Digter Hr. H. C. Andersen, idet vi derved haabe os sikkrede mod den illusoriske Opfattelse og de Sandsebedrag, som det blotte Øie ofte er udsat for. Til at iagttage hans første Ungdoms enkelte virkelig skjønne lyriske Frembringelser, dertil trækker vor Kikkert ikke nok, hvorimod vi haabe, at Læserne ville give os Ret i den almindeligere Observation, at han i sin Lyrik ikke staaer betegnet som en ved et dybt Gemyt bemyndiget Choragus for en større Totalitæt, eller som et fuld-\ntonigt Organ for en Folke-Bevidsthed, eller endelig som en af Naturen skarpt udpræget Personlighed, der ikke har anden Ret til sine besynderlige Udbrud og sine besynderlige Fordringer til Verden end det Na-\nturens imprimatur, som Historien saa ofte ikke accepterer — men snarere som en gjennem en elegisk",
       "prediction": "17\n\nFremtiden, og som nødvendigvis maa gribe Sam-\ntiden meget mere, end den har gjort, og derved maaſke\nkomme til at virke heldbringende for den proſaiske\nMaade, paa hvilken Politiken hidtil er blevet behandlet.\nEfter saaledes at have givet vor Kiffert de be-\nhorige udtraaf, maae vi bede de ærede Læsere at lade\nDiet følge med, naar vi rette den hen paa vor egent-\nlige Genstand: den af en temmelig betydelig literair\nVirksomhed iffe ufordeelagtigt bekendte Digter Hr.\nH. C. Andersen, idet vi derved haabe os sikkerde\nmod den illuſoriske Opfatteſe og de Sandsebedrag,\nsom det blotte Die ofte er udsat for. Til at iagttage\nhans første ungdoms enkelte virkelig ſkjønne lyriske\nFrembringelser, hertil træffer vor Kiffert iffe nok,\nhvorimod vi haabe, at Læserne ville give os Ret i\nden almindeligere Observation, at han i sin Lyrik iffe\nstaaer betegnet som en ved et dybt Gemyt hemyndiget\nChoragus for en større Totalitet, eller som et fuld-\ntonigt Organ for en Folke=Bevidſhed, eller endelig\nsom en af Naturen ſkarpt udpræget Personlighed, der\niffe har anden Ret til sine beſynderlige Udbrud og\nsine beſynderlige Fordringer til Verden end det Na-\nturens imprimatur, som Historien saa ofte iffe\naccepterer — men snarere som en gjennem en elegiſt",
-      "cer": 0.038523274478330656,
-      "wer": 0.15196078431372548,
+      "cer": 0.030497592295345103,
+      "wer": 0.12254901960784313,
       "inference_status": "success",
       "image_sha256": "25adbbefb4c83355dce2e2271553b9af9060e4e4ece13f323c6fe6b6764c946a",
       "metadata": {

@@ -53,6 +53,8 @@ for selection, reference review and attribution.
 
 CER and WER are fractions: `0.1` means 10%. Lower is better, and insertion errors can make scores exceed 100%. Scoring normalizes Unicode to NFC and collapses whitespace, preserving case and punctuation.
 
+Danish Fraktur pages and Swedish Fraktur lines treat long s (`ſ`) as `s` in both the prediction and reference when calculating CER and WER. All reports preserve the original text.
+
 Every selected image has an attempt record. The 2,012 failed attempts remain in these reports as empty predictions and contribute errors against their reference text. A completed report means every selected sample was attempted. Model/task combinations that were not evaluated have no report.
 
 LightOnOCR reports combine 13,214 local attempts and 12,774 on Hugging Face. They include 497 failures, including 40 EU pages affected by local resource limits on the 4B model. All LightOnOCR-3-1B reports use the corrected checkpoint mapping.

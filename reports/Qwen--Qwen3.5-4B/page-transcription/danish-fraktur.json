@@ -22,15 +22,11 @@
   "reference_type": "annotated_text",
   "seed": null,
   "sampling_method": "All 20 pages in the frozen Danish Fraktur 1.0.0-draft manifest, original order",
-  "started_at": "2026-11-04T17:42:59.509396+00:00",
-  "code_revision": "4e0f28836389caa9014af38e5fda4b7a6f980bcb",
   "batch_size": 1,
-  "gpu_memory": {
-    "device": "NVIDIA GeForce RTX 3090",
-    "total_gib": 24.0,
-    "torch_peak_allocated_gib": 9.059,
-    "torch_peak_reserved_gib": 9.15
-  },
+  "started_at": "2026-11-04T17:42:59.509396+00:00",
+  "finished_at": "2026-11-04T17:48:34.675495+00:00",
+  "model_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "code_revision": "4e0f28836389caa9014af38e5fda4b7a6f980bcb",
   "implementation_sha256": {
     "models/model_registry.py": "4ebf18554c687dcb6b472afef84462abf4ae2574c06063f786624c908f93ffc4",
     "models/model_interface.py": "fa4d3444c33f6c6fd645d4bbabecac86b4a9cc4e9a5caeac9ca0caf295b4d217",
@@ -65,7 +61,6 @@
       "async_loading": false
     }
   },
-  "model_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
   "failure_policy": {
     "version": "empty_prediction_v1",
     "failed_prediction": "",
@@ -73,7 +68,12 @@
     "retry_failed_samples": false,
     "completion": "all_selected_samples_have_an_attempt_record"
   },
-  "finished_at": "2026-11-04T17:48:34.675495+00:00",
+  "gpu_memory": {
+    "device": "NVIDIA GeForce RTX 3090",
+    "total_gib": 24.0,
+    "torch_peak_allocated_gib": 9.059,
+    "torch_peak_reserved_gib": 9.15
+  },
   "inference_settings": {
     "model_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
     "dtype": "torch.bfloat16",
