@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "counts": {
-    "models": 43,
+    "models": 44,
     "datasets": 10,
     "tasks": 12,
-    "reports": 464,
-    "predictions": 272011,
-    "failed_predictions": 2592
+    "reports": 476,
+    "predictions": 278508,
+    "failed_predictions": 2619
   },
   "reports": [
     {
@@ -5246,6 +5246,162 @@
       "corpus_metrics": {
         "cer": 0.016813072636252008,
         "wer": 0.06640515550574391
+      }
+    },
+    {
+      "model_id": "google/gemini-4-neon",
+      "run_id": "openrouter_frontier_20261215",
+      "sample_set_id": "line-recognition/norhand",
+      "report": "reports/google--gemini-4-neon/line-recognition/norhand.json",
+      "sha256": "9d123a24d496c286253e6e3d7bf16d662d21c06cdf4a3305e905f1ad272c04ef",
+      "samples": 1000,
+      "failed_samples": 5,
+      "corpus_metrics": {
+        "cer": 0.04420159843418692,
+        "wer": 0.13290559120073328
+      }
+    },
+    {
+      "model_id": "google/gemini-4-neon",
+      "run_id": "openrouter_frontier_20261215",
+      "sample_set_id": "line-recognition/danish-typewritten",
+      "report": "reports/google--gemini-4-neon/line-recognition/danish-typewritten.json",
+      "sha256": "8f6c835a1e1505ca6b777d5ea275697b45a03074ce79e9e36d0ba41bc454360f",
+      "samples": 1000,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.0033488672355706187,
+        "wer": 0.020841525756979944
+      }
+    },
+    {
+      "model_id": "google/gemini-4-neon",
+      "run_id": "openrouter_frontier_20261215",
+      "sample_set_id": "line-recognition/modern-danish",
+      "report": "reports/google--gemini-4-neon/line-recognition/modern-danish.json",
+      "sha256": "c453a8171ea94b87135e0eab3a1b4e12e1ae7613a889dc732bbed73bda7c6e45",
+      "samples": 977,
+      "failed_samples": 2,
+      "corpus_metrics": {
+        "cer": 0.05526116578349735,
+        "wer": 0.10830965909090909
+      }
+    },
+    {
+      "model_id": "google/gemini-4-neon",
+      "run_id": "openrouter_frontier_20261215",
+      "sample_set_id": "line-recognition/riksarkivet-ood",
+      "report": "reports/google--gemini-4-neon/line-recognition/riksarkivet-ood.json",
+      "sha256": "7477e4bc17ea631bd68e3b088cb6adc67583fe40fcd2375532144eaa087dce00",
+      "samples": 1000,
+      "failed_samples": 13,
+      "corpus_metrics": {
+        "cer": 0.19308371688020898,
+        "wer": 0.4501393620315887
+      }
+    },
+    {
+      "model_id": "google/gemini-4-neon",
+      "run_id": "openrouter_frontier_20261215",
+      "sample_set_id": "line-recognition/swedish-fraktur",
+      "report": "reports/google--gemini-4-neon/line-recognition/swedish-fraktur.json",
+      "sha256": "c5c7d6b291fb199c60b8b5f0521470b8b8e218f99f250b9007e4b52e70f4e4ad",
+      "samples": 1000,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.015231909248925075,
+        "wer": 0.06136363636363636
+      }
+    },
+    {
+      "model_id": "google/gemini-4-neon",
+      "run_id": "openrouter_frontier_20261215",
+      "sample_set_id": "line-recognition/historical-danish",
+      "report": "reports/google--gemini-4-neon/line-recognition/historical-danish.json",
+      "sha256": "13f886a9833f89ea673898f9a3428b5a9b1a87725fbeb1f762ac8a4b1e593b53",
+      "samples": 1000,
+      "failed_samples": 6,
+      "corpus_metrics": {
+        "cer": 0.09233229213148891,
+        "wer": 0.2446371519853948
+      }
+    },
+    {
+      "model_id": "google/gemini-4-neon",
+      "run_id": "openrouter_frontier_20261215",
+      "sample_set_id": "page-transcription/modern-danish",
+      "report": "reports/google--gemini-4-neon/page-transcription/modern-danish.json",
+      "sha256": "f32bb7f6cbdb5b9c038bd81de554f641ad9350f2a6d230bf1383cc04cf9c049c",
+      "samples": 100,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.038760729613733905,
+        "wer": 0.07851072440307567
+      }
+    },
+    {
+      "model_id": "google/gemini-4-neon",
+      "run_id": "openrouter_frontier_20261215",
+      "sample_set_id": "page-transcription/historical-danish",
+      "report": "reports/google--gemini-4-neon/page-transcription/historical-danish.json",
+      "sha256": "2aafde8fee655d967091ff310db029835de0e5f97e5d93a5244e34da352fe520",
+      "samples": 100,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.09743154672788369,
+        "wer": 0.23190710990933672
+      }
+    },
+    {
+      "model_id": "google/gemini-4-neon",
+      "run_id": "openrouter_frontier_20261215",
+      "sample_set_id": "page-transcription/oj4ocrmt-danish",
+      "report": "reports/google--gemini-4-neon/page-transcription/oj4ocrmt-danish.json",
+      "sha256": "c1c58ced251e492cebcbd6962eb975244a3aad23ec004b297e174b776bc3e869",
+      "samples": 100,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.01608925226647983,
+        "wer": 0.03319268635724332
+      }
+    },
+    {
+      "model_id": "google/gemini-4-neon",
+      "run_id": "openrouter_frontier_20261215",
+      "sample_set_id": "page-transcription/oj4ocrmt-swedish",
+      "report": "reports/google--gemini-4-neon/page-transcription/oj4ocrmt-swedish.json",
+      "sha256": "007acba55384d39d5485107df3b00df2b3fe58efa01a1e5d8732e34f7bd72a48",
+      "samples": 100,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.014710918286197831,
+        "wer": 0.029928577225874522
+      }
+    },
+    {
+      "model_id": "google/gemini-4-neon",
+      "run_id": "openrouter_frontier_20261215",
+      "sample_set_id": "page-transcription/nasjonalt-vitenarkiv",
+      "report": "reports/google--gemini-4-neon/page-transcription/nasjonalt-vitenarkiv.json",
+      "sha256": "94517ee519fb8ab553605220b36b04b6dbe426dca759d42e23508df8648c891f",
+      "samples": 100,
+      "failed_samples": 1,
+      "corpus_metrics": {
+        "cer": 0.1713333621846194,
+        "wer": 0.15355599753103355
+      }
+    },
+    {
+      "model_id": "google/gemini-4-neon",
+      "run_id": "openrouter_frontier_20261215",
+      "sample_set_id": "page-transcription/danish-fraktur",
+      "report": "reports/google--gemini-4-neon/page-transcription/danish-fraktur.json",
+      "sha256": "9b98b700595da2062fe5086f05cf8574872da51ab12c4e9720e7f1bd465e6f44",
+      "samples": 20,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.00514782280154907,
+        "wer": 0.024376576071728776
       }
     },
     {
