@@ -2,7 +2,7 @@
 
 Full prediction reports for the [ScandiOCR benchmark](https://v4ldesalnikov.github.io/OCR-eval/). Evaluation code and website source: [OCR-eval](https://github.com/V4ldeSalnikov/OCR-eval).
 
-**49 model configurations · 10 datasets · 12 tasks · 548 reports · 311,233 predictions.**
+**50 model configurations · 10 datasets · 12 tasks · 560 reports · 317,730 predictions.**
 
 The [Danish Fraktur task](https://v4ldesalnikov.github.io/OCR-eval/?benchmark=danish&sample=page-transcription%2Fdanish-fraktur&metric=cer)
 covers 20 pages. The initial five models were selected by saved Swedish
@@ -43,6 +43,7 @@ for selection, reference review and attribution.
 | [nvidia/nemotron-ocr-v2](reports/nvidia--nemotron-ocr-v2/) | 12 | 6,497 |
 | [OpenAI/gpt-6.1-sol](reports/OpenAI--gpt-6.1-sol/) | 12 | 6,497 |
 | [PaddlePaddle/PaddleOCR-VL-1.6](reports/PaddlePaddle--PaddleOCR-VL-1.6/) | 6 | 5,977 |
+| [PaddlePaddle/PaddleOCR-VL-1.8](reports/PaddlePaddle--PaddleOCR-VL-1.8/) | 12 | 6,497 |
 | [PleIAs/Pleias-OCR](reports/PleIAs--Pleias-OCR/) | 12 | 6,497 |
 | [PleIAs/Pleias-OCR-Extended](reports/PleIAs--Pleias-OCR-Extended/) | 12 | 6,497 |
 | [PleIAs/Pleias-OCR-Handwriting](reports/PleIAs--Pleias-OCR-Handwriting/) | 4 | 3,977 |
@@ -74,7 +75,7 @@ CER and WER are fractions: `0.1` means 10%. Lower is better, and insertion error
 
 Danish Fraktur pages and Swedish Fraktur lines treat long s (`ſ`) as `s` in both the prediction and reference when calculating CER and WER. All reports preserve the original text.
 
-Every selected image has an attempt record. The 2,619 failed attempts remain in these reports as empty predictions and contribute errors against their reference text. A completed report means every selected sample was attempted. Model/task combinations that were not evaluated have no report.
+Every selected image has an attempt record. The 2,670 failed attempts remain in these reports as empty predictions and contribute errors against their reference text. A completed report means every selected sample was attempted. Model/task combinations that were not evaluated have no report.
 
 LightOnOCR reports combine 13,214 local attempts and 12,774 on Hugging Face. They include 497 failures, including 40 EU pages affected by local resource limits on the 4B model. All LightOnOCR-3-1B reports use the corrected checkpoint mapping.
 
@@ -84,7 +85,7 @@ GPT-6.1 Sol combines 6,477 predictions from the direct OpenAI API with 20 Danish
 
 Reports contain the original saved text. An inference setting recorded as `null` was not retained by that run; it has not been guessed from the current implementation. Input images and private runtime logs are not included. See [dataset sources and attribution](DATASETS.md) to obtain the original material.
 
-All 548 reports were checked against the frozen sample manifests and website scores. Per-example and corpus CER/WER were recomputed from the saved texts before publication. Report hashes in the index allow downloads to be checked.
+All 560 reports were checked against the frozen sample manifests and website scores. Per-example and corpus CER/WER were recomputed from the saved texts before publication. Report hashes in the index allow downloads to be checked.
 
 This repository contains the canonical completed evaluations used by the leaderboard. Abandoned attempts, smoke tests and API caches are not additional benchmark results.
 
