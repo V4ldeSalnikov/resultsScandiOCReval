@@ -2,7 +2,7 @@
 
 Full prediction reports for the [ScandiOCR benchmark](https://v4ldesalnikov.github.io/OCR-eval/). Evaluation code and website source: [OCR-eval](https://github.com/V4ldeSalnikov/OCR-eval).
 
-**50 model configurations · 10 datasets · 12 tasks · 560 reports · 317,730 predictions.**
+**52 model configurations · 10 datasets · 12 tasks · 584 reports · 330,724 predictions.**
 
 The [Danish Fraktur task](https://v4ldesalnikov.github.io/OCR-eval/?benchmark=danish&sample=page-transcription%2Fdanish-fraktur&metric=cer)
 covers 20 pages. The initial five models were selected by saved Swedish
@@ -67,6 +67,8 @@ for selection, reference review and attribution.
 | [Tesseract/tessdata_best-swe](reports/Tesseract--tessdata_best-swe/) | 12 | 6,497 |
 | [thinkingmachines/inkling-2-mini](reports/thinkingmachines--inkling-2-mini/) | 12 | 6,497 |
 | [thinkingmachines/inkling-2-small](reports/thinkingmachines--inkling-2-small/) | 12 | 6,497 |
+| [Yesianrohn/OpenOCRv2-AR](reports/Yesianrohn--OpenOCRv2-AR/) | 12 | 6,497 |
+| [Yesianrohn/OpenOCRv2-CTC](reports/Yesianrohn--OpenOCRv2-CTC/) | 12 | 6,497 |
 | [zai-org/GLM-OCR](reports/zai-org--GLM-OCR/) | 12 | 6,497 |
 
 ## Reading the reports
@@ -81,11 +83,13 @@ LightOnOCR reports combine 13,214 local attempts and 12,774 on Hugging Face. The
 
 Pleias-OCR and Extended use automatic routing. The two Handwriting configurations use the same Latin handwriting reader directly on four handwritten line tasks. Handwriting uses greedy decoding and Handwriting-LM uses Engram. Both automatic pipelines returned blank text on the same 130 Swedish archival lines. The standalone reader returned text on all 1,000 lines. [Compare one example](https://v4ldesalnikov.github.io/OCR-eval/compare/?model=PleIAs%2FPleias-OCR-Extended&model=PleIAs%2FPleias-OCR-Handwriting-LM&view=examples&task=line-recognition&dataset=riksarkivet-ood&example=75f9254f6bf7c85e8f0e).
 
+OpenOCRv2 CTC and AR read cropped lines directly. For pages, both used the same detector and layout reading order. Each example records the active parameter count, and each page includes the number of detected regions.
+
 GPT-6.1 Sol combines 6,477 predictions from the direct OpenAI API with 20 Danish Fraktur pages via OpenRouter. Both runs requested low reasoning and original image detail. Other OpenRouter evaluations retain the model ID, token limits, routing settings and provider counts in each task report.
 
 Reports contain the original saved text. An inference setting recorded as `null` was not retained by that run; it has not been guessed from the current implementation. Input images and private runtime logs are not included. See [dataset sources and attribution](DATASETS.md) to obtain the original material.
 
-All 560 reports were checked against the frozen sample manifests and website scores. Per-example and corpus CER/WER were recomputed from the saved texts before publication. Report hashes in the index allow downloads to be checked.
+All 584 reports were checked against the frozen sample manifests and website scores. Per-example and corpus CER/WER were recomputed from the saved texts before publication. Report hashes in the index allow downloads to be checked.
 
 This repository contains the canonical completed evaluations used by the leaderboard. Abandoned attempts, smoke tests and API caches are not additional benchmark results.
 
@@ -98,6 +102,7 @@ python scripts/publish_danish_fraktur.py --output ../resultsScandiOCReval
 python scripts/publish_lighton_pleias.py --output ../resultsScandiOCReval
 python scripts/publish_openrouter.py --output ../resultsScandiOCReval
 python scripts/publish_small_ocr.py --output ../resultsScandiOCReval
+python scripts/publish_small_ocr.py --run openocrv2_20261215 --output ../resultsScandiOCReval
 python scripts/publish_danish_fraktur.py --complete --output ../resultsScandiOCReval
 ```
 
