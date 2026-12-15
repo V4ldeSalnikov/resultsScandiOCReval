@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "counts": {
-    "models": 48,
+    "models": 49,
     "datasets": 10,
     "tasks": 12,
-    "reports": 524,
-    "predictions": 304496,
+    "reports": 536,
+    "predictions": 310993,
     "failed_predictions": 2619
   },
   "reports": [
@@ -6819,6 +6819,162 @@
       "corpus_metrics": {
         "cer": 0.15400963445735336,
         "wer": 0.5113477164471841
+      }
+    },
+    {
+      "model_id": "ibm-granite/granite-docling-v2-500m",
+      "run_id": "small_ocr_20261215",
+      "sample_set_id": "line-recognition/norhand",
+      "report": "reports/ibm-granite--granite-docling-v2-500m/line-recognition/norhand.json",
+      "sha256": "826018f62e0963ad3b46a659e783ce7a5008a45d1ea1ecb37bad34bab5539533",
+      "samples": 1000,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.4585548850106019,
+        "wer": 0.851512373968836
+      }
+    },
+    {
+      "model_id": "ibm-granite/granite-docling-v2-500m",
+      "run_id": "small_ocr_20261215",
+      "sample_set_id": "line-recognition/danish-typewritten",
+      "report": "reports/ibm-granite--granite-docling-v2-500m/line-recognition/danish-typewritten.json",
+      "sha256": "58b759f576fad40779edd4a3d94b4c80f0e866039b13ac6649d29d610602f643",
+      "samples": 1000,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.04030745022090419,
+        "wer": 0.1839035260191375
+      }
+    },
+    {
+      "model_id": "ibm-granite/granite-docling-v2-500m",
+      "run_id": "small_ocr_20261215",
+      "sample_set_id": "line-recognition/modern-danish",
+      "report": "reports/ibm-granite--granite-docling-v2-500m/line-recognition/modern-danish.json",
+      "sha256": "673f4452b5762799497ce627ee45a7cd02edef292b25c8b8976ef261bfd315c5",
+      "samples": 977,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.2902346707040121,
+        "wer": 0.5997869318181818
+      }
+    },
+    {
+      "model_id": "ibm-granite/granite-docling-v2-500m",
+      "run_id": "small_ocr_20261215",
+      "sample_set_id": "line-recognition/riksarkivet-ood",
+      "report": "reports/ibm-granite--granite-docling-v2-500m/line-recognition/riksarkivet-ood.json",
+      "sha256": "41ec3d2969c2d87621634a12cbbbc1097ce99aa4545cc9be2dfb411b66a7d746",
+      "samples": 1000,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.708048264709541,
+        "wer": 1.1328584701145865
+      }
+    },
+    {
+      "model_id": "ibm-granite/granite-docling-v2-500m",
+      "run_id": "small_ocr_20261215",
+      "sample_set_id": "line-recognition/swedish-fraktur",
+      "report": "reports/ibm-granite--granite-docling-v2-500m/line-recognition/swedish-fraktur.json",
+      "sha256": "445c5e8e1068d88bdc8c00fc4e44087d440eb3eaedf1bd757a7dd5c32b2abd3f",
+      "samples": 1000,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.109390723630043,
+        "wer": 0.31619318181818185
+      }
+    },
+    {
+      "model_id": "ibm-granite/granite-docling-v2-500m",
+      "run_id": "small_ocr_20261215",
+      "sample_set_id": "line-recognition/historical-danish",
+      "report": "reports/ibm-granite--granite-docling-v2-500m/line-recognition/historical-danish.json",
+      "sha256": "4d9630c492fc8cbb4e0295ffe0ec38e1e6311592991551440495661875e4cc50",
+      "samples": 1000,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.6643611482968913,
+        "wer": 1.0104974897307166
+      }
+    },
+    {
+      "model_id": "ibm-granite/granite-docling-v2-500m",
+      "run_id": "small_ocr_20261215",
+      "sample_set_id": "page-transcription/modern-danish",
+      "report": "reports/ibm-granite--granite-docling-v2-500m/page-transcription/modern-danish.json",
+      "sha256": "2588bde0a0a04819d1e22d073000a2cb325a8fd04e81f54bba6d8f9f69540409",
+      "samples": 100,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.165168991416309,
+        "wer": 0.4038850667745852
+      }
+    },
+    {
+      "model_id": "ibm-granite/granite-docling-v2-500m",
+      "run_id": "small_ocr_20261215",
+      "sample_set_id": "page-transcription/historical-danish",
+      "report": "reports/ibm-granite--granite-docling-v2-500m/page-transcription/historical-danish.json",
+      "sha256": "f40ea65c08e04217e329bb7781139fc331daa7c01580c99f776852d260bebfc0",
+      "samples": 100,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.647220281465216,
+        "wer": 0.9866390965484333
+      }
+    },
+    {
+      "model_id": "ibm-granite/granite-docling-v2-500m",
+      "run_id": "small_ocr_20261215",
+      "sample_set_id": "page-transcription/oj4ocrmt-danish",
+      "report": "reports/ibm-granite--granite-docling-v2-500m/page-transcription/oj4ocrmt-danish.json",
+      "sha256": "100105376158178d4231a6b5590527bb0b06200bf28f2abe97706cdff28e22ec",
+      "samples": 100,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.020454115260634585,
+        "wer": 0.045951376331123166
+      }
+    },
+    {
+      "model_id": "ibm-granite/granite-docling-v2-500m",
+      "run_id": "small_ocr_20261215",
+      "sample_set_id": "page-transcription/oj4ocrmt-swedish",
+      "report": "reports/ibm-granite--granite-docling-v2-500m/page-transcription/oj4ocrmt-swedish.json",
+      "sha256": "6e5af641075d92040691a150adfedc47dc06f51e8cf04b35e220eef90887cf35",
+      "samples": 100,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.020552267909651527,
+        "wer": 0.05042204366528691
+      }
+    },
+    {
+      "model_id": "ibm-granite/granite-docling-v2-500m",
+      "run_id": "small_ocr_20261215",
+      "sample_set_id": "page-transcription/nasjonalt-vitenarkiv",
+      "report": "reports/ibm-granite--granite-docling-v2-500m/page-transcription/nasjonalt-vitenarkiv.json",
+      "sha256": "8b343c54650130c9809c27b1c2766b64181310b7c0576474a97d27c6542685d3",
+      "samples": 100,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.18138322682400235,
+        "wer": 0.16542075303477127
+      }
+    },
+    {
+      "model_id": "ibm-granite/granite-docling-v2-500m",
+      "run_id": "small_ocr_20261215",
+      "sample_set_id": "page-transcription/danish-fraktur",
+      "report": "reports/ibm-granite--granite-docling-v2-500m/page-transcription/danish-fraktur.json",
+      "sha256": "4cb28f941be3c420e8ab45a52655c35296438ef6b31b8062bdfa9bdfcf043b8e",
+      "samples": 20,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.034240105790119955,
+        "wer": 0.1543849817876156
       }
     }
   ],

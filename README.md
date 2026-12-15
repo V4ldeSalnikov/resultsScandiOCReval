@@ -2,7 +2,7 @@
 
 Full prediction reports for the [ScandiOCR benchmark](https://v4ldesalnikov.github.io/OCR-eval/). Evaluation code and website source: [OCR-eval](https://github.com/V4ldeSalnikov/OCR-eval).
 
-**48 model configurations · 10 datasets · 12 tasks · 524 reports · 304,496 predictions.**
+**49 model configurations · 10 datasets · 12 tasks · 536 reports · 310,993 predictions.**
 
 The [Danish Fraktur task](https://v4ldesalnikov.github.io/OCR-eval/?benchmark=danish&sample=page-transcription%2Fdanish-fraktur&metric=cer)
 covers 20 pages. The initial five models were selected by saved Swedish
@@ -31,6 +31,7 @@ for selection, reference review and attribution.
 | [google/gemma-4-E2B-it](reports/google--gemma-4-E2B-it/) | 11 | 6,477 |
 | [google/gemma-4-E4B-it](reports/google--gemma-4-E4B-it/) | 12 | 6,497 |
 | [HuggingFaceTB/SmolVLM2-2.2B-Instruct](reports/HuggingFaceTB--SmolVLM2-2.2B-Instruct/) | 11 | 6,477 |
+| [ibm-granite/granite-docling-v2-500m](reports/ibm-granite--granite-docling-v2-500m/) | 12 | 6,497 |
 | [lightonai/LightOnOCR-2-1B](reports/lightonai--LightOnOCR-2-1B/) | 12 | 6,497 |
 | [lightonai/LightOnOCR-3-0.8B](reports/lightonai--LightOnOCR-3-0.8B/) | 12 | 6,497 |
 | [lightonai/LightOnOCR-3-1B](reports/lightonai--LightOnOCR-3-1B/) | 12 | 6,497 |
@@ -83,7 +84,7 @@ GPT-6.1 Sol combines 6,477 predictions from the direct OpenAI API with 20 Danish
 
 Reports contain the original saved text. An inference setting recorded as `null` was not retained by that run; it has not been guessed from the current implementation. Input images and private runtime logs are not included. See [dataset sources and attribution](DATASETS.md) to obtain the original material.
 
-All 524 reports were checked against the frozen sample manifests and website scores. Per-example and corpus CER/WER were recomputed from the saved texts before publication. Report hashes in the index allow downloads to be checked.
+All 536 reports were checked against the frozen sample manifests and website scores. Per-example and corpus CER/WER were recomputed from the saved texts before publication. Report hashes in the index allow downloads to be checked.
 
 This repository contains the canonical completed evaluations used by the leaderboard. Abandoned attempts, smoke tests and API caches are not additional benchmark results.
 
