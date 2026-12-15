@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "counts": {
-    "models": 40,
+    "models": 43,
     "datasets": 10,
     "tasks": 12,
-    "reports": 428,
-    "predictions": 252520,
-    "failed_predictions": 2579
+    "reports": 464,
+    "predictions": 272011,
+    "failed_predictions": 2592
   },
   "reports": [
     {
@@ -5571,6 +5571,474 @@
       "corpus_metrics": {
         "cer": 0.00514782280154907,
         "wer": 0.023255813953488372
+      }
+    },
+    {
+      "model_id": "qwen/qwen4-max",
+      "run_id": "openrouter_more_20261215",
+      "sample_set_id": "line-recognition/norhand",
+      "report": "reports/qwen--qwen4-max/line-recognition/norhand.json",
+      "sha256": "286b60bd830fb6254975e96a6f6c1f73e1cfea63a52d6dadb04f7110bb6047fd",
+      "samples": 1000,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.24899690099494373,
+        "wer": 0.49569202566452797
+      }
+    },
+    {
+      "model_id": "qwen/qwen4-max",
+      "run_id": "openrouter_more_20261215",
+      "sample_set_id": "line-recognition/danish-typewritten",
+      "report": "reports/qwen--qwen4-max/line-recognition/danish-typewritten.json",
+      "sha256": "9e386c8e0a6e61b95e16b8d37fb90c90bd7b52405bb3aca1ac6d22043e17fc7e",
+      "samples": 1000,
+      "failed_samples": 1,
+      "corpus_metrics": {
+        "cer": 0.0053259093384978515,
+        "wer": 0.02791977978765238
+      }
+    },
+    {
+      "model_id": "qwen/qwen4-max",
+      "run_id": "openrouter_more_20261215",
+      "sample_set_id": "line-recognition/modern-danish",
+      "report": "reports/qwen--qwen4-max/line-recognition/modern-danish.json",
+      "sha256": "90be2e883762582544e3c2cb595385837a8f6d216c1281670d566a0696ca478d",
+      "samples": 977,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.13943981831945496,
+        "wer": 0.2677556818181818
+      }
+    },
+    {
+      "model_id": "qwen/qwen4-max",
+      "run_id": "openrouter_more_20261215",
+      "sample_set_id": "line-recognition/riksarkivet-ood",
+      "report": "reports/qwen--qwen4-max/line-recognition/riksarkivet-ood.json",
+      "sha256": "91e4cb5652b028c599db799a0c8a679c23f4459795fb4c79b3e2f364866793c6",
+      "samples": 1000,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.5493718124144794,
+        "wer": 0.8755032517807371
+      }
+    },
+    {
+      "model_id": "qwen/qwen4-max",
+      "run_id": "openrouter_more_20261215",
+      "sample_set_id": "line-recognition/swedish-fraktur",
+      "report": "reports/qwen--qwen4-max/line-recognition/swedish-fraktur.json",
+      "sha256": "aad15b385b17689e3b8a8d2c6962a7bbd982b7976b5259b372e6827317ef25cd",
+      "samples": 1000,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.02385417619613942,
+        "wer": 0.09289772727272727
+      }
+    },
+    {
+      "model_id": "qwen/qwen4-max",
+      "run_id": "openrouter_more_20261215",
+      "sample_set_id": "line-recognition/historical-danish",
+      "report": "reports/qwen--qwen4-max/line-recognition/historical-danish.json",
+      "sha256": "4f5c973c7a96d694bc4f3815c169d3206c018ad717e31cb193b533369cf27a46",
+      "samples": 1000,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.45768258218057417,
+        "wer": 0.7206754906435417
+      }
+    },
+    {
+      "model_id": "qwen/qwen4-max",
+      "run_id": "openrouter_more_20261215",
+      "sample_set_id": "page-transcription/modern-danish",
+      "report": "reports/qwen--qwen4-max/page-transcription/modern-danish.json",
+      "sha256": "717bc2b504038b660158ec63724528ca0286d7def2f3c858ecd54a2909340931",
+      "samples": 100,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.04734442060085837,
+        "wer": 0.09631728045325778
+      }
+    },
+    {
+      "model_id": "qwen/qwen4-max",
+      "run_id": "openrouter_more_20261215",
+      "sample_set_id": "page-transcription/historical-danish",
+      "report": "reports/qwen--qwen4-max/page-transcription/historical-danish.json",
+      "sha256": "58245b0fbb73a4b8d6057c72bcb9c135b63583378424186fa003a5a15ad886cf",
+      "samples": 100,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.31022723492031806,
+        "wer": 0.4965802449498966
+      }
+    },
+    {
+      "model_id": "qwen/qwen4-max",
+      "run_id": "openrouter_more_20261215",
+      "sample_set_id": "page-transcription/oj4ocrmt-danish",
+      "report": "reports/qwen--qwen4-max/page-transcription/oj4ocrmt-danish.json",
+      "sha256": "afbb76671e75ad211aed38fe1032051f835b2aff22ea2486204b2172c454613d",
+      "samples": 100,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.022313066619957453,
+        "wer": 0.05059272654209363
+      }
+    },
+    {
+      "model_id": "qwen/qwen4-max",
+      "run_id": "openrouter_more_20261215",
+      "sample_set_id": "page-transcription/oj4ocrmt-swedish",
+      "report": "reports/qwen--qwen4-max/page-transcription/oj4ocrmt-swedish.json",
+      "sha256": "92a9e6186024c0bdd62745d217fdf079e01a2c04df558ef4ff3aae42497a66ee",
+      "samples": 100,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.01555995166169982,
+        "wer": 0.03579254930606282
+      }
+    },
+    {
+      "model_id": "qwen/qwen4-max",
+      "run_id": "openrouter_more_20261215",
+      "sample_set_id": "page-transcription/nasjonalt-vitenarkiv",
+      "report": "reports/qwen--qwen4-max/page-transcription/nasjonalt-vitenarkiv.json",
+      "sha256": "304c516c968ad80089df0240dd5c2d92835925621881a5435d5ccbdc1523356d",
+      "samples": 100,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.1601005948173473,
+        "wer": 0.13953089637199095
+      }
+    },
+    {
+      "model_id": "qwen/qwen4-max",
+      "run_id": "openrouter_more_20261215",
+      "sample_set_id": "page-transcription/danish-fraktur",
+      "report": "reports/qwen--qwen4-max/page-transcription/danish-fraktur.json",
+      "sha256": "9ce294055b45a5b7e70ab1bcc7601883a36d542abae7d09f4d31848b1ec46428",
+      "samples": 20,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.006848021158023992,
+        "wer": 0.030820958251611096
+      }
+    },
+    {
+      "model_id": "qwen/qwen3.5-397b-a17b",
+      "run_id": "openrouter_more_20261215",
+      "sample_set_id": "line-recognition/norhand",
+      "report": "reports/qwen--qwen3.5-397b-a17b/line-recognition/norhand.json",
+      "sha256": "5116e709159fdb49a317d359c1f8ae2b4d8297d5d2d0afdf7945fec8ae1ecd60",
+      "samples": 1000,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.22290001631055292,
+        "wer": 0.44967919340054996
+      }
+    },
+    {
+      "model_id": "qwen/qwen3.5-397b-a17b",
+      "run_id": "openrouter_more_20261215",
+      "sample_set_id": "line-recognition/danish-typewritten",
+      "report": "reports/qwen--qwen3.5-397b-a17b/line-recognition/danish-typewritten.json",
+      "sha256": "0e42b56da6f6f418462327d0cbd9079855572ad85fec77f9e6880cea00818d0b",
+      "samples": 1000,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.004781214065242389,
+        "wer": 0.03132782802464281
+      }
+    },
+    {
+      "model_id": "qwen/qwen3.5-397b-a17b",
+      "run_id": "openrouter_more_20261215",
+      "sample_set_id": "line-recognition/modern-danish",
+      "report": "reports/qwen--qwen3.5-397b-a17b/line-recognition/modern-danish.json",
+      "sha256": "7ccd7a4e1561a891b18ae2984a5df5be984cb1d6b2c4ace8d20836eaa1757c08",
+      "samples": 977,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.11418622255866767,
+        "wer": 0.22088068181818182
+      }
+    },
+    {
+      "model_id": "qwen/qwen3.5-397b-a17b",
+      "run_id": "openrouter_more_20261215",
+      "sample_set_id": "line-recognition/riksarkivet-ood",
+      "report": "reports/qwen--qwen3.5-397b-a17b/line-recognition/riksarkivet-ood.json",
+      "sha256": "14823addb56ee284c058f354a53da9be4b4f117975fb8f9c12102222bb843d39",
+      "samples": 1000,
+      "failed_samples": 1,
+      "corpus_metrics": {
+        "cer": 0.464709540987685,
+        "wer": 0.7976153607928151
+      }
+    },
+    {
+      "model_id": "qwen/qwen3.5-397b-a17b",
+      "run_id": "openrouter_more_20261215",
+      "sample_set_id": "line-recognition/swedish-fraktur",
+      "report": "reports/qwen--qwen3.5-397b-a17b/line-recognition/swedish-fraktur.json",
+      "sha256": "0c4026d489e6d1b2761868ba5d7bc8050439008c0b12759610eb19f7c9442825",
+      "samples": 1000,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.032224865062665815,
+        "wer": 0.13082386363636364
+      }
+    },
+    {
+      "model_id": "qwen/qwen3.5-397b-a17b",
+      "run_id": "openrouter_more_20261215",
+      "sample_set_id": "line-recognition/historical-danish",
+      "report": "reports/qwen--qwen3.5-397b-a17b/line-recognition/historical-danish.json",
+      "sha256": "086b4669f771d235aeb338147f04d2682a83c2ed4a560bc56473fcfa1038a0d2",
+      "samples": 1000,
+      "failed_samples": 1,
+      "corpus_metrics": {
+        "cer": 0.4367469879518072,
+        "wer": 0.6912368781378366
+      }
+    },
+    {
+      "model_id": "qwen/qwen3.5-397b-a17b",
+      "run_id": "openrouter_more_20261215",
+      "sample_set_id": "page-transcription/modern-danish",
+      "report": "reports/qwen--qwen3.5-397b-a17b/page-transcription/modern-danish.json",
+      "sha256": "9efa70b9fe2e02b434133ece7338062716b7696037194070aac27c19617b5bc6",
+      "samples": 100,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.039967811158798286,
+        "wer": 0.08822339133953865
+      }
+    },
+    {
+      "model_id": "qwen/qwen3.5-397b-a17b",
+      "run_id": "openrouter_more_20261215",
+      "sample_set_id": "page-transcription/historical-danish",
+      "report": "reports/qwen--qwen3.5-397b-a17b/page-transcription/historical-danish.json",
+      "sha256": "3fa46e3dcb2934378ec9f397c652bd7120e4ef2df4edd728933320d7089ee09b",
+      "samples": 100,
+      "failed_samples": 3,
+      "corpus_metrics": {
+        "cer": 0.3272532188841202,
+        "wer": 0.5266952971740628
+      }
+    },
+    {
+      "model_id": "qwen/qwen3.5-397b-a17b",
+      "run_id": "openrouter_more_20261215",
+      "sample_set_id": "page-transcription/oj4ocrmt-danish",
+      "report": "reports/qwen--qwen3.5-397b-a17b/page-transcription/oj4ocrmt-danish.json",
+      "sha256": "5058952d4c2a55f666f7f3f3d07540322e9d63dfb3a103e0acf8cc56adba1cf0",
+      "samples": 100,
+      "failed_samples": 2,
+      "corpus_metrics": {
+        "cer": 0.026807886700022317,
+        "wer": 0.04737793851717902
+      }
+    },
+    {
+      "model_id": "qwen/qwen3.5-397b-a17b",
+      "run_id": "openrouter_more_20261215",
+      "sample_set_id": "page-transcription/oj4ocrmt-swedish",
+      "report": "reports/qwen--qwen3.5-397b-a17b/page-transcription/oj4ocrmt-swedish.json",
+      "sha256": "603735ced3869b6744205e8bec1641317874abc11d0edacfe3c8c3f8c7d510f6",
+      "samples": 100,
+      "failed_samples": 2,
+      "corpus_metrics": {
+        "cer": 0.025131387914858933,
+        "wer": 0.04916402889375862
+      }
+    },
+    {
+      "model_id": "qwen/qwen3.5-397b-a17b",
+      "run_id": "openrouter_more_20261215",
+      "sample_set_id": "page-transcription/nasjonalt-vitenarkiv",
+      "report": "reports/qwen--qwen3.5-397b-a17b/page-transcription/nasjonalt-vitenarkiv.json",
+      "sha256": "62917f98d5b7b14769cb748f4c0fb4028a0c6f26961d6ee039d60259316c376d",
+      "samples": 100,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.1577011295278487,
+        "wer": 0.14522323571771484
+      }
+    },
+    {
+      "model_id": "qwen/qwen3.5-397b-a17b",
+      "run_id": "openrouter_more_20261215",
+      "sample_set_id": "page-transcription/danish-fraktur",
+      "report": "reports/qwen--qwen3.5-397b-a17b/page-transcription/danish-fraktur.json",
+      "sha256": "9d3dcc9f4199949c4d69ab939213d3d3f9f87080b18ddee03271173075ba0ce8",
+      "samples": 20,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.011381883441957117,
+        "wer": 0.04875315214345755
+      }
+    },
+    {
+      "model_id": "meta/muse-wonder",
+      "run_id": "openrouter_more_20261215",
+      "sample_set_id": "line-recognition/norhand",
+      "report": "reports/meta--muse-wonder/line-recognition/norhand.json",
+      "sha256": "4a312902a1d94239bcefae67a79f3503d09bcb720d54e7217e3fa3699d7e7de6",
+      "samples": 1000,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.1611156418202577,
+        "wer": 0.3675527039413382
+      }
+    },
+    {
+      "model_id": "meta/muse-wonder",
+      "run_id": "openrouter_more_20261215",
+      "sample_set_id": "line-recognition/danish-typewritten",
+      "report": "reports/meta--muse-wonder/line-recognition/danish-typewritten.json",
+      "sha256": "e713312cc2325e27a1c475c84f02172ca96b283af97a0556124c96db10ac1b01",
+      "samples": 1000,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.004539127277128851,
+        "wer": 0.02726438589592345
+      }
+    },
+    {
+      "model_id": "meta/muse-wonder",
+      "run_id": "openrouter_more_20261215",
+      "sample_set_id": "line-recognition/modern-danish",
+      "report": "reports/meta--muse-wonder/line-recognition/modern-danish.json",
+      "sha256": "2e7198ecd1b062ad9fab6d8ec6a773a499c96fe8d1e11c7fb4f05d3bc96a363c",
+      "samples": 977,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.14168054504163513,
+        "wer": 0.2551491477272727
+      }
+    },
+    {
+      "model_id": "meta/muse-wonder",
+      "run_id": "openrouter_more_20261215",
+      "sample_set_id": "line-recognition/riksarkivet-ood",
+      "report": "reports/meta--muse-wonder/line-recognition/riksarkivet-ood.json",
+      "sha256": "61392ff7dfefd9dc261dc07ca905871a68c65e54533c4fb5cbeecf6a3c1ecb13",
+      "samples": 1000,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.390197785794253,
+        "wer": 0.7349024465778878
+      }
+    },
+    {
+      "model_id": "meta/muse-wonder",
+      "run_id": "openrouter_more_20261215",
+      "sample_set_id": "line-recognition/swedish-fraktur",
+      "report": "reports/meta--muse-wonder/line-recognition/swedish-fraktur.json",
+      "sha256": "3dbd9b0e6e01ad716ad3af79d7ebfd479412e3e7812bec969a076c291af51070",
+      "samples": 1000,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.01985179763974019,
+        "wer": 0.08210227272727273
+      }
+    },
+    {
+      "model_id": "meta/muse-wonder",
+      "run_id": "openrouter_more_20261215",
+      "sample_set_id": "line-recognition/historical-danish",
+      "report": "reports/meta--muse-wonder/line-recognition/historical-danish.json",
+      "sha256": "c705e86ed9280665cb85d1870ecb5a28b005eca589b5fcf213cf8669792d729e",
+      "samples": 1000,
+      "failed_samples": 1,
+      "corpus_metrics": {
+        "cer": 0.297449055481184,
+        "wer": 0.5629849383842994
+      }
+    },
+    {
+      "model_id": "meta/muse-wonder",
+      "run_id": "openrouter_more_20261215",
+      "sample_set_id": "page-transcription/modern-danish",
+      "report": "reports/meta--muse-wonder/page-transcription/modern-danish.json",
+      "sha256": "b817fb6690b94fafb0c86158661f2d13c06a9213c7a56ae11667f518e7423289",
+      "samples": 100,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.04305257510729614,
+        "wer": 0.08579522460542291
+      }
+    },
+    {
+      "model_id": "meta/muse-wonder",
+      "run_id": "openrouter_more_20261215",
+      "sample_set_id": "page-transcription/historical-danish",
+      "report": "reports/meta--muse-wonder/page-transcription/historical-danish.json",
+      "sha256": "105f9cf13a0518e37b6650aced708815c13b56f55237aac4cbbd81ea70529528",
+      "samples": 100,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.20803806101740027,
+        "wer": 0.3811038651184985
+      }
+    },
+    {
+      "model_id": "meta/muse-wonder",
+      "run_id": "openrouter_more_20261215",
+      "sample_set_id": "page-transcription/oj4ocrmt-danish",
+      "report": "reports/meta--muse-wonder/page-transcription/oj4ocrmt-danish.json",
+      "sha256": "165280a97d5463a4c263c74eb116f1a6c1e692b33fd3b924adcd36a0bceb1a37",
+      "samples": 100,
+      "failed_samples": 1,
+      "corpus_metrics": {
+        "cer": 0.02099089452852417,
+        "wer": 0.03914004420333534
+      }
+    },
+    {
+      "model_id": "meta/muse-wonder",
+      "run_id": "openrouter_more_20261215",
+      "sample_set_id": "page-transcription/oj4ocrmt-swedish",
+      "report": "reports/meta--muse-wonder/page-transcription/oj4ocrmt-swedish.json",
+      "sha256": "9c17cc7c0de9a16cf5b4e700fe455a6fbca672748a697f5cf67f7b359e24ae8e",
+      "samples": 100,
+      "failed_samples": 1,
+      "corpus_metrics": {
+        "cer": 0.020985274931157545,
+        "wer": 0.041757974190406624
+      }
+    },
+    {
+      "model_id": "meta/muse-wonder",
+      "run_id": "openrouter_more_20261215",
+      "sample_set_id": "page-transcription/nasjonalt-vitenarkiv",
+      "report": "reports/meta--muse-wonder/page-transcription/nasjonalt-vitenarkiv.json",
+      "sha256": "0f5a6d76702558c26728fbb680d68252a05ca6267afb1755358e11f84ac5bbfb",
+      "samples": 100,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.1177180556156624,
+        "wer": 0.14213702763870792
+      }
+    },
+    {
+      "model_id": "meta/muse-wonder",
+      "run_id": "openrouter_more_20261215",
+      "sample_set_id": "page-transcription/danish-fraktur",
+      "report": "reports/meta--muse-wonder/page-transcription/danish-fraktur.json",
+      "sha256": "cf7a43ee16508f88ebd1b5ac8ae030708a712b588962f5e0a5b8b6985933e246",
+      "samples": 20,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.007131387550769812,
+        "wer": 0.0316615298402914
       }
     }
   ],
