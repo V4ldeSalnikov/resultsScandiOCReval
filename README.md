@@ -2,7 +2,7 @@
 
 Full prediction reports for the [ScandiOCR benchmark](https://v4ldesalnikov.github.io/OCR-eval/). Evaluation code and website source: [OCR-eval](https://github.com/V4ldeSalnikov/OCR-eval).
 
-**52 model configurations · 10 datasets · 12 tasks · 584 reports · 330,724 predictions.**
+**53 model configurations · 10 datasets · 12 tasks · 590 reports · 336,701 predictions.**
 
 The [Danish Fraktur task](https://v4ldesalnikov.github.io/OCR-eval/?benchmark=danish&sample=page-transcription%2Fdanish-fraktur&metric=cer)
 covers 20 pages. The initial five models were selected by saved Swedish
@@ -59,6 +59,7 @@ for selection, reference review and attribution.
 | [qwen/qwen3.8-flash](reports/qwen--qwen3.8-flash/) | 12 | 6,497 |
 | [qwen/qwen4-35b-a3b](reports/qwen--qwen4-35b-a3b/) | 12 | 6,497 |
 | [qwen/qwen4-max](reports/qwen--qwen4-max/) | 12 | 6,497 |
+| [Riksarkivet/swedish-lion-trocr-large-handwritten-char](reports/Riksarkivet--swedish-lion-trocr-large-handwritten-char/) | 6 | 5,977 |
 | [Riksarkivet/trocr-base-handwritten-hist-swe-2](reports/Riksarkivet--trocr-base-handwritten-hist-swe-2/) | 6 | 5,977 |
 | [Sprakbanken/TrOCR-norhand-v3](reports/Sprakbanken--TrOCR-norhand-v3/) | 6 | 5,977 |
 | [stepfun-ai/GOT-OCR-2.0-hf](reports/stepfun-ai--GOT-OCR-2.0-hf/) | 12 | 6,497 |

@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "counts": {
-    "models": 52,
+    "models": 53,
     "datasets": 10,
     "tasks": 12,
-    "reports": 584,
-    "predictions": 330724,
+    "reports": 590,
+    "predictions": 336701,
     "failed_predictions": 2670
   },
   "reports": [
@@ -7599,6 +7599,84 @@
       "corpus_metrics": {
         "cer": 0.07948427316520261,
         "wer": 0.33959092182684225
+      }
+    },
+    {
+      "model_id": "Riksarkivet/swedish-lion-trocr-large-handwritten-char",
+      "run_id": "swedish_lion_v1_20261221",
+      "sample_set_id": "line-recognition/norhand",
+      "report": "reports/Riksarkivet--swedish-lion-trocr-large-handwritten-char/line-recognition/norhand.json",
+      "sha256": "fce74fe882b343a088167abb66f4234f9035eb8888c2c65e0ca7398ad8b93216",
+      "samples": 1000,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.14503343663350188,
+        "wer": 0.4529789184234647
+      }
+    },
+    {
+      "model_id": "Riksarkivet/swedish-lion-trocr-large-handwritten-char",
+      "run_id": "swedish_lion_v1_20261221",
+      "sample_set_id": "line-recognition/danish-typewritten",
+      "report": "reports/Riksarkivet--swedish-lion-trocr-large-handwritten-char/line-recognition/danish-typewritten.json",
+      "sha256": "2a5d4b8bbb5cad9c05b2b341dac0c73918a202545a2ab8ba6d02ec84f70c5fa6",
+      "samples": 1000,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.06830882204603683,
+        "wer": 0.3228470310656705
+      }
+    },
+    {
+      "model_id": "Riksarkivet/swedish-lion-trocr-large-handwritten-char",
+      "run_id": "swedish_lion_v1_20261221",
+      "sample_set_id": "line-recognition/modern-danish",
+      "report": "reports/Riksarkivet--swedish-lion-trocr-large-handwritten-char/line-recognition/modern-danish.json",
+      "sha256": "1c9b47f330c2f0935d079512d9320be48db2a693932bdfe5fc3830eca5a42690",
+      "samples": 977,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.1910673732021196,
+        "wer": 0.5316051136363636
+      }
+    },
+    {
+      "model_id": "Riksarkivet/swedish-lion-trocr-large-handwritten-char",
+      "run_id": "swedish_lion_v1_20261221",
+      "sample_set_id": "line-recognition/riksarkivet-ood",
+      "report": "reports/Riksarkivet--swedish-lion-trocr-large-handwritten-char/line-recognition/riksarkivet-ood.json",
+      "sha256": "0ea947de5bd0d187123dda5d8b5371e5d334056f5f2510ef28e4867612969870",
+      "samples": 1000,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.05615126259485011,
+        "wer": 0.22174047692784143
+      }
+    },
+    {
+      "model_id": "Riksarkivet/swedish-lion-trocr-large-handwritten-char",
+      "run_id": "swedish_lion_v1_20261221",
+      "sample_set_id": "line-recognition/swedish-fraktur",
+      "report": "reports/Riksarkivet--swedish-lion-trocr-large-handwritten-char/line-recognition/swedish-fraktur.json",
+      "sha256": "ec020caa98bd00c70b5e38ff8dd2915378d036971ab4f8d9cc7c441c2f8d1a4b",
+      "samples": 1000,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.05386058000182966,
+        "wer": 0.20724431818181818
+      }
+    },
+    {
+      "model_id": "Riksarkivet/swedish-lion-trocr-large-handwritten-char",
+      "run_id": "swedish_lion_v1_20261221",
+      "sample_set_id": "line-recognition/historical-danish",
+      "report": "reports/Riksarkivet--swedish-lion-trocr-large-handwritten-char/line-recognition/historical-danish.json",
+      "sha256": "759afed7a6919b430a66d6bacbf840bcf0b918ab27d8bb13b9b3ade1d6ab98ca",
+      "samples": 1000,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.21225643313996728,
+        "wer": 0.5823824737562757
       }
     }
   ],
