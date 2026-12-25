@@ -40,4 +40,4 @@ preserved and accents and spacing restored where needed.
 
 The historical references were proofread by a native Faroese speaker and
 aligned to scans of *Dúgvan* (1941) and *Várskot* (1904). Pleias-OCR helped
-flag discrepancies for review, so its score on this task is a pilot result.
+flag discrepancies for review.
