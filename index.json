@@ -2,11 +2,11 @@
   "schema_version": 1,
   "counts": {
     "models": 53,
-    "datasets": 10,
-    "tasks": 12,
-    "reports": 590,
-    "predictions": 336701,
-    "failed_predictions": 2670
+    "datasets": 12,
+    "tasks": 14,
+    "reports": 680,
+    "predictions": 338816,
+    "failed_predictions": 2712
   },
   "reports": [
     {
@@ -7677,6 +7677,1176 @@
       "corpus_metrics": {
         "cer": 0.21225643313996728,
         "wer": 0.5823824737562757
+      }
+    },
+    {
+      "model_id": "llamaindex/OCRia-nano-1.0",
+      "run_id": "faroese_small_20261224",
+      "sample_set_id": "page-transcription/faroese-modern-print",
+      "report": "reports/llamaindex--OCRia-nano-1.0/page-transcription/faroese-modern-print.json",
+      "sha256": "51eeed7d92f58b5c5c9816ea6698f13bf43dc8ad733c54a8ab93df8ae1ab3742",
+      "samples": 24,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.004202352735891582,
+        "wer": 0.02500702444506884
+      }
+    },
+    {
+      "model_id": "llamaindex/OCRia-nano-1.0",
+      "run_id": "faroese_small_20261224",
+      "sample_set_id": "page-transcription/faroese-historical-print",
+      "report": "reports/llamaindex--OCRia-nano-1.0/page-transcription/faroese-historical-print.json",
+      "sha256": "6c3e86e1b6ecb5fd1f78b967d27443c96fbfaade7d1b0334ebbdf2d30b2f78bd",
+      "samples": 23,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.13525889397675236,
+        "wer": 0.20190221925579843
+      }
+    },
+    {
+      "model_id": "datalab-to/indra-ocr",
+      "run_id": "faroese_small_20261224",
+      "sample_set_id": "page-transcription/faroese-modern-print",
+      "report": "reports/datalab-to--indra-ocr/page-transcription/faroese-modern-print.json",
+      "sha256": "f99da5774ec42464a2413c427aa708f593ff428225dae11b4d6bce3f4f143f8b",
+      "samples": 24,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.0006979686204941037,
+        "wer": 0.003933689238550154
+      }
+    },
+    {
+      "model_id": "datalab-to/indra-ocr",
+      "run_id": "faroese_small_20261224",
+      "sample_set_id": "page-transcription/faroese-historical-print",
+      "report": "reports/datalab-to--indra-ocr/page-transcription/faroese-historical-print.json",
+      "sha256": "61ca4f7177d14de7b4402636df85d5665a476e921edeafe14e3cde4f56385016",
+      "samples": 23,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.0498708465422097,
+        "wer": 0.07341898882029034
+      }
+    },
+    {
+      "model_id": "PleIAs/Pleias-OCR",
+      "run_id": "faroese_small_20261224",
+      "sample_set_id": "page-transcription/faroese-modern-print",
+      "report": "reports/PleIAs--Pleias-OCR/page-transcription/faroese-modern-print.json",
+      "sha256": "dcf1e4d75a9f9a7e7e773befe1441a0d54fe58508cfaf13bd444c5122a00f63f",
+      "samples": 24,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.0013086911634264443,
+        "wer": 0.0065561487309169246
+      }
+    },
+    {
+      "model_id": "PleIAs/Pleias-OCR",
+      "run_id": "faroese_small_20261224",
+      "sample_set_id": "page-transcription/faroese-historical-print",
+      "report": "reports/PleIAs--Pleias-OCR/page-transcription/faroese-historical-print.json",
+      "sha256": "a11d55188b0421522181c8d663a2d9ed6d159e2f2076ee7464142056d9448c41",
+      "samples": 23,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.04012563109075966,
+        "wer": 0.06624395127648924
+      }
+    },
+    {
+      "model_id": "PleIAs/Pleias-OCR-Extended",
+      "run_id": "faroese_small_20261224",
+      "sample_set_id": "page-transcription/faroese-modern-print",
+      "report": "reports/PleIAs--Pleias-OCR-Extended/page-transcription/faroese-modern-print.json",
+      "sha256": "a32e21ebde9bd2f275806155c2d25e07869aa4856d4996ed854206dd6b4badf5",
+      "samples": 24,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.0013086911634264443,
+        "wer": 0.0065561487309169246
+      }
+    },
+    {
+      "model_id": "PleIAs/Pleias-OCR-Extended",
+      "run_id": "faroese_small_20261224",
+      "sample_set_id": "page-transcription/faroese-historical-print",
+      "report": "reports/PleIAs--Pleias-OCR-Extended/page-transcription/faroese-historical-print.json",
+      "sha256": "ebdd0645ae7a8e33e2ccbf3484ffd38e1167fa15d9007f29854517e6521d0815",
+      "samples": 23,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.04012563109075966,
+        "wer": 0.06624395127648924
+      }
+    },
+    {
+      "model_id": "Yesianrohn/OpenOCRv2-CTC",
+      "run_id": "faroese_small_20261224",
+      "sample_set_id": "page-transcription/faroese-modern-print",
+      "report": "reports/Yesianrohn--OpenOCRv2-CTC/page-transcription/faroese-modern-print.json",
+      "sha256": "e1d41ef5b1aaf2c51ffdce8f3ab06e828376330012c5629f540e008ed4bf1df9",
+      "samples": 24,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.006019979351761644,
+        "wer": 0.017326964503137584
+      }
+    },
+    {
+      "model_id": "Yesianrohn/OpenOCRv2-CTC",
+      "run_id": "faroese_small_20261224",
+      "sample_set_id": "page-transcription/faroese-historical-print",
+      "report": "reports/Yesianrohn--OpenOCRv2-CTC/page-transcription/faroese-historical-print.json",
+      "sha256": "de8a7134577063478e64a8643b559619f116fd14899f2ca9289c0e4032bd07b5",
+      "samples": 23,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.12413408477163321,
+        "wer": 0.1520106791256466
+      }
+    },
+    {
+      "model_id": "llamaindex/OCRia-nano-1.5",
+      "run_id": "faroese_small_20261224",
+      "sample_set_id": "page-transcription/faroese-modern-print",
+      "report": "reports/llamaindex--OCRia-nano-1.5/page-transcription/faroese-modern-print.json",
+      "sha256": "a0208f21352d4aee83ff4dbc9b5e9c7dab89347349bbbbd44ebc6fa256557610",
+      "samples": 24,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.0015995114219656541,
+        "wer": 0.007492741406762199
+      }
+    },
+    {
+      "model_id": "llamaindex/OCRia-nano-1.5",
+      "run_id": "faroese_small_20261224",
+      "sample_set_id": "page-transcription/faroese-historical-print",
+      "report": "reports/llamaindex--OCRia-nano-1.5/page-transcription/faroese-historical-print.json",
+      "sha256": "4a3634c838d563e47438ab86194d6ea4f4eaf02146527b8b5addf48da1b5c6e3",
+      "samples": 23,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.1258659152283668,
+        "wer": 0.16552644752210913
+      }
+    },
+    {
+      "model_id": "Yesianrohn/OpenOCRv2-AR",
+      "run_id": "faroese_small_20261224",
+      "sample_set_id": "page-transcription/faroese-modern-print",
+      "report": "reports/Yesianrohn--OpenOCRv2-AR/page-transcription/faroese-modern-print.json",
+      "sha256": "98ed2beb16cefb979d869d720a310491384a8099092893d7e41d93089cb02d37",
+      "samples": 24,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.008535574588125809,
+        "wer": 0.016577690362461366
+      }
+    },
+    {
+      "model_id": "Yesianrohn/OpenOCRv2-AR",
+      "run_id": "faroese_small_20261224",
+      "sample_set_id": "page-transcription/faroese-historical-print",
+      "report": "reports/Yesianrohn--OpenOCRv2-AR/page-transcription/faroese-historical-print.json",
+      "sha256": "6dec06dbcfda248692d20e2ea74b8775c9a255352ec07f6cd0ab63f7769bbed5",
+      "samples": 23,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.1240460255958671,
+        "wer": 0.15117637243450693
+      }
+    },
+    {
+      "model_id": "nvidia/nemotron-ocr-v2",
+      "run_id": "faroese_small_20261224",
+      "sample_set_id": "page-transcription/faroese-modern-print",
+      "report": "reports/nvidia--nemotron-ocr-v2/page-transcription/faroese-modern-print.json",
+      "sha256": "6c03ab465c39c4a76ab921a09c9315f3405865bfddd0d713a061859588e61e5a",
+      "samples": 24,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.05313286123511364,
+        "wer": 0.16980425213074835
+      }
+    },
+    {
+      "model_id": "nvidia/nemotron-ocr-v2",
+      "run_id": "faroese_small_20261224",
+      "sample_set_id": "page-transcription/faroese-historical-print",
+      "report": "reports/nvidia--nemotron-ocr-v2/page-transcription/faroese-historical-print.json",
+      "sha256": "9e124c864ffe839f9935978067ba62d87c98393921493f76e51dd489ee57f509",
+      "samples": 23,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.14462251966654927,
+        "wer": 0.2589687969297514
+      }
+    },
+    {
+      "model_id": "ibm-granite/granite-docling-v2-500m",
+      "run_id": "faroese_small_20261224",
+      "sample_set_id": "page-transcription/faroese-modern-print",
+      "report": "reports/ibm-granite--granite-docling-v2-500m/page-transcription/faroese-modern-print.json",
+      "sha256": "9a156b3d1925599d235b9ee69c83ed3874eb1be32cbb857c8062e9511a9b1216",
+      "samples": 24,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.005772782132003315,
+        "wer": 0.02987730635946427
+      }
+    },
+    {
+      "model_id": "ibm-granite/granite-docling-v2-500m",
+      "run_id": "faroese_small_20261224",
+      "sample_set_id": "page-transcription/faroese-historical-print",
+      "report": "reports/ibm-granite--granite-docling-v2-500m/page-transcription/faroese-historical-print.json",
+      "sha256": "c1b28d66f8830fb77234fef195efe0aff8f58af67abe0ed94b5c89901249b7a4",
+      "samples": 23,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.008629799225079253,
+        "wer": 0.04371767061571834
+      }
+    },
+    {
+      "model_id": "stepfun-ai/GOT-OCR-2.0-hf",
+      "run_id": "faroese_small_20261224",
+      "sample_set_id": "page-transcription/faroese-modern-print",
+      "report": "reports/stepfun-ai--GOT-OCR-2.0-hf/page-transcription/faroese-modern-print.json",
+      "sha256": "e7bd4dc9018a1350994155e6e2e33cf5c0acaf701a942460be2f2f6de1ebf5c4",
+      "samples": 24,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.01973215454188539,
+        "wer": 0.08138990353095439
+      }
+    },
+    {
+      "model_id": "stepfun-ai/GOT-OCR-2.0-hf",
+      "run_id": "faroese_small_20261224",
+      "sample_set_id": "page-transcription/faroese-historical-print",
+      "report": "reports/stepfun-ai--GOT-OCR-2.0-hf/page-transcription/faroese-historical-print.json",
+      "sha256": "858870005ea805ba638fe11ba25e2e045a160367b659e057452da54ef6393217",
+      "samples": 23,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.09431137724550898,
+        "wer": 0.3692641414984148
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-3-0.8B",
+      "run_id": "faroese_small_20261224",
+      "sample_set_id": "page-transcription/faroese-modern-print",
+      "report": "reports/lightonai--LightOnOCR-3-0.8B/page-transcription/faroese-modern-print.json",
+      "sha256": "cddc1afc9a638e8925c28a2d72921b8f136fd58315b5e2b5b089364303b02ded",
+      "samples": 24,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.010309578165214989,
+        "wer": 0.053573101058349726
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-3-0.8B",
+      "run_id": "faroese_small_20261224",
+      "sample_set_id": "page-transcription/faroese-historical-print",
+      "report": "reports/lightonai--LightOnOCR-3-0.8B/page-transcription/faroese-historical-print.json",
+      "sha256": "c32cdcc06b5c27815a8008eeaada8de47afa42b80fc88a44f35576ce2bd93d8c",
+      "samples": 23,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.02066455324644828,
+        "wer": 0.0834306691139663
+      }
+    },
+    {
+      "model_id": "PaddlePaddle/PaddleOCR-VL-1.8",
+      "run_id": "faroese_small_20261224",
+      "sample_set_id": "page-transcription/faroese-modern-print",
+      "report": "reports/PaddlePaddle--PaddleOCR-VL-1.8/page-transcription/faroese-modern-print.json",
+      "sha256": "147ab963a021c8f3526985cf4c1696cc4ecf1a9a20bfda1069f3150fae281b72",
+      "samples": 24,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.007125096334210641,
+        "wer": 0.03896225531516344
+      }
+    },
+    {
+      "model_id": "PaddlePaddle/PaddleOCR-VL-1.8",
+      "run_id": "faroese_small_20261224",
+      "sample_set_id": "page-transcription/faroese-historical-print",
+      "report": "reports/PaddlePaddle--PaddleOCR-VL-1.8/page-transcription/faroese-historical-print.json",
+      "sha256": "7652e371b8e2b47d7d9feb809b7a48a2512cb61360d7ba6c1b9b8ee612b07d8e",
+      "samples": 23,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.045350475519549134,
+        "wer": 0.10011680293675955
+      }
+    },
+    {
+      "model_id": "Tesseract/tessdata_best-dan",
+      "run_id": "faroese_small_20261224",
+      "sample_set_id": "page-transcription/faroese-modern-print",
+      "report": "reports/Tesseract--tessdata_best-dan/page-transcription/faroese-modern-print.json",
+      "sha256": "28e985a840985e91e6e17bfda7c91a614cc1e0ca03fee39e7881afb7202f1391",
+      "samples": 24,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.06079597504762182,
+        "wer": 0.33642408916362276
+      }
+    },
+    {
+      "model_id": "Tesseract/tessdata_best-dan",
+      "run_id": "faroese_small_20261224",
+      "sample_set_id": "page-transcription/faroese-historical-print",
+      "report": "reports/Tesseract--tessdata_best-dan/page-transcription/faroese-historical-print.json",
+      "sha256": "2f78791deef98f817aa547f0a4d7f2b55f12726ff320f91ae6db13d8636e990a",
+      "samples": 23,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.08723729012563108,
+        "wer": 0.37143333889537794
+      }
+    },
+    {
+      "model_id": "Tesseract/tessdata_best-nor",
+      "run_id": "faroese_small_20261224",
+      "sample_set_id": "page-transcription/faroese-modern-print",
+      "report": "reports/Tesseract--tessdata_best-nor/page-transcription/faroese-modern-print.json",
+      "sha256": "011ca6c2530da37baa78dcd0f4a882fdc17b9fe42aec0869e52351bbb2d17896",
+      "samples": 24,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.062162830262756104,
+        "wer": 0.335581155755362
+      }
+    },
+    {
+      "model_id": "Tesseract/tessdata_best-nor",
+      "run_id": "faroese_small_20261224",
+      "sample_set_id": "page-transcription/faroese-historical-print",
+      "report": "reports/Tesseract--tessdata_best-nor/page-transcription/faroese-historical-print.json",
+      "sha256": "66dd23d5066ded822b4aedc8732521d0b7ce135ff259f9ff3108d7b1c1b3102f",
+      "samples": 23,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.08618058001643772,
+        "wer": 0.3707658935424662
+      }
+    },
+    {
+      "model_id": "Tesseract/tessdata_best-swe",
+      "run_id": "faroese_small_20261224",
+      "sample_set_id": "page-transcription/faroese-modern-print",
+      "report": "reports/Tesseract--tessdata_best-swe/page-transcription/faroese-modern-print.json",
+      "sha256": "4677723383a2c6d919b0b2b27dd100521843fe205bf3f742123b089d80f8714f",
+      "samples": 24,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.08042634249901848,
+        "wer": 0.39973775405076334
+      }
+    },
+    {
+      "model_id": "Tesseract/tessdata_best-swe",
+      "run_id": "faroese_small_20261224",
+      "sample_set_id": "page-transcription/faroese-historical-print",
+      "report": "reports/Tesseract--tessdata_best-swe/page-transcription/faroese-historical-print.json",
+      "sha256": "ba61fa349582dc5cdf8bffb268d71840392e3bee2c26a4ac63554b8aecba1cb0",
+      "samples": 23,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.0998297522601855,
+        "wer": 0.4226597697313532
+      }
+    },
+    {
+      "model_id": "qwen/qwen4-35b-a3b",
+      "run_id": "faroese_openrouter_20261224",
+      "sample_set_id": "page-transcription/faroese-modern-print",
+      "report": "reports/qwen--qwen4-35b-a3b/page-transcription/faroese-modern-print.json",
+      "sha256": "ca09a02fd02333967455fe6c77c6dd3e1c07b820263d7b911b266e84408f99b5",
+      "samples": 24,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.002893661572465138,
+        "wer": 0.016577690362461366
+      }
+    },
+    {
+      "model_id": "qwen/qwen4-35b-a3b",
+      "run_id": "faroese_openrouter_20261224",
+      "sample_set_id": "page-transcription/faroese-historical-print",
+      "report": "reports/qwen--qwen4-35b-a3b/page-transcription/faroese-historical-print.json",
+      "sha256": "5cab81889edf137f490e93b0c823edd917d0aa10e079a18d601ab7a0f0c38975",
+      "samples": 23,
+      "failed_samples": 1,
+      "corpus_metrics": {
+        "cer": 0.07012445696841611,
+        "wer": 0.08409811446687802
+      }
+    },
+    {
+      "model_id": "thinkingmachines/inkling-2-small",
+      "run_id": "faroese_openrouter_20261224",
+      "sample_set_id": "page-transcription/faroese-modern-print",
+      "report": "reports/thinkingmachines--inkling-2-small/page-transcription/faroese-modern-print.json",
+      "sha256": "e9b1cf4ec2a57939daf02493607932f084165df7c29188e7eeb9855353b9a776",
+      "samples": 24,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.0009597068531793924,
+        "wer": 0.0061815116605788145
+      }
+    },
+    {
+      "model_id": "thinkingmachines/inkling-2-small",
+      "run_id": "faroese_openrouter_20261224",
+      "sample_set_id": "page-transcription/faroese-historical-print",
+      "report": "reports/thinkingmachines--inkling-2-small/page-transcription/faroese-historical-print.json",
+      "sha256": "14a6b28de9723187a9eac2851892a082526a8da0c170c6960423689a7dcbb868",
+      "samples": 23,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.0025537160972173303,
+        "wer": 0.014850659102286
+      }
+    },
+    {
+      "model_id": "thinkingmachines/inkling-2-mini",
+      "run_id": "faroese_openrouter_20261224",
+      "sample_set_id": "page-transcription/faroese-modern-print",
+      "report": "reports/thinkingmachines--inkling-2-mini/page-transcription/faroese-modern-print.json",
+      "sha256": "422d46a148c8f508254023a9ac46a088e18f083c58405aacdb0ad08f8b424b70",
+      "samples": 24,
+      "failed_samples": 4,
+      "corpus_metrics": {
+        "cer": 0.18500530746971833,
+        "wer": 0.20726795916455934
+      }
+    },
+    {
+      "model_id": "thinkingmachines/inkling-2-mini",
+      "run_id": "faroese_openrouter_20261224",
+      "sample_set_id": "page-transcription/faroese-historical-print",
+      "report": "reports/thinkingmachines--inkling-2-mini/page-transcription/faroese-historical-print.json",
+      "sha256": "87984fe1eb96a17a5334a2ae74d1fc3eba4af3fa49a55fd0a685da738f7213f5",
+      "samples": 23,
+      "failed_samples": 5,
+      "corpus_metrics": {
+        "cer": 0.25892332981096633,
+        "wer": 0.30268646754546974
+      }
+    },
+    {
+      "model_id": "qwen/qwen3.8-27b",
+      "run_id": "faroese_openrouter_20261224",
+      "sample_set_id": "page-transcription/faroese-modern-print",
+      "report": "reports/qwen--qwen3.8-27b/page-transcription/faroese-modern-print.json",
+      "sha256": "ec166e577c0e0e91dc65cdda7604324b0c1354dfe90510ebc2d40a0d8890831c",
+      "samples": 24,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.015340768637943319,
+        "wer": 0.06041022759202023
+      }
+    },
+    {
+      "model_id": "qwen/qwen3.8-27b",
+      "run_id": "faroese_openrouter_20261224",
+      "sample_set_id": "page-transcription/faroese-historical-print",
+      "report": "reports/qwen--qwen3.8-27b/page-transcription/faroese-historical-print.json",
+      "sha256": "93070324ab5a50c2868a3d508a68d3f76a2ba5a743980d81eaf2c40d7b35aac3",
+      "samples": 23,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.006398966772337677,
+        "wer": 0.03253796095444685
+      }
+    },
+    {
+      "model_id": "qwen/qwen3.8-flash",
+      "run_id": "faroese_openrouter_20261224",
+      "sample_set_id": "page-transcription/faroese-modern-print",
+      "report": "reports/qwen--qwen3.8-flash/page-transcription/faroese-modern-print.json",
+      "sha256": "17078ab951795d573a0597662c4702c82ecd70ea05b176fa5844d65fa8f5c51d",
+      "samples": 24,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.006994227217867997,
+        "wer": 0.031094876838063126
+      }
+    },
+    {
+      "model_id": "qwen/qwen3.8-flash",
+      "run_id": "faroese_openrouter_20261224",
+      "sample_set_id": "page-transcription/faroese-historical-print",
+      "report": "reports/qwen--qwen3.8-flash/page-transcription/faroese-historical-print.json",
+      "sha256": "16bc7684fd86ade8442e462d935f42a9e1e89d9c6e820e57bca57a0edcfa4b4e",
+      "samples": 23,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.007396970764353646,
+        "wer": 0.04071416652761555
+      }
+    },
+    {
+      "model_id": "google/gemma-4-31b-it",
+      "run_id": "faroese_openrouter_20261224",
+      "sample_set_id": "page-transcription/faroese-modern-print",
+      "report": "reports/google--gemma-4-31b-it/page-transcription/faroese-modern-print.json",
+      "sha256": "d5025fd5dbbc5d3497fe50c71fa7edbf179f7e35d2fc8d63a6c14de1b49b3b63",
+      "samples": 24,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.09463291212865889,
+        "wer": 0.27367237988198934
+      }
+    },
+    {
+      "model_id": "google/gemma-4-31b-it",
+      "run_id": "faroese_openrouter_20261224",
+      "sample_set_id": "page-transcription/faroese-historical-print",
+      "report": "reports/google--gemma-4-31b-it/page-transcription/faroese-historical-print.json",
+      "sha256": "a7e2dbe29fa498c320cadce7d7f616ed686e3f2691cfebc5d595fe9580609945",
+      "samples": 23,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.036896794646002117,
+        "wer": 0.13549140664108125
+      }
+    },
+    {
+      "model_id": "google/gemma-4-26b-a4b-it",
+      "run_id": "faroese_openrouter_20261224",
+      "sample_set_id": "page-transcription/faroese-modern-print",
+      "report": "reports/google--gemma-4-26b-a4b-it/page-transcription/faroese-modern-print.json",
+      "sha256": "5385648600a1cb0f2c7b84b788ec0e8ac3670389c7c8293e86f49ea52cdb7be7",
+      "samples": 24,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.1216791961728054,
+        "wer": 0.32256251756111265
+      }
+    },
+    {
+      "model_id": "google/gemma-4-26b-a4b-it",
+      "run_id": "faroese_openrouter_20261224",
+      "sample_set_id": "page-transcription/faroese-historical-print",
+      "report": "reports/google--gemma-4-26b-a4b-it/page-transcription/faroese-historical-print.json",
+      "sha256": "65d9993c576408b5a7f8df6dc5c0eb0baeae6559feeb3e4645bee82bc652f277",
+      "samples": 23,
+      "failed_samples": 2,
+      "corpus_metrics": {
+        "cer": 0.1722437477985206,
+        "wer": 0.2786584348406474
+      }
+    },
+    {
+      "model_id": "deepseek/deepseek-v4.1-flash-1214",
+      "run_id": "faroese_openrouter_20261224",
+      "sample_set_id": "page-transcription/faroese-modern-print",
+      "report": "reports/deepseek--deepseek-v4.1-flash-1214/page-transcription/faroese-modern-print.json",
+      "sha256": "ff6ada76cddf8502135a49b8bda2f6e7eb82cddf5a1a5bb4c77d39c1993e20cd",
+      "samples": 24,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.00503119047272833,
+        "wer": 0.01386157160251007
+      }
+    },
+    {
+      "model_id": "deepseek/deepseek-v4.1-flash-1214",
+      "run_id": "faroese_openrouter_20261224",
+      "sample_set_id": "page-transcription/faroese-historical-print",
+      "report": "reports/deepseek--deepseek-v4.1-flash-1214/page-transcription/faroese-historical-print.json",
+      "sha256": "db9036a27d7531be74694efcde194ae0288668c47670e38d10992cda4ab7bb6b",
+      "samples": 23,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.016467065868263474,
+        "wer": 0.02719839813115301
+      }
+    },
+    {
+      "model_id": "qwen/qwen4-max",
+      "run_id": "faroese_openrouter_20261224",
+      "sample_set_id": "page-transcription/faroese-modern-print",
+      "report": "reports/qwen--qwen4-max/page-transcription/faroese-modern-print.json",
+      "sha256": "e0014da8eea921b3519ea752a0c98dd4fbc7ecddc4af9ede82b9ff1ec2dfe819",
+      "samples": 24,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.001003329891960274,
+        "wer": 0.005338578252318067
+      }
+    },
+    {
+      "model_id": "qwen/qwen4-max",
+      "run_id": "faroese_openrouter_20261224",
+      "sample_set_id": "page-transcription/faroese-historical-print",
+      "report": "reports/qwen--qwen4-max/page-transcription/faroese-historical-print.json",
+      "sha256": "415e03d8233f884a664106d612131d25cf53b54793b78b4398c12578486baa85",
+      "samples": 23,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.0022895385699189855,
+        "wer": 0.014850659102286
+      }
+    },
+    {
+      "model_id": "qwen/qwen3.5-397b-a17b",
+      "run_id": "faroese_openrouter_20261224",
+      "sample_set_id": "page-transcription/faroese-modern-print",
+      "report": "reports/qwen--qwen3.5-397b-a17b/page-transcription/faroese-modern-print.json",
+      "sha256": "63daa528b8e77a5736894a6e42c3d3d37f700d471da3613c9101e1c0fbfa40cb",
+      "samples": 24,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.004362303878088148,
+        "wer": 0.02275920202304018
+      }
+    },
+    {
+      "model_id": "qwen/qwen3.5-397b-a17b",
+      "run_id": "faroese_openrouter_20261224",
+      "sample_set_id": "page-transcription/faroese-historical-print",
+      "report": "reports/qwen--qwen3.5-397b-a17b/page-transcription/faroese-historical-print.json",
+      "sha256": "40bff3c20d358cc8627f30f5ebe8f181ff068d7acaad8b04bf415201d5f79ca9",
+      "samples": 23,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.01931431255136785,
+        "wer": 0.04204905723343901
+      }
+    },
+    {
+      "model_id": "meta/muse-wonder",
+      "run_id": "faroese_openrouter_20261224",
+      "sample_set_id": "page-transcription/faroese-modern-print",
+      "report": "reports/meta--muse-wonder/page-transcription/faroese-modern-print.json",
+      "sha256": "396aaadec3ec0246f6505ce1556cdb08d4c1448035ee9acd9a64bb436c31a84b",
+      "samples": 24,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.00024719721975832834,
+        "wer": 0.0015922075489369673
+      }
+    },
+    {
+      "model_id": "meta/muse-wonder",
+      "run_id": "faroese_openrouter_20261224",
+      "sample_set_id": "page-transcription/faroese-historical-print",
+      "report": "reports/meta--muse-wonder/page-transcription/faroese-historical-print.json",
+      "sha256": "07948fbb2f9f9ace855c76f9ef6631e3b0787ad1b54978d4e9bce8bc834587d1",
+      "samples": 23,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.0008805917576611482,
+        "wer": 0.00517270148506591
+      }
+    },
+    {
+      "model_id": "google/gemini-4-neon",
+      "run_id": "faroese_openrouter_20261224",
+      "sample_set_id": "page-transcription/faroese-modern-print",
+      "report": "reports/google--gemini-4-neon/page-transcription/faroese-modern-print.json",
+      "sha256": "a378c452b8bb02bf411479e452affca0c256ce60e2458762efc25e7bef8de7ae",
+      "samples": 24,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 1.4541012926960492e-05,
+        "wer": 9.365926758452749e-05
+      }
+    },
+    {
+      "model_id": "google/gemini-4-neon",
+      "run_id": "faroese_openrouter_20261224",
+      "sample_set_id": "page-transcription/faroese-historical-print",
+      "report": "reports/google--gemini-4-neon/page-transcription/faroese-historical-print.json",
+      "sha256": "34478a47c0db3188a3cca8c6fe411db6c7441488da614a88f2f0e85150894326",
+      "samples": 23,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.0005283550545966889,
+        "wer": 0.003504088102786584
+      }
+    },
+    {
+      "model_id": "anthropic/claude-sonnet-5.5",
+      "run_id": "faroese_openrouter_20261224",
+      "sample_set_id": "page-transcription/faroese-modern-print",
+      "report": "reports/anthropic--claude-sonnet-5.5/page-transcription/faroese-modern-print.json",
+      "sha256": "69878144b3c0ae912114da42c80e0d448d2fcc7c53eb8924df125471ee22cda6",
+      "samples": 24,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.002777333469049454,
+        "wer": 0.012550341856326683
+      }
+    },
+    {
+      "model_id": "anthropic/claude-sonnet-5.5",
+      "run_id": "faroese_openrouter_20261224",
+      "sample_set_id": "page-transcription/faroese-historical-print",
+      "report": "reports/anthropic--claude-sonnet-5.5/page-transcription/faroese-historical-print.json",
+      "sha256": "eefd8186cdce396c3b1dd0a222cd04b87deb3f223de5dbdb0b1afd1c7c0f5589",
+      "samples": 23,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.003639779264999413,
+        "wer": 0.02069080594026364
+      }
+    },
+    {
+      "model_id": "anthropic/claude-opus-5.5",
+      "run_id": "faroese_openrouter_20261224",
+      "sample_set_id": "page-transcription/faroese-modern-print",
+      "report": "reports/anthropic--claude-opus-5.5/page-transcription/faroese-modern-print.json",
+      "sha256": "5d21396d1ff3f3f9fd47190d8d97271f1ae4b01b46ac036a00453a9c66216f55",
+      "samples": 24,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.0011778220470837998,
+        "wer": 0.0065561487309169246
+      }
+    },
+    {
+      "model_id": "anthropic/claude-opus-5.5",
+      "run_id": "faroese_openrouter_20261224",
+      "sample_set_id": "page-transcription/faroese-historical-print",
+      "report": "reports/anthropic--claude-opus-5.5/page-transcription/faroese-historical-print.json",
+      "sha256": "38853da2e99930eb7bc804e8a2321b0a18a9533e5f03b6ab500cd5dfa92c42f0",
+      "samples": 23,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.003757191499354233,
+        "wer": 0.021525112631403304
+      }
+    },
+    {
+      "model_id": "OpenAI/gpt-6.1-sol",
+      "run_id": "faroese_openrouter_20261224",
+      "sample_set_id": "page-transcription/faroese-modern-print",
+      "report": "reports/OpenAI--gpt-6.1-sol/page-transcription/faroese-modern-print.json",
+      "sha256": "5185902d1343503563aeb1efc8e403ef5d1a65e31a4adbc39cd42275d59a1e98",
+      "samples": 24,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.0005089354524436173,
+        "wer": 0.003933689238550154
+      }
+    },
+    {
+      "model_id": "OpenAI/gpt-6.1-sol",
+      "run_id": "faroese_openrouter_20261224",
+      "sample_set_id": "page-transcription/faroese-historical-print",
+      "report": "reports/OpenAI--gpt-6.1-sol/page-transcription/faroese-historical-print.json",
+      "sha256": "28f083eaaffa77260f09f12802b11f188159c15918da09f46e785b3e59f58deb",
+      "samples": 23,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.0013795937536691322,
+        "wer": 0.008009344234940765
+      }
+    },
+    {
+      "model_id": "Qwen/Qwen2-VL-7B-Instruct",
+      "run_id": "faroese_hf_20261224",
+      "sample_set_id": "page-transcription/faroese-modern-print",
+      "report": "reports/Qwen--Qwen2-VL-7B-Instruct/page-transcription/faroese-modern-print.json",
+      "sha256": "b34f90a294b1f0a05f0fa8c5ce3909a0504c1d281bedfe9bb2ff753ed4143d9c",
+      "samples": 24,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.029343764086606272,
+        "wer": 0.05778776809965346
+      }
+    },
+    {
+      "model_id": "Qwen/Qwen2-VL-7B-Instruct",
+      "run_id": "faroese_hf_20261224",
+      "sample_set_id": "page-transcription/faroese-historical-print",
+      "report": "reports/Qwen--Qwen2-VL-7B-Instruct/page-transcription/faroese-historical-print.json",
+      "sha256": "0ff31652deea8d2ddbc769378a44f2f34869026a5d776414815e443456317641",
+      "samples": 23,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.09052483268756605,
+        "wer": 0.151009511096279
+      }
+    },
+    {
+      "model_id": "HuggingFaceTB/SmolVLM2-2.2B-Instruct",
+      "run_id": "faroese_hf_20261224",
+      "sample_set_id": "page-transcription/faroese-modern-print",
+      "report": "reports/HuggingFaceTB--SmolVLM2-2.2B-Instruct/page-transcription/faroese-modern-print.json",
+      "sha256": "9112b6f7bfb704a167a790472aedf7cd7411c97c31d8cfb5e581f77954188159",
+      "samples": 24,
+      "failed_samples": 16,
+      "corpus_metrics": {
+        "cer": 0.9972953715955853,
+        "wer": 0.9997190221972464
+      }
+    },
+    {
+      "model_id": "HuggingFaceTB/SmolVLM2-2.2B-Instruct",
+      "run_id": "faroese_hf_20261224",
+      "sample_set_id": "page-transcription/faroese-historical-print",
+      "report": "reports/HuggingFaceTB--SmolVLM2-2.2B-Instruct/page-transcription/faroese-historical-print.json",
+      "sha256": "d13f9e68d3b872aded63e0ec3477ba7e374d3e03eeb1dc67651efaa48eff974b",
+      "samples": 23,
+      "failed_samples": 14,
+      "corpus_metrics": {
+        "cer": 0.9968592227310086,
+        "wer": 0.9993325546470883
+      }
+    },
+    {
+      "model_id": "Qwen/Qwen3.5-2B",
+      "run_id": "faroese_hf_20261224",
+      "sample_set_id": "page-transcription/faroese-modern-print",
+      "report": "reports/Qwen--Qwen3.5-2B/page-transcription/faroese-modern-print.json",
+      "sha256": "3ff302b38ce4d67989b84a11cf1ee9e7a47dd5d36468cd387e6f503d1f4bde73",
+      "samples": 24,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.015311686612089398,
+        "wer": 0.06125316100028098
+      }
+    },
+    {
+      "model_id": "Qwen/Qwen3.5-2B",
+      "run_id": "faroese_hf_20261224",
+      "sample_set_id": "page-transcription/faroese-historical-print",
+      "report": "reports/Qwen--Qwen3.5-2B/page-transcription/faroese-historical-print.json",
+      "sha256": "d76b91b07988738d880561c3bcf229383d6000b9c388d16a42f20520f5ae73b4",
+      "samples": 23,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.030204297287777387,
+        "wer": 0.0747538795261138
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-3-1B",
+      "run_id": "faroese_hf_20261224",
+      "sample_set_id": "page-transcription/faroese-modern-print",
+      "report": "reports/lightonai--LightOnOCR-3-1B/page-transcription/faroese-modern-print.json",
+      "sha256": "fba779c27a8741af1f201e257899be51f5ca28534748fb5b143a763b65345e84",
+      "samples": 24,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.003867909438571491,
+        "wer": 0.01779526084106022
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-3-1B",
+      "run_id": "faroese_hf_20261224",
+      "sample_set_id": "page-transcription/faroese-historical-print",
+      "report": "reports/lightonai--LightOnOCR-3-1B/page-transcription/faroese-historical-print.json",
+      "sha256": "5914d1e0e79b5eb71e3742edf57d71e5d7843e61fbd1682b565cbb053719f670",
+      "samples": 23,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.018433720793706705,
+        "wer": 0.0532287668947105
+      }
+    },
+    {
+      "model_id": "google/gemma-4-E4B-it",
+      "run_id": "faroese_hf_20261224",
+      "sample_set_id": "page-transcription/faroese-modern-print",
+      "report": "reports/google--gemma-4-E4B-it/page-transcription/faroese-modern-print.json",
+      "sha256": "bedb191f4f98ac024eda86562d7a521832df8c1e5a8edc9ff271963cd512e62e",
+      "samples": 24,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.013334108854022772,
+        "wer": 0.0694951765477194
+      }
+    },
+    {
+      "model_id": "google/gemma-4-E4B-it",
+      "run_id": "faroese_hf_20261224",
+      "sample_set_id": "page-transcription/faroese-historical-print",
+      "report": "reports/google--gemma-4-E4B-it/page-transcription/faroese-historical-print.json",
+      "sha256": "1f7aee88162b01c12240ed2cd72fd863bd4477c4d17558d1fc6129a1f16a31b3",
+      "samples": 23,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.05738522954091816,
+        "wer": 0.10462205906891374
+      }
+    },
+    {
+      "model_id": "Qwen/Qwen3-VL-2B-Instruct",
+      "run_id": "faroese_hf_20261224",
+      "sample_set_id": "page-transcription/faroese-modern-print",
+      "report": "reports/Qwen--Qwen3-VL-2B-Instruct/page-transcription/faroese-modern-print.json",
+      "sha256": "4afadef38ef11307efd0be73b2994ef854335e427fb9cba123027cc4a0d4ce34",
+      "samples": 24,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.008201131290805717,
+        "wer": 0.04495644844057319
+      }
+    },
+    {
+      "model_id": "Qwen/Qwen3-VL-2B-Instruct",
+      "run_id": "faroese_hf_20261224",
+      "sample_set_id": "page-transcription/faroese-historical-print",
+      "report": "reports/Qwen--Qwen3-VL-2B-Instruct/page-transcription/faroese-historical-print.json",
+      "sha256": "f3314c8326576f7acd18cd2c190d32c1bdefa6300b8beb56243477d77b46edaa",
+      "samples": 23,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.034460490783139605,
+        "wer": 0.07792424495244452
+      }
+    },
+    {
+      "model_id": "Qwen/Qwen3.5-4B",
+      "run_id": "faroese_hf_20261224",
+      "sample_set_id": "page-transcription/faroese-modern-print",
+      "report": "reports/Qwen--Qwen3.5-4B/page-transcription/faroese-modern-print.json",
+      "sha256": "614367ac43e26c81049eb01aab8e9517f9acfd2e14419baf1c44d420486f3ba5",
+      "samples": 24,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.1275973884340783,
+        "wer": 0.16446567387843028
+      }
+    },
+    {
+      "model_id": "Qwen/Qwen3.5-4B",
+      "run_id": "faroese_hf_20261224",
+      "sample_set_id": "page-transcription/faroese-historical-print",
+      "report": "reports/Qwen--Qwen3.5-4B/page-transcription/faroese-historical-print.json",
+      "sha256": "bd2cd418ddf22478dd2d0032d52cd4898264769f1015d7557b9be85158ac919c",
+      "samples": 23,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.02465656921451215,
+        "wer": 0.06841314867345236
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-2-1B",
+      "run_id": "faroese_hf_20261224",
+      "sample_set_id": "page-transcription/faroese-modern-print",
+      "report": "reports/lightonai--LightOnOCR-2-1B/page-transcription/faroese-modern-print.json",
+      "sha256": "07261f7f3cc96aedef6a3e0e15b8f4872d205dd9ef1a795f3ff3132733035ba9",
+      "samples": 24,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.003940614503206294,
+        "wer": 0.01751428303830664
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-2-1B",
+      "run_id": "faroese_hf_20261224",
+      "sample_set_id": "page-transcription/faroese-historical-print",
+      "report": "reports/lightonai--LightOnOCR-2-1B/page-transcription/faroese-historical-print.json",
+      "sha256": "2d40792d60f709593ff12abbc2c173085e4bc951dd57951ef75fc1631dfc4fea",
+      "samples": 23,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.036750029353058586,
+        "wer": 0.06724511930585683
+      }
+    },
+    {
+      "model_id": "datalab-to/chandra-ocr-2",
+      "run_id": "faroese_hf_20261224",
+      "sample_set_id": "page-transcription/faroese-modern-print",
+      "report": "reports/datalab-to--chandra-ocr-2/page-transcription/faroese-modern-print.json",
+      "sha256": "3f8748b206d700c41f213b3ea960705dfbd04770726c547dfc1cab27b0cc73a0",
+      "samples": 24,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.009029969027642465,
+        "wer": 0.053854078861103306
+      }
+    },
+    {
+      "model_id": "datalab-to/chandra-ocr-2",
+      "run_id": "faroese_hf_20261224",
+      "sample_set_id": "page-transcription/faroese-historical-print",
+      "report": "reports/datalab-to--chandra-ocr-2/page-transcription/faroese-historical-print.json",
+      "sha256": "ecf4cae546d1e43d1bdc8869d8e3602c7e4998b4cc18d1f8eece0e5216bfbcdf",
+      "samples": 23,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.009627803217095221,
+        "wer": 0.05356248957116636
+      }
+    },
+    {
+      "model_id": "Qwen/Qwen2-VL-2B-Instruct",
+      "run_id": "faroese_hf_20261224",
+      "sample_set_id": "page-transcription/faroese-modern-print",
+      "report": "reports/Qwen--Qwen2-VL-2B-Instruct/page-transcription/faroese-modern-print.json",
+      "sha256": "71d83e6043c1e6b64bc9b6ac5adae008c41d5413feecba0e3cfac3c261f355fc",
+      "samples": 24,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.26118567419406435,
+        "wer": 0.2898754331741126
+      }
+    },
+    {
+      "model_id": "Qwen/Qwen2-VL-2B-Instruct",
+      "run_id": "faroese_hf_20261224",
+      "sample_set_id": "page-transcription/faroese-historical-print",
+      "report": "reports/Qwen--Qwen2-VL-2B-Instruct/page-transcription/faroese-historical-print.json",
+      "sha256": "62220ab90e86e85a2ead9693d3d09bbd5f8dcc0d346b86eb2786d6de7cd2f899",
+      "samples": 23,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.4410590583538805,
+        "wer": 0.48456532621391624
+      }
+    },
+    {
+      "model_id": "google/gemma-4-E2B-it",
+      "run_id": "faroese_hf_20261224",
+      "sample_set_id": "page-transcription/faroese-modern-print",
+      "report": "reports/google--gemma-4-E2B-it/page-transcription/faroese-modern-print.json",
+      "sha256": "3884af4f0900c2d79afc15f934a4e5e73e0126417913deccb3095d4cf119fab4",
+      "samples": 24,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.019703072516031466,
+        "wer": 0.09740563828790859
+      }
+    },
+    {
+      "model_id": "google/gemma-4-E2B-it",
+      "run_id": "faroese_hf_20261224",
+      "sample_set_id": "page-transcription/faroese-historical-print",
+      "report": "reports/google--gemma-4-E2B-it/page-transcription/faroese-historical-print.json",
+      "sha256": "69cfb657544f04900adc7dbab1491d825725cc4918a7993c110e18a20925fed1",
+      "samples": 23,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.08477163320417988,
+        "wer": 0.14566994827298516
+      }
+    },
+    {
+      "model_id": "zai-org/GLM-OCR",
+      "run_id": "faroese_hf_20261224",
+      "sample_set_id": "page-transcription/faroese-modern-print",
+      "report": "reports/zai-org--GLM-OCR/page-transcription/faroese-modern-print.json",
+      "sha256": "788579a82875b9446219885feb7bd8575e0d5e5d68c827a314e9dfdab95334a4",
+      "samples": 24,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.012301696936208577,
+        "wer": 0.021354313009272267
+      }
+    },
+    {
+      "model_id": "zai-org/GLM-OCR",
+      "run_id": "faroese_hf_20261224",
+      "sample_set_id": "page-transcription/faroese-historical-print",
+      "report": "reports/zai-org--GLM-OCR/page-transcription/faroese-historical-print.json",
+      "sha256": "c8dadca1483b68db5cc9ee6fd95b2992913e776e4389bb4a232b415e5d10efa3",
+      "samples": 23,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.011066103087941764,
+        "wer": 0.046554313365593195
+      }
+    },
+    {
+      "model_id": "Qwen/Qwen3-VL-4B-Instruct",
+      "run_id": "faroese_hf_20261224",
+      "sample_set_id": "page-transcription/faroese-modern-print",
+      "report": "reports/Qwen--Qwen3-VL-4B-Instruct/page-transcription/faroese-modern-print.json",
+      "sha256": "6921821527a13a1f8a129688e441707e772db7f43a8737a0ea907978e41bef0e",
+      "samples": 24,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.010004216893748818,
+        "wer": 0.057975086634822516
+      }
+    },
+    {
+      "model_id": "Qwen/Qwen3-VL-4B-Instruct",
+      "run_id": "faroese_hf_20261224",
+      "sample_set_id": "page-transcription/faroese-historical-print",
+      "report": "reports/Qwen--Qwen3-VL-4B-Instruct/page-transcription/faroese-historical-print.json",
+      "sha256": "f3d06c5f4e7a1fa185d606d4541244975ab43a4145b5eb2c3048e1e0dcd476fe",
+      "samples": 23,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.01608547610661031,
+        "wer": 0.08743534123143668
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-3-4B",
+      "run_id": "faroese_hf_20261224",
+      "sample_set_id": "page-transcription/faroese-modern-print",
+      "report": "reports/lightonai--LightOnOCR-3-4B/page-transcription/faroese-modern-print.json",
+      "sha256": "ba950b2c3698d13ac5cc0e5c9fcf4f1eb2f0393685d4054d94b69b265c80db29",
+      "samples": 24,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.007008768230794957,
+        "wer": 0.03390465486559895
+      }
+    },
+    {
+      "model_id": "lightonai/LightOnOCR-3-4B",
+      "run_id": "faroese_hf_20261224",
+      "sample_set_id": "page-transcription/faroese-historical-print",
+      "report": "reports/lightonai--LightOnOCR-3-4B/page-transcription/faroese-historical-print.json",
+      "sha256": "feedb2dc7e04f7c39f2e4b7613141298477d6441c795f7f973d22cd698a21cd5",
+      "samples": 23,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.021280967476811085,
+        "wer": 0.07241782079092274
+      }
+    },
+    {
+      "model_id": "google/gemma-3-4b-it",
+      "run_id": "faroese_hf_20261224",
+      "sample_set_id": "page-transcription/faroese-modern-print",
+      "report": "reports/google--gemma-3-4b-it/page-transcription/faroese-modern-print.json",
+      "sha256": "e88165250738f9b6ba7e05972bfb1d5adb1886aaca109bb1b2010fc015d2567d",
+      "samples": 24,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.06552180424888397,
+        "wer": 0.20295963285567106
+      }
+    },
+    {
+      "model_id": "google/gemma-3-4b-it",
+      "run_id": "faroese_hf_20261224",
+      "sample_set_id": "page-transcription/faroese-historical-print",
+      "report": "reports/google--gemma-3-4b-it/page-transcription/faroese-historical-print.json",
+      "sha256": "c71ca5b800a1081bb0b3534ad0f40561eeb4c515e5f87ecf8b3f662d4a5cc8b2",
+      "samples": 23,
+      "failed_samples": 0,
+      "corpus_metrics": {
+        "cer": 0.11344957144534461,
+        "wer": 0.22275988653429
       }
     }
   ],

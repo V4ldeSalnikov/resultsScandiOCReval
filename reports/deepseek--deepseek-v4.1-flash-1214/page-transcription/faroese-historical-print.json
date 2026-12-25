@@ -1,0 +1,453 @@
+{
+  "schema_version": 1,
+  "run_id": "faroese_openrouter_20261224",
+  "model_id": "deepseek/deepseek-v4.1-flash-1214",
+  "sample_set_id": "page-transcription/faroese-historical-print",
+  "dataset_id": "faroese-historical-print",
+  "dataset_name": "faroese-historical-print",
+  "task": "page-transcription",
+  "status": "completed",
+  "selected_samples": 23,
+  "completed_samples": 23,
+  "successful_samples": 23,
+  "failed_samples": 0,
+  "corpus_metrics": {
+    "cer": 0.016467065868263474,
+    "wer": 0.02719839813115301
+  },
+  "manifest_sha256": "b6114e4739f7198f60242f54a344a1f43fcfd3ded7ebf5cf366cbe54b9d4066a",
+  "source_revision": "15ee7a315f05548fac78481967717772322151c8",
+  "source_url": "https://huggingface.co/datasets/V4ldeLund/Faroese-Historical-Print-OCR",
+  "split": "test",
+  "reference_type": "annotated_text",
+  "seed": null,
+  "sampling_method": "Full test split in source order",
+  "batch_size": 1,
+  "started_at": "2026-12-24T20:04:21.256998+00:00",
+  "finished_at": "2026-12-24T20:05:58.661805+00:00",
+  "model_revision": "deepseek/deepseek-v4.1-flash-20261214",
+  "code_revision": "989b1604504c977e2ec4e6c57a1fdbf0585c79e0",
+  "implementation_sha256": {
+    "models/models_implementations/openrouter.py": "925328f8fbaefdf5dcee9f420697b8b91af040202a8f4e093823189708370793",
+    "models/models_implementations/openai_vision.py": "bab1a1c0ecb0e6244eb33195c8bd0a8214ddba10b3c8e0a92f9e164e65b0cbc0",
+    "models/image_encoding.py": "4aa97f759d86e80760f5ddad7762d73d5fb7a3ba2d9271448e0d195bcfff9762",
+    "models/openrouter_catalog.py": "f7153d869ff7c7b22d7ff4dc5dc5b21b25212ba758a71a646c4b61df8c1558c1",
+    "metrics/metrics.py": "e433b4b4c63c4e4ddd8610c04f430c5750099d2215c616095c519ab554f05768",
+    "run.py": "3995eacac7b67f1c81a446ea93aa9bcd7ab29ef19083debc5bbb90419a729e50"
+  },
+  "failure_policy": {
+    "version": "empty_prediction_v1",
+    "failed_prediction": "",
+    "corpus_denominator": "all_selected_references",
+    "retry_failed_samples": false,
+    "completion": "all_selected_samples_have_an_attempt_record"
+  },
+  "estimated_cost_usd": 0.0047137115,
+  "usage_info": {
+    "input_tokens": 24073,
+    "output_tokens": 14894,
+    "reasoning_tokens": 0
+  },
+  "inference_settings": {
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "stream": false,
+    "system_prompt": "You are an OCR engine. Transcribe all text on the page in natural reading order. Return only the text and preserve line breaks.",
+    "user_prompt": "Transcribe all text on this page in natural reading order.",
+    "max_tokens": 4096,
+    "reasoning": {
+      "effort": "none"
+    },
+    "provider_routing": "OpenRouter default",
+    "image_encoding": "RGB PNG base64",
+    "image_resize": null,
+    "temperature": 0
+  },
+  "cases": [
+    {
+      "name": "dugvan-1941-p01",
+      "reference": "DÚGVAN\nTÍÐARRIT FYRI FRÁHALD OG MENTAN\nNR. 1.\nMARS 1941\n1. ÁRG.\n»DÚGVAN« hevur verið boðberari fyri fráhalds-\nrørsluna í Føroyum í skiftandi tíðum, síðani fráhaldsrørslan\nfekk fast fótafesti her á landi. „Dúgvan“ hevur altíð dugnað\nFøroyum, fráhaldsrørsluni og okkara lítla samfelag, alt tað\nhon hevur verið ment at flogið. — Men so hava viðhvørt\nkomið tíðir, longri og stytri, tá ið „Dúgvan“ ikki hevur verið\nment at farið á flog — og fráhaldsrørslan í Føroyum mátti\nverða sín boðberara fyriuttan. Men fráhaldshugað fólk hava\nkent ein sáran sakn, tá ið eingin „Dúgva“ fleyg. Mótstøðu-\nfólk haraftur ímóti hava tá kunnað hugsað, at eisini fráhalds-\nrørslan mundi fara at missa flogið, men beint sum tílík\nhugsan var um at festa røtur, so hevur „Dúgvan“ brest sínar\nveingir, lætt sær á og flogið av stað aftur við boðum um\nfráhaldsstarvið í Føroyum.\n„Dúgvan“ hevur ikki altíð havt tað so rúmsátt — fíggjar-\nviðurskiftini hava ikki altíð verið góð — tí hevur hon ikki\naltíð kunna flogið.\n„Dúgvan“ flýgur nú aftur av nýggjum, í nýggjum búnað\n— sum tíðarrit — men í somu ørindum: Sum boðberari fyri\nfráhaldsstarvið í Føroyum. Fráhaldshugað fólk eiga at fegnast\nyvir hennara flog og dugna henni sum hon hevur dugnað\nfráhaldsrørsluni. Felagsnevndin fyri føroysk Fráhaldsfeløg,\nFøroya kreðslosja og „Mál og Mentan“ hava játtað fíggjar-\nligan stuðul. Og so flýgur „Dúgvan“. Lat tað verða til gagn\nfyri fólk og fosturland, fyri heimini og tey smáu.",
+      "prediction": "DÚGVAN\n\nTÍÐARRIT FYRI FRÁHALD OG MENTAN\n\nNR. 1. MARS 1941 1. ÁRG.\n\n»DÚGVAN« hevur verið boðberari fyri fráhalds-\nrørsluna í Føroyum í skiftandi tíðum, síðani fráhaldsrørslan\nfekk fast fótafesti her á landi. „Dúgvan“ hevur altíð dugnað\nFøroyum, fráhaldsrørsluni og okkara lítla samfelag, alt tað\nhon hevur verið ment at flogið. — Men so hava viðhvørt\nkomið tíðir, longri og styttri, tá ið „Dúgvan“ ikki hevur verið\nment at farið á flog — og fráhaldsrørslan í Føroyum mátti\nverða sín boðberara fyriuttan. Men fráhaldshugað fólk hava\nkent ein sáran sakn, tá ið eingin „Dúgva“ fleyg. Mótstøðu-\nfólk haraftur ímóti hava tá kunnað hugsað, at eisini fráhalds-\nrørslan mundi fara at missa flogið, men beint sum tílik\nhugsan var um at festa røtur, so hevur „Dúgvan“ brest sínar\nveingir, lætt sær á og flogið av stað aftur við boðum um\nfráhaldsstarvið í Føroyum.\n\n„Dúgvan“ hevur ikki altíð havt tað so rúmsátt — fíggjar-\nviðurskiftini hava ikki altíð verið góð — tí hevur hon ikki\naltíð kunna flogið.\n\n„Dúgvan“ flýgur nú aftur av nýggjum, í nýggjum búnað\n— sum tíðarrit — men í somu ørindum: Sum boðberari fyri\nfráhaldsstarvið í Føroyum. Fráhaldshugað fólk eiga at fegnast\nyvir hennara flog og dugna henni sum hon hevur dugnað\nfráhaldsrørsluni. Felagsnevndin fyri føroysk Fráhaldsfeløg,\nFøroya kreðslosja og „Mál og Mentan“ hava játtað fíggjar-\nligan stuðul. Og so flýgur „Dúgvan“. Lat tað verða til gagn\nfyri fólk og fosturland, fyri heimini og tey smáu.",
+      "cer": 0.001389854065323141,
+      "wer": 0.008438818565400843,
+      "inference_status": "success",
+      "image_sha256": "80a4ff2258317d68ca63f7a139a14e9d8eaa3c342c6429bb579684e3b1402212",
+      "metadata": {
+        "source": "V4ldeLund/Faroese-Historical-Print-OCR",
+        "revision": "15ee7a315f05548fac78481967717772322151c8",
+        "split": "test",
+        "page": 1,
+        "lang": "fo"
+      }
+    },
+    {
+      "name": "dugvan-1941-p02",
+      "reference": "2\nDÚGVAN\nFØROYAR\nEftir Peter Michelsen.\nFøroyar, tá sólin í tindrandi megi\nstavar á firðir og dandandi vág,\ntá kemur hugsjónin til mín í gleði:\nFøroyar er land mítt — her aldist eg á.\nTá ið so skýmingin sígur um landið,\nkámast burt alt, eg í dagsskinið sá. —\nAldurnar tutlandi spæla á sandi —\nstjørnurnar glitrandi glampa á vág.\nFøroyar, tá stormur í leikandi øði\nskakar og knasar — eg dragist at tær.\nTá ið so hvirlurnar leggjast av møði,\nalt verður kvirt — tað er dýrd víða hvar.\nFøroyar, tá stórkavin leggur seg niður,\nalt verðar snjóhvítt úr tindi í strond,\ntá er sum kemur hin sælasti friður,\nhugtekur meg — tú ert best millum lond.\nFøroyar, tá mjørkin á sumri teg fjalur,\ntindarnir klárir tó glitra í sól —\nog tá ið sólvindur millum teir spælur\nveit eg, tú altíð skal verða mær ból.\nFøroyar í brimduni, Føroyar í stilli,\nFøroyar í havódn og Føroyar í logn,\nFøroyar við tínari náttúru villu,\nFøroyar — tú ert mær mín kærasta ogn.",
+      "prediction": "2\nDÚGVAN\n\nFØROYAR\nEftir Peter Michelsen.\n\nFøroyar, tá sólin í tindrandi megi\nstavar á firðir og dandandi vág,\ntá kemur hugsjónin til mín í gleði:\nFøroyar er land mítt — her aldíst eg á.\n\nTá ið so skýmingin sígur um landið,\nkámast burt alt, eg í dagsskinið sá. —\nAldurnar tutlandi spæla á sandi —\nstjørnurnar glitrandi glampa á vág.\n\nFøroyar, tá stormur í leikandi øði\nskakar og knasar — eg dragist at tær.\nTá ið so hvirlurnar leggjast av møði,\nalt verður kvirt — tað er dýrd víða hvar.\n\nFøroyar, tá stórkavin leggur seg niður,\nalt verðar snjóhvítt úr tindi í strond,\ntá er sum kemur hin sælasti friður,\nhugtekur meg — tú ert best millum lond.\n\nFøroyar, tá mjørkin á sumri teg fjalur,\ntindarnir kláir tó glitra í sól —\nog tá ið sólvindur millum teir spælur\nveit eg, tú altíð skal verða mær ból.\n\nFøroyar í brimduni, Føroyar í stilli,\nFøroyar í havódn og Føroyar í logn,\nFøroyar við tínari náttúru villu,\nFøroyar — tú ert mær mín kærasta ogn.",
+      "cer": 0.0021413276231263384,
+      "wer": 0.011560693641618497,
+      "inference_status": "success",
+      "image_sha256": "00e70d833ce94b174fa88441dda1b632d9d599fdafaa54703e32cc624bf7b2d1",
+      "metadata": {
+        "source": "V4ldeLund/Faroese-Historical-Print-OCR",
+        "revision": "15ee7a315f05548fac78481967717772322151c8",
+        "split": "test",
+        "page": 2,
+        "lang": "fo"
+      }
+    },
+    {
+      "name": "dugvan-1941-p03",
+      "reference": "OKKARA BARDAGI\nEftir Louis Højgaard.\nFyri at fremja eitt gott samfelagsmál, fráhaldsmálið, hava\nvit givið okkum í felagsskap. Í hesum felagsskapi arbeiða vit\nbæði innanfelags og uttanfelags, móti rúsdrekkaóskilinum.\nVit hava øll hoyrt um hina tíðina, tá ið kongiligi hand-\nilin var í Føroyum, og eittans handilsstað í landinum var í\nHavn. Føroyingar máttu tá rógva líka frá teim ytstu útrið-\nunum til Havnar, til handils. Í teirri tíðini fekkst rúsdrekka\nvið handilin fyri lítlan pening. Hetta var ofta til stóra van-\nlukku bæði fyri land og fólk.\nTað bar tá ofta á, at bátsskipanir vóru liggjandi fleiri\nsamdøgur í Havn, av tí at bátarnir vóru nógvir, ið vørur\nskuldu hava, og allir ikki kundu koma fram at ísenn. Hesir\nmenn, ið soleiðis lógu og bíðaðu, høvdu tað ikki best. Ónyttu-\ntíðin, ið teir noyddist at liggja í Havn, varð mangan nýtt til\nat drekka í. Ja, tað var viðhvørt so galið, at tá ið teirra\nløgir vóru at koma framat at fáa vørur útflýggjaðar, tá var\nhin mesti peningurin drukkin burtur, og lítið var eftir at\nkeypa fyri. Teir høvdu tí lítla vøru við, tá ið teir so endiliga\nfóru av stað aftur. Men fløskan var tó ikki gloymd. Mangir\nfórust í teirri tíðini bæði á sjógvi og landi, og mong ein konan\nsat eftir á berum, og feldu tár yvir mannin og sonin, ið ikki\nkomu heim aftur við teim neyðturvuligu matvørunum, men\nav óráðum høvdu lagt seg sjálvar í hina køldu grøv.\nVit hava rætt at siga, at Føroyingar í teirri tíðini vóru\ntrælabundnir, og søgan veit at siga, at eisini mangir royndu\nat koma sær úr hesum trælabandi, men eldvatnsdrotturin,",
+      "prediction": "OKKARA BARDAGI\nEftir Louis Højgaard.\n\nFyri at fremja eitt gott samfelagsmál, fráhaldsmálið, hava\nvit givið okkum í felagsskap. Í hesum felagsskapi arbeiða vit\nbæði innanfelags og uttanfelags, móti rúsdrekkaóskilinum.\nVit hava øll hoyrt um hina tíðina, tá ið kongiligi hand-\nilin var í Føroyum, og eittans handilsstað í landinum var í\nHavn. Føroyingar máttu tá rógva líka frá teim ytstu útirið-\nunum til Havnar, til handils. Í teirri tíðini fekkst rúsdrekka\nvið handilin fyri lítlan pening. Hetta var ofta til stóra van-\nlukku bæði fyri land og fólk.\nTað bar tá ofta á, at bátsskipanir vóru liggjandi fleiri\nsamdøgur í Havn, av tí at bátarnir vóru nógvir, ið vørur\nskuldu hava, og allir ikki kundu koma fram at ísenn. Hesir\nmenn, ið soleiðis lógu og bíðaðu, høvdu tað ikki best. Ónyttu-\ntíðin, ið teir noyddist at liggja í Havn, varð mangan nýtt til\nat drekka í. Ja, tað var viðhvørt so galið, at tá ið teirra\nløgir vóru at koma framat at fáa vørur útflýggjaðar, tá var\nhin mesti peningurin drukkin burtur, og lítið var eftir at\nkeypa fyri. Teir høvdu tí lítla vøru við, tá ið teir so endiliga\nfóru av stað aftur. Men fløskan var tó ikki gloymd. Mangir\nfórust í teirri tíðini bæði á sjógvi og landi, og mong ein konan\nsat eftir á berum, og feldu tár yvir mannin og sonin, ið ikki\nkomu heim aftur við teim neyðturvuligu matvørunum, men\nav óráðum høvdu lagt seg sjálvar í hina køldu grøv.\nVit hava rætt at siga, at Føroyingar í teirri tíðini vóru\ntrælabundnir, og søgan veit at siga, at eisini mangir royndu\nat koma sær úr hesum trælabandi, men eldvatnsdrotturin,",
+      "cer": 0.0006418485237483953,
+      "wer": 0.0036496350364963502,
+      "inference_status": "success",
+      "image_sha256": "994e6d5a1d15b311ca780bac773fc0708c4f7a5b8a9b4a14e31c5df0c919d80e",
+      "metadata": {
+        "source": "V4ldeLund/Faroese-Historical-Print-OCR",
+        "revision": "15ee7a315f05548fac78481967717772322151c8",
+        "split": "test",
+        "page": 3,
+        "lang": "fo"
+      }
+    },
+    {
+      "name": "dugvan-1941-p04",
+      "reference": "4\nDÚGVAN\nbrennivínsløgurin, tók teir altíð av fótum. Trælabandið\nrubbaðist tí fastari og fastari um teir.\nSeinni í tíðini kom so ein heldur frægari greiða á\nbrennivínsóskilinum. Nýtslan av rúsdrekka minkaði kortini\nikki so nógv, sum mangur hevði vónað. Tað varð við lóg\nforboðið at selja rúsdrekka í landinum, men rætt høvdu øll,\nið hug høvdu til tess, at skrivað eftir rúsdrekka frá útheim-\ninum. Og mangan floymdi hesin eiturstreymurin inn yvir\nokkara land, stríður og oyðandi. Tað er mangan enn á døg-\num, at ein kann hava ta tungu sjón, at síggja menn á besta\naldri ganga og sløra á gøtunum, meðan sólin skínur oman\nog niðan, og náttúran lýsir í vakurleika. Hetta er niður-\nbrótandi fyri okkara fólk, bæði sálarliga og mentannarliga.\nFólk okkara má læra at síggja hitt rangvørga í hesum, so\nikki komandi ættarlið skulu taka við hesi knógvandi byrðu.\nÍ hesum døgum tosað fólk dúgliga um kríggj, og um\nhvussu ræðuligt tað er at menniskjan soleiðis skal vilja oyði-\nleggja hvørt annað. Tað er skiligt, at øll skilafólk mega hava\nhenda blóðiga bardaga á orði. Men tey gloyma eldvatns-\ndrottin, ið er hin størsta atvoldin til allar vanlukkur og alt\nherverk, sum eisini í friðartíðum fer fram kring um allan\nheimin.\nUm hvør einstakur maður og hvør einstøk kvinna legði\nalla megi sína í at útihýsa rúsdrekka, so var friður á jørð\nog í menniskjunum góður tokki. Vit fráhaldsfólk, menn og\nkvinnur, berjast í felag móti eldvatnsdrottinum og øllum\nhansara ógerðum. Hesin sníkjandi fíggindin leggur heim oyði\nog rænir eydnu og merg frá teimum, ið fyrr livdi í gleði\nog friði. Vit hava sett okkum fyri, at vit einaferð skulu røkka\ná mál, sjálvt um andróðurin ofta verður harður og streym-\ntangarnir mangir at fara um. Vit skulu rógva harðan and-\nróður, og tí ræður tað um at hava eina treysta og sameinda\nbátsskipan.\nTað treysti, ið menn halda at fløskan er ment at geva,\ner virðisleyst, tað er einans niðurbrótandi og viknar um\nhvønn lið og lim. Vit fráhaldsfólk halda fram í treysti og",
+      "prediction": "4\nDÚGVAN\n\nbrennivínsløgurin, tók teir altíð av fótum. Trælabandið\nrubbaðist tí fastari og fastari um teir.\nSeinni í tíðini kom so ein heldur frægari greiða á\nbrennivínsóskilnum. Nýtslan av rúsdrekka minkaði kortini\nikki so nógv, sum mangur hevði vónað. Tað varð við lóg\nforboðið at selja rúsdrekka í landinum, men rætt høvdu øll,\nið hug høvdu til tess, at skrivað eftir rúsdrekka frá útheim-\ninum. Og mangan floymdi hesin eiturstreymurin inn yvir\nokkara land, stríður og oyðandi. Tað er mangan enn á døg-\num, at ein kann hava ta tungu sjón, at síggja menn á besta\naldri ganga og sløra á gøtunum, meðan sólin skínur oman\nog niðan, og náttúran lýsir í vakurleika. Hetta er niður-\nbrótandi fyri okkara fólk, bæði sálarliga og mentannarliga.\nFólk okkara má læra at síggja hitt rangvørga í hesum, so\nikki komandi ættarlið skulu taka við hesi knógvandi byrðu.\nÍ hesum døgum tosað fólk dúgliga um kríggj, og um\nhvussu ræðuligt tað er at menniskjan soleiðis skal vilja oyði-\nleggja hvørt annað. Tað er skiligt, at øll skilafólk mega hava\nhenda blóðiga bardaga á orði. Men tey gloyma eldvatns-\ndrottin, ið er hin størsta atvaldin til allar vanlukkur og alt\nherverk, sum eisini í friðartíðum fer fram kring um allan\nheimin.\nUm hvør einstakur maður og hvør einstøk kvinna legði\nalla megi sína í at útihýsa rúsdrekka, so var friður á jørð\nog í menniskjunum góður tokki. Vit fráhaldsfólk, menn og\nkvinnur, berjast í felag móti eldvatnsdrottinum og øllum\nhansara ógerðum. Hesin sníkjandi fíggindin leggur heim oyði\nog rænir eydnu og mørg frá teimum, ið fyrr livdi í gleði\nog friði. Vit hava sett okkum fyri, at vit einaferð skulu røkka\ná mál, sjálvt um andróðurin ofta verður harður og streym-\ntangarnir mangir at fara um. Vit skulu rógva harðan and-\nróður, og tí ræður tað um at hava eina treysta og sameinda\nbátsskipan.\nTað treysti, ið menn halda at fløskan er ment at geva,\ner virðisleyst, tað er einans niðurbrótandi og viknar um\nhvønn lið og lim. Vit fráhaldsfólk halda fram í treysti og",
+      "cer": 0.0015166835187057635,
+      "wer": 0.008823529411764706,
+      "inference_status": "success",
+      "image_sha256": "23e701e6de168c9089aa5e22e17948870e8835628db18e0902892190aadc2287",
+      "metadata": {
+        "source": "V4ldeLund/Faroese-Historical-Print-OCR",
+        "revision": "15ee7a315f05548fac78481967717772322151c8",
+        "split": "test",
+        "page": 4,
+        "lang": "fo"
+      }
+    },
+    {
+      "name": "dugvan-1941-p05",
+      "reference": "DÚGVAN\n5\nsleppa aldri endamálinum úr huga, at okkara land einaferð\nskal verða reinskað fyri rúsdrekka. Og í teirri vón stríðast\nvit, at tað í hesum vakra fjallalandi skal alast upp ein ung-\ndómur við einari ljósari hugsjón, einum sterkum vilja og\neinum góðum hjartalagi.\nTá eru vit komin fram at hini hugmyndini, ið skaldið\nsipar til, tá ið hann sigur:\n„Blóma eldhugur skal\nyvir stríðsvígdan val,\ntá skal tjaldast við lívseydnu alt Føroya land.“\nGOTT AFTURSVAR\nTað var á einari ungmannastevnu. Í vælvaldum orðum\ntalaði røðarin um allar tær mongu vanlukkur og sorgir, ið\nrúsdrekkaði hevur verið atvoldin í. Røðarin segði m. a.:\n„Kann nakar hugsa sær eina syndarligari sjón, enn at síggja\neitt sakleyst barn á seinari náttarstund royna at hjálpa sínum\ndeyðadrukna faðiri heim til hús?“\n„Jú,“ svaraði ein av áhoyrarunum, „at síggja ein um-\nhugsnan og góðan faðir lyfta sín deyðadrukna son upp úr\ntúninum og sleipa hann heim!“\nHetta aftursvar fekk fleiri ungar dreingir at melda seg\ninn í Fráhaldsfelagið í bygdini.",
+      "prediction": "DÚGVAN 5\n\nsleppa aldri endamálinum úr huga, at okkara land einaferð\nskal verða reinskað fyri rúsdrekka. Og í teirri vón stríðast\nvit, at tað í hesum vakra fjallalandi skal alast upp ein ung-\ndómur við einari ljósari hugsjón, einum sterkum vilja og\neinum góðum hjartalagi.\nTá eru vit komin fram at hini hugmyndini, ið skaldið\nsipar til, tá ið hann sigur:\n\n„Blóma eldhugur skal\nyvir stríðsvígdan val,\ntá skal tjaldast við lívseydnu alt Føroya land.“\n\nGOTT AFTURS VAR\n\nTað var á einari ungmennastevnu. Í vælvaldum orðum\ntalaði røðarin um allar tær mongu vanlukkur og sorgir, ið\nrúsdrekkaði hevur verið atvoldin í. Røðarin segði m. a.:\n„Kann nakar hugsa sær eina syndarligari sjón, enn at síggja\neitt sakleyst barn á seinari náttarstund royna at hjálpa sínum\ndeyðadrukna faðiri heim til hús?“\n„Jú,“ svaraði ein av áhoyrarunum, „at síggja ein um-\nhugsnan og góðan faðir lyfta sín deyðadrukna son upp úr\ntúninum og sleipa hann heim!“\nHetta aftursvar fekk fleiri ungar dreingir at melda seg\ninn í Fráhaldsfelagið í bygdini.",
+      "cer": 0.0019782393669634025,
+      "wer": 0.017964071856287425,
+      "inference_status": "success",
+      "image_sha256": "f5ff47c24d5b3ea6357354a4aa3bd216812209656b25b788d41e6c6f5184151d",
+      "metadata": {
+        "source": "V4ldeLund/Faroese-Historical-Print-OCR",
+        "revision": "15ee7a315f05548fac78481967717772322151c8",
+        "split": "test",
+        "page": 5,
+        "lang": "fo"
+      }
+    },
+    {
+      "name": "dugvan-1941-p06",
+      "reference": "UTTANFELAGSFÓLK\nOG\n»LÓGIN UM RÚSDREKKA«\nSpiritusstøðan, soleiðis sum hon er í dag, er ein spurn-\ningur sum nógv kann sigast um. Og vit skulu her loyva\nokkum at gera nakrar viðmerkingar til eina grein um henda\nspurningin, ið stóð í „Alduni“ 18. februar í ár:\nFyrsta fatan ein fær av hesari grein er, at tað annað-\nhvørt má hava verið „tungalda“ og mjørki, tá ið greinin er\nkomin til verðina — tí so mótsigandi er hon — ella hevur\ngreinskrivarin verið serliga óheppin í sínari sammeting av\nspiritusstøðuni áðrenn og aftaná 1907, tað árið, ið fráhalds-\nfólkið fekk lógina í gildi, sum vanliga verður nevnd „edrúilig-\nheitslógin“.\nVit loyva okkum at endurprenta nøkur brot úr greinini.\nHar stendur:\n„Tá ið tosað verður um ta inntil 1907 galdandi lóg,\nverður ofta drigið fram, hvussu ræðuliga illa tá var drukkið\n— konurnar stóðu javnan uttanfyri búðirnar og bíðaðu,\nmeðan menninir sótu inni og drukku upp tað, ið tær og\nbørn skuldu hava at liva fyri.“\nAt hetta er satt, tað kann hvør maður og kvinna prógvað,\nsum minnist tað ræðuliga óskilið, ið var áðrenn 1907. Skilið\nvar verri enn so. Ikki bert drukku menninir upp sína arbeiðs-\nløn — teir drukku burt bæði torvheiðar, traðir og annað.\nTá ið so greinskrivarin skrivar: „Tað kann ikki sigast\nannað, enn at henda nýggja lógin hevði stóra ávirkan á teir\nflestu,“ so ásannar hann, at lógin var eitt stórt framstig,",
+      "prediction": "UTTANFELAGSFÓLK\nOG\n»LÓGIN UM RÚSDREKKA«\n\nSpiritusstøðan, soleiðis sum hon er í dag, er ein spurn-\ningur sum nógv kann sigast um. Og vit skulu her loyva\nokkum at gera nakrar viðmerkingar til eina grein um henda\nspurningin, ið stóð í „Alduni“ 18. februar í ár:\nFyrsta fatan ein fær av hesari grein er, at tað annað-\nhvørt má hava verið „tungalda“ og mjørki, tá ið greinin er\nkomin til verðina — tí so mótsigandi er hon — ella hevur\ngreinskrivarin verið serliga óheppin í sínari sammeting av\nspiritusstøðuni áðrenn og aftaná 1907, tað árið, ið fráhalds-\nfólkið fekk lógina í gildi, sum vanliga verður nevnd „edrúilig-\nheitslógin“.\nVit loyva okkum at endurprenta nøkur brot úr greinini.\nHar stendur:\n„Tá ið tosað verður um ta inntil 1907 galdandi lóg,\nverður ofta drigið fram, hvussu ræðuliga illa tá var drukkið\n— konurnar stóðu javnan uttanfyri búðirnar og bíðaðu,\nmeðan menninir sótu inni og drukku upp tað, ið tær og\nbørn skuldu hava at liva fyri.“\nAt hetta er satt, tað kann hvør maður og kvinna prógvað,\nsum minnist tað ræðuliga óskilið, ið var áðrenn 1907. Skilið\nvar verri enn so. Ikki bert drukku menninir upp sína arbeiðs-\nløn — teir drukku burt bæði torvheiðar, traðir og annað.\nTá ið so greinskrivarin skrivar: „Tað kann ikki sigast\nannað, enn at henda nýggja lógin hevði stóra ávirkan á teir\nflestu,“ so ásannar hann, at lógin var eitt stórt framstig,",
+      "cer": 0.0,
+      "wer": 0.0,
+      "inference_status": "success",
+      "image_sha256": "0fdbbc0185f95ebca81e80ca406a0131de51a23a70397066f965d3b69bfd0396",
+      "metadata": {
+        "source": "V4ldeLund/Faroese-Historical-Print-OCR",
+        "revision": "15ee7a315f05548fac78481967717772322151c8",
+        "split": "test",
+        "page": 6,
+        "lang": "fo"
+      }
+    },
+    {
+      "name": "dugvan-1941-p07",
+      "reference": "DÚGVAN\n7\nsæð frá einum fráhaldssjónarmiði — og tað var jú ætlanin\nvið lógini.\nHvussu so við øllum grenjinum ímóti lógini, ið gongur\nsum ein reyður tráður gjøgnum greinina? Væl er tað so, at\nlógin um rúsdrekka kann hava síni brek og ikki er so full-\nkomin, sum hon átti at verið, men lítaleyst er einki her í\nheimi og smátt er um tað, ið fullkomið er. Men betur er\nill hurð fyri gátt enn eingin. Her hevði verið verri vorðið,\num ikki henda illa hurð var. — Vit kunnu ikki fata grein-\nskrivarans høvuðsatfinningar øðrvísi, enn at hann vil hava\nlógina burturbeinda, og harvið vera við til at fáa í lag eitt\nstórt afturstig. (Samanber hansara egnu orð.)\nSjálvandi hevur ein og hvør rætt til at siga sína áskoðan\ní einum demokratiskum landi. Tó skal ein vera varin við at\nkoma alment fram við hugsjónum, sum í roynd hava prógvað\nsínar ódygdir.\nSjúrður Jógvanson, skald, visti hvat hann gjørdi, tá ið\nhann yrkti sangin: „Tað stóð eitt hús í grønu líð“. Um øll\ntey føroysku húsini, ið høvdu somu lagnu sum tað húsið,\nstóðu í „grønu líð“, so er tíverri fryktandi fyri, at „grøna\nlíð“ hevði verið ein av stórbygdunum í Føroyum, og tað er\nvæl ein ivaspurningur, um Aldugreinaskrivarin fegin vildi\nverið bygdamaður har.\nGreinskrivarin nevnir so, „at ein øðilig rúgva verður inn-\nflutt“, og at tað næstan bert eru unglingar ið drekka tað,\n— tíverri er tað so. Best var um einki varð drukkið. Síðani\ngremur hann seg um allar teir trupulleikar, ið — sum beint\ner — eru gjørdir fyri at fáa fatur á rúsdrekka.\nUm nú greinskrivarin hugsar seg eitt sindur um, so má\nhann kunna fata, at tá ið ein so „øðilig“ rúgva verður inn-\nflutt undir øllum teimum trupulleikunum, sum nú eru, hvussu\nnógv hevði so ikki verið innflutt, um trupulleikarnir vórðu\nburturbeindir ?\nSíðani metur hann saman „forboðið“ í Føroyum og\nAmerika (skal væl vera U. S. A.). Her má hann tó minnast\ntil, at í U. S. A. var „totalt forboð“ — fullfíggjað bann —,",
+      "prediction": "DÚGVAN 7\n\nsæð frá einum fráhaldssjónarmiði — og tað var jú ætlanin\nvið lógini.\nHvussu so við øllum grenjinum ímóti lógini, ið gongur\nsum ein reyður tráður gjøgnum greinina? Væl er tað so, at\nlógin um rúsdrekka kann hava síni brek og ikki er so full-\nkomin, sum hon átti at verið, men lítaleyst er einki her í\nheimi og smátt er um tað, ið fullkomið er. Men betur er\nill hurð fyri gátt enn eingin. Her hevði verið verri vorðið,\num ikki henda illa hurð var. — Vit kunnu ikki fata grein-\nskrivarans høvuðsatfinningar øðrvísi, enn at hann vil hava\nlógina burturbeinda, og harvið vera við til at fáa í lag eitt\nstórt afturstig. (Samanber hansara egnu orð.)\nSjálvandi hevur ein og hvør rætt til at siga sína áskoðan\ní einum demokratiskum landi. Tó skal ein vera varin við at\nkoma alment fram við hugsjónum, sum í roynd hava prógvað\nsínar ódygdir.\nSjúrður Jógvanson, skald, visti hvat hann gjørdi, tá ið\nhann yrkti sangin: „Tað stóð eitt hús í grønu líð“. Um øll\ntey føroysku húsini, ið høvdu somu lagnu sum tað húsið,\nstóðu í „grønu líð“, so er tíverri fryktandi fyri, at „grøna\nlíð“ hevði verið ein av stórbygdunum í Føroyum, og tað er\nvæl ein ivaspurningur, um Aldugreinaskrivarin fegin vildi\nverið bygdamaður har.\nGreinskrivarin nevnir so, „at ein øðilig rúgva verður inn-\nflutt“, og at tað næstan bert eru unglingar ið drekka tað,\n— tíverri er tað so. Best var um einki varð drukkið. Síðani\ngremur hann seg um allar teir trupulleikar, ið — sum beint\ner — eru gjørdir fyri at fáa fatur á rúsdrekka.\nUm nú greinskrivarin hugsar seg eitt sindur um, so má\nhann kunna fata, at tá ið ein so „øðilig“ rúgva verður inn-\nflutt undir øllum teimum trupulleikunum, sum nú eru, hvussu\nnógv hevði so ikki verið innflutt, um trupulleikarnir vórðu\nburturbeindir?\nSíðani metur hann saman „forboðið“ í Føroyum og\nAmerika (skal væl vera U. S. A.). Her má hann tó minnast\ntil, at í U. S. A. var „toltalt forboð“ — fullfíggjað bann —,",
+      "cer": 0.0010476689366160294,
+      "wer": 0.00872093023255814,
+      "inference_status": "success",
+      "image_sha256": "faaab77ab92f59c9a1978e1ac010b989b770dd55a9b6732bcaf640c80d1cc86a",
+      "metadata": {
+        "source": "V4ldeLund/Faroese-Historical-Print-OCR",
+        "revision": "15ee7a315f05548fac78481967717772322151c8",
+        "split": "test",
+        "page": 7,
+        "lang": "fo"
+      }
+    },
+    {
+      "name": "dugvan-1941-p08",
+      "reference": "8\nDÚGVAN\nmeðan tað í Føroyum bert er ein „edrúiligheitslóg“, hvar\nein og hvør kann drekka, sum lyst hevur til tað, og um-\nstøðurnar eru til tess. Greinskrivarin fær neyvan mangar\nFøroyingar til at trúgva, at, sum hann skrivar, tað óhugnaliga\n„gangsters-systemið“ frá Amerika av teirri atvold verður innflutt\ntil Føroyar.\nFøroyingar hava altíð borið orð fyri at vera eitt friðar-\nfólk, so tað vil vera óhugsandi at trúgva, at Føroyingar nú\n— 34 ár aftaná at „Lógin um rúsdrekka“ er sett í gildi —\nvilja fara at taka við einari brotsmannaskipan úr U. S. A.\nAnnars er at siga, at einki „totalt forboð“ er longur í\nU. S. A., tað varð avtikið fyri nøkrum árum síðani. Men\n„gangsters-systemið“ letur ikki til at vera fyribeint enn.\nBrotsmanna-samgongur og brotsmannaskipanir trívast enn í\nU. S. A. eins og illgerðsverk hevur trivist bæði áðrenn at\nforboðið kom í gildi og meðan tað vardi. Eins og allur\nmentaður heimur jakstrar brotsmenn og brotsmanna-sam-\ngongur, so tekur U. S. A. enn sum áður sín tátt í hesum\nstarvi og eira ongum slíkum, teir verið so landsmenn ella\nútlendingar, so fáa teir sama harða dóm, sum teir samfelags-\nfíggindar teir eru.\nUm samtyktina, ið hevur sett rannsónir á spritt og for-\nbjóðar bróstdropasølu uttan læknaseðil, er at siga, at henda\nskipanin er púra bein; greinskrivarin er á skeivari leið, um\nhann trýr, at hvørki spritt ella bróstdropar vórðu nýttir\náðrenn 1907.\nOg so at enda við, er tað vert at hava í huga, at\n„Lógin um rúsdrekka“ er komin í gildi í Føroyum, samtykt\nav einum ógviliga stórum meiriluta, við einari fólkaatkvøðu.\nOg fráhaldsfólkið í Føroyum er ikki sinnað til at lógin verður\nburturbeind uttan við einari nýggjari fólkaatkvøðu, og har\neru møguleikarnir smáir.",
+      "prediction": "8\nDÚGVAN\n\nmeðan tað í Føroyum bert er ein „edrúiligheitslóg“, hvar\nein og hvør kann drekka, sum lyst hevur til tað, og um-\nstøðurnar eru til tess. Greinskrivarin fær neyvan mangar\nFøroyingar til at trúgva, at, sum hann skrivar, tað óhugnatiga\n„gangsters-systemið“ frá Amerika av teirri atvold verður innflutt\ntil Føroyar.\nFøroyingar hava altíð borið orð fyri at vera eitt friðar-\nfólk, so tað vil vera óhugsandi at trúgva, at Føroyingar nú\n— 34 ár aftaná at „Lógin um rúsdrekka“ er sett í gildi —\nvilja fara at taka við einari brotsmannaskipan úr U. S. A.\nAnnars er at siga, at einki „totalt forboð“ er longur í\nU. S. A., tað varð avtikið fyri nøkrum árum síðani. Men\n„gangsters-systemið“ letur ikki til at vera fyribeint enn.\nBrotsmanna-samgongur og brotsmannaskipanir trívast enn í\nU. S. A. eins og illgerðsverk hevur trivist bæði áðrenn at\nforboðið kom í gildi og meðan tað vardi. Eins og allur\nmentaður heimur jakstrar brotsmenn og brotsmanna-sam-\ngongur, so tekur U. S. A. enn sum áður sín tátt í hesum\nstarvi og eira ongum slíkum, teir verið so landsmenn ella\nútlendingar, so fáa teir sama harða dóm, sum teir samfelags-\nfíggindar teir eru.\nUm samtyktina, ið hevur sett rannsónir á spritt og for-\nbjóðar bróstdropasølu uttan læknaseðil, er at siga, at henda\nskipanin er púra bein; greinskrivarin er á skeivari leið, um\nhann trýr, at hvørki spritt ella bróstdropar vórðu nýttir\náðrenn 1907.\nOg so at enda við, er tað vert at hava í huga, at\n„Lógin um rúsdrekka“ er komin í gildi í Føroyum, samtykt\nav einum ógviliga stórum meiriluta, við einari fólkaatkvøðu.\nOg fráhaldsfólkið í Føroyum er ikki sinnað til at lógin verður\nburturbeind uttan við einari nýggjari fólkaatkvøðu, og har\neru møguleikarnir smáir.",
+      "cer": 0.0005851375073142189,
+      "wer": 0.0034602076124567475,
+      "inference_status": "success",
+      "image_sha256": "377830af5f82e8b605110a4809896b3cc449f26412fd9248bef722b121fe2e44",
+      "metadata": {
+        "source": "V4ldeLund/Faroese-Historical-Print-OCR",
+        "revision": "15ee7a315f05548fac78481967717772322151c8",
+        "split": "test",
+        "page": 8,
+        "lang": "fo"
+      }
+    },
+    {
+      "name": "dugvan-1941-p09",
+      "reference": "UNGDÓMURIN\nOG\nTEY ELDRU\nEftir M. S. Viðstein.\n„Til Raad er Gubben en herlig Gæst,\nmen unge Øjne ser dog bedst.“\nSoleiðis segði skaldið, ið hevði álit á teimum gomlu og\náræði til tey ungu. Hetta man hava verið áðrenn skilnaður-\nin kom í millum tey gomlu og tey ungu, — áðrenn ung-\ndómurin var farin út at fjakka, áðrenn tey gomlu heilt høvdu\nslept teimum ungu. Tí, tann tíð hevur verið, og hon er enn\nikki so fjar, tá ið tey eldru ansaðu hvørjum fótafeti hjá\nteimum ungu, — og, leggi eisini hetta til merkis, tey ungu\nlótu seg leiðbeina av teimum eldru.\nHer er tað hitt stóra umskifti hevur verið í seinri árum.\nUngdómurin hevur jú ein vakstrahug í sær, eins og alt annað\nlivandi her í heimi, eins og blómur og urtir, og hann hevur\nsína vakstratíð. Og verður tað ikki lívga og fjálga um henda\nvakstrahug, so vil tað óvíkiliga vísa seg, at tá ið vakstratíðin\ner liðin, er ávøksturin ein heilt annar enn mangur av teim-\num eldru høvdu væntað og vónað. Her gongur sjón fyri\nsøgn:\n„Mong móðurin græt, síni móðigu tár,\ntí synirnir blivu villfarandi fár.“\nTað er ein skylda hjá teimum eldru, teimum ið eru klók\ní ráðum, at ansa eftir at ikki missvøkstur kemur í ungdómin.",
+      "prediction": "UNGDÓMURIN\nOG\nTEY ELDRU\nEftir M. S. Viðstein.\n\n„Til Raad er Gubben en herlig Gæst,\nmen unge Øjne ser dog bedst.“\n\nSoleiðis segði skaldið, ið hevði álit á teimum gomlu og\náræði til tey ungu. Hetta man hava verið áðrenn skilnaður-\nin kom í millum tey gomlu og tey ungu, — áðrenn ung-\ndómurin var farin út at fjakka, áðrenn tey gomlu heilt høvdu\nslept teimum ungu. Tí, tann tíð hevur verið, og hon er enn\nikki so fjar, tá ið tey eldru ansaðu hvørjum fótateti hjá\nteimum ungu, — og, leggi eisini hetta til merkis, tey ungu\nlótu seg leiðbeina av teimum eldru.\n\nHer er tað hitt stóra umskifti hevur verið í seinri árum.\nUngdómurin hevur jú ein vakstrahug í sær, eins og alt annað\nlivandi her í heimi, eins og blómur og urtir, og hann hevur\nsína vakstratíð. Og verður tað ikki lívga og fjálga um henda\nvakstrahug, so vil tað óvíkiliga vísa seg, at tá ið vakstratíðin\ner liðin, er ávøksturin ein heilt annar enn mangur av teim-\num eldru høvdu væntað og vónað. Her gongur sjón fyri\nsøgn:\n\n„Mong móðurin græt, síni móðigu tár,\ntí synirnir blivu villfarandi fár.“\n\nTað er ein skylda hjá teimum eldru, teimum ið eru klók\ní ráðum, at ansa eftir at ikki missvøkstur kemur í ungdómin.",
+      "cer": 0.000859106529209622,
+      "wer": 0.004651162790697674,
+      "inference_status": "success",
+      "image_sha256": "bb5f89e9e231c6b864929af91ab75d0bdd1a618c028a78f7c8f36c7d04b85f66",
+      "metadata": {
+        "source": "V4ldeLund/Faroese-Historical-Print-OCR",
+        "revision": "15ee7a315f05548fac78481967717772322151c8",
+        "split": "test",
+        "page": 9,
+        "lang": "fo"
+      }
+    },
+    {
+      "name": "dugvan-1941-p10",
+      "reference": "10\nDÚGVAN\nTað ein skylda móti samfelagnum og mannaættini, ein skylda\nmóti sjálvum sær og síni samvisku, at ansa eftir, at ikki\nmissvøkstur kemur í tað ættarlið, ið skal taka við aftaná\nokkum, tá ið vit hava lagt frá okkum — með alla.\nAt tað var um at koma missvøkstur í hina ungu manna-\nættina, eru bæði menn og kvinnur, sum árini hava liðið,\nkomin meira og meira eftir. Og væleydnaðar royndir hava\neisini verið gjørdar fyri at koma ungdóminum og hini upp-\nvaksandi mannaættini til hjálpar. Ein týdningarmikil eydnu-\nroynd, var háskúlastarvið, ið hevur havt alstóran týdning og\nhevur tað framvegis. Tað sigst um hin slóbrótandi danska\nháskúlamannin Kristen Cold, at hann metti ungdómin í 15 —18\nárs aldrinum við eitt ur, ið var steðgað, ikki tí at nakað var\nbrotnað innan í tí, men tí at tað ikki var upptrekt. Gongu-\nverkið var sum tað skuldi, fjøðurin var líka góð, men tað var\nsteðgað nakað aftaná, at ungdómurin var farin úr skúlanum.\nÍ skúlanum var hetta gonguverk regluliga trekt upp, men tá\nið skúladyrnar vóru afturlatnar fyri seinastu ferð fyri ung-\ndóminum, ið nú skuldi út í lívið, ja so var tað eingin, ið\ntrekti tað upp. Urið steðgaði — og missvøkstur kom í hin\nevnaríka ungdómin. Tað var hetta, ið hann vildi hava há-\nskúlarnar at gera, teir skuldu trekkja gonguverkið í ung-\ndóminum upp, og ikki bert tað. Á háskúlanum skuldi ung-\ndómurin sjálvur læra at ansa eftir sínum gonguverkið, trekkja\ntað upp, so tað ikki steðgaði. Tað vóru ikki øll, ið skiltu\nKristen Cold, men ættir aftaná hann, hava lært at skilt hann\nog duga at meta týdningin, ið hann hevði fyri ungdómin í\nNorðurlondum.\nHáskúlastarvið hevur eisini havt sín týdning her hjá\nokkum. Og her var hin sami bágin til steðar, tá ið Símun\nav Skarði og Rasmus Rasmussen, fingu sett háskúla á stovn\ní Føgrulíð: Hitt eldra fólkið skilti teir ikki. Hetta, at koyra\n17—18 ára gamlar gentur í skúla um summarið, tá ið so\nnógv var at takast við, beyð mongum av teim eldru ímóti, og\ntað var ikki minni illa tókt av mongum, at 17—18 ára gamlir\ndreingir fóru í skúla um veturin, tá ið nógv útiarbeið og",
+      "prediction": "10\nDÚGVAN\n\nTað ein skylda móti samfelagnum og mannaættini, ein skylda\nmóti sjálvum sær og síni samvisku, at ansa eftir, at ikki\nmissvøkstur kemur í tað ættarlið, ið skal taka við aftaná\nokkum, tá ið vit hava lagt frá okkum — með alla.\nAt tað var um at koma missvøkstur í hina ungu manna-\nættina, eru bæði menn og kvinnur, sum árini hava liðið,\nkomin meira og meira eftir. Og væleydnaðar royndir hava\neisini verið gjørdar fyri at koma ungdóminum og hini upp-\nvaksandi mannaættini til hjálpar. Ein týðningarmikil eydnu-\nroynd, var háskúlastarvið, ið hevur havt alstóran týdning og\nhevur tað framvegis. Tað sigst um hin slóbrótandi danska\nháskúlamannin Kristen Cold, at hann metti ungdómin í 15—18\nárs aldrinum við eitt ur, ið var steðgað, ikki tí at nakað var\nbrotnað innan í tí, men tí at tað ikki var upptrekt. Gongu-\nverkið var sum tað skuldi, fjøðurin var líka góð, men tað var\nsteðgað nakað aftaná, at ungdómurin var farin úr skúlanum.\nÍ skúlanum var hetta gonguverk regluliga trekt upp, men tá\nið skúladýrnar vóru afturlatnar fyri seinastu ferð fyri ung-\ndóminum, ið nú skuldi út í lívið, ja so var tað eingin, ið\ntrekti tað upp. Urið steðgaði — og missvøkstur kom í hin\nevnaríka ungdómin. Tað var hetta, ið hann vildi hava há-\nskúlarnar at gera, teir skuldu trekkja gonguverkið í ung-\ndóminum upp, og ikki bert tað. Á háskúlanum skuldi ung-\ndómurin sjálvur læra at ansa eftir sínum gonguverkið, trekkja\ntað upp, so tað ikki steðgaði. Tað vóru ikki øll, ið skiltu\nKristen Cold, men ættir aftaná hann, hava lært at skilt hann\nog duga at meta týdningin, ið hann hevði fyri ungdómin í\nNorðurlondum.\nHáskúlastarvið hevur eisini havt sín týdning her hjá\nokkum. Og her var hin sami bágin til steðar, tá ið Símun\nav Skarði og Rasmus Rasmussen, fingu sett háskúla á stovn\ní Føgrulíð: Hitt eldra fólkið skilti teir ikki. Hetta, at koyra\n17—18 ára gamlar gentur í skúla um summarið, tá ið so\nnógv var at takast við, beyð mongum av teim eldru ímóti, og\ntað var ikki minni illa tókt av mongum, at 17—18 ára gamlir\ndreingir fóru í skúla um veturin, tá ið nógv útiarbeid og",
+      "cer": 0.0019389238972370335,
+      "wer": 0.013623978201634877,
+      "inference_status": "success",
+      "image_sha256": "c6acc9ac4df78897b17cc65431a23992f767b1fa1369f58fe1065366af9f3fee",
+      "metadata": {
+        "source": "V4ldeLund/Faroese-Historical-Print-OCR",
+        "revision": "15ee7a315f05548fac78481967717772322151c8",
+        "split": "test",
+        "page": 10,
+        "lang": "fo"
+      }
+    },
+    {
+      "name": "dugvan-1941-p11",
+      "reference": "DÚGVAN\n11\nútróður var at røkja. Hóast tað eru nærum 2000 ár síðani,\nat mannaættin varð mint á, „at menniskjan livir ikki av\nberum breyðið“, so vóru vit ikki tá komin longur — og\nmong eru ikki komin longur enn.\nHin føroyski ungdómurin var í somu skóm, sum hin\ndanski, ið Kristin Kold tók sær so heitt av — hann var\nsteðgaður. Og tað er ikki ov mikið sagt, at hin føroyski\nungdómurin var nógv verri staddur enn so, tá ið Símun av\nSkarði og Rasmus Rasmussen fingu okkara háskúla í lag.\nTað skal vera sagt, at vit tá longu høvdu fingið heilt góðar\nskúlar við dugnaligum lærarum, men har væntaði nakað í\nskúlunum. Har lærdu børnini at lesa, rokna og skriva. Har\nlærdu tey um onnur lond og fólk og stórar menn í nútíð og\ní fortíð, lærdu ymisk mál og veraldarsøgu — men lærdu\neinki um hetta fólk, ið her búðu og einki um hetta land,\ntess náttúru og søgu. Tað er einki at ivast í, at um ár-\nhundraðmótið 1900—1901 kundi øll tey 120 børnini, ið gingu\ní Havnar skúla verða spurd um, hvør ið Sigmundur Brestir-\nson var, uttan at nakað hevði vitað aftursvar. — Soleiðis\nfekk okkara háskúli tað umframt starv, at læra hin føroyska\nungdómin tað, ið tey ikki høvdu fingið kunnleika um í barna-\nskúlunum. Her lá ein høvuðstyngdin í starvinum hjá okkara\nháskúla, millum okkara ungdóm. Men sjálvandi lærdi ung-\ndómurin har eisini at koma á gongd og lærdi sjálvur at fáa\nseg á gongd. Og tað er gott gonguverk í hinum føroyska\nungdóminum. Og tað ræður tí um at halda hann til tað ið\ngott er, til tað ið hent kann vera bæði honum og samfelagnum\n— og ikki lata hann fara á glið, skreiða burtar frá okkum\nog samfelagnum — og missa seg sjálvan burtur.\nHetta mega tey eldru hava í huga, og taka tátt í teim\nymisku ungdómsstørvum, ið øll miða ímóti, at fáa eitt gott\nog dugnaligt menniskja úr hvørjum einasta ungum manni\nog ungari kvinnu. Tað verðið ikki sagt fyri at klikkja nakran,\nmen nakað ansunarleys, kanska eisini nakað gáleys, hava\nmong av teimum eldru verið í mongum førum hesum við-\nvíkjandi — og summi geva hesum ikki nógmikið gætur enn.",
+      "prediction": "DÚGVAN\n11\n\nútróður var at røkja. Hóast tað eru nærum 2000 ár síðani,\nat mannaættin varð mint á, „at menniskjan livir ikki av\nberum breyðið“, so vóru vit ikki tá komin longur — og\nmong eru ikki komin longur enn.\nHin føroyski ungdómurin var í somu skóm, sum hin\ndanski, ið Kristin Kold tók sær so heitt av — hann var\nsteðgaður. Og tað er ikki ov mikið sagt, at hin føroyski\nungdómurin var nógv verri staddur enn so, tá ið Símun av\nSkarði og Rasmus Rasmussen fingu okkara háskúla í lag.\nTað skal vera sagt, at vit tá longu høvdu fingið heilt góðar\nskúlar við dugnaligum lærarum, men har væntaði nakað í\nskúlunum. Har lærdu børnini at lesa, rokna og skriva. Har\nlærdu tey um onnur lond og fólk og stórar menn í nútíð og\ní fortíð, lærdu ymisk mál og veraldarsøgu — men lærdu\neinki um hetta fólk, ið her búðu og einki um hetta land,\ntess náttúru og søgu. Tað er einki at ivast í, at um ár-\nhundraðmótið 1900—1901 kundi øll tey 120 børnini, ið gingu\ní Havnar skúla verða spurd um, hvør ið Sigmundur Brestir-\nson var, uttan at nakað hevði vitað aftursvar. — Soleiðis\nfekk okkara háskúli tað umframt starv, at læra hin føroyska\nungdómin tað, ið tey ikki høvdu fingið kunnleika um í barna-\nskúlunum. Her lá ein høvuðstyngdin í starvinum hjá okkara\nháskúla, millum okkara ungdóm. Men sjálvandi lærdu ung-\ndómurin har eisini at koma á gongd og lærdu sjálvur at fáa\nseg á gongd. Og tað er gott gonguverk í hinum føroyska\nungdóminum. Og tað ræður tí um at halda hann til tað ið\ngott er, til tað ið hent kann vera bæði honum og samfelagnum\n— og ikki lata hann fara á glið, skreiða burtar frá okkum\nog samfelagnum — og missa seg sjálvan burtur.\nHetta mega tey eldru hava í huga, og taka tátt í teim\nymisku ungdómsstørvum, ið øll miða ímóti, at fáa eitt gott\nog dugnaligt menniskja úr hvørjum einasta ungum manni\nog ungari kvinnu. Tað verðið ikki sagt fyri at klikkja nakran,\nmen nakað ansunarleys, kanska eisini nakað gáleys, hava\nmong av teimum eldru verið í mongum førum hesum við-\nvíkjandi — og summi geva hesum ikki nógmikið gætur enn.",
+      "cer": 0.0009891196834817012,
+      "wer": 0.0053475935828877,
+      "inference_status": "success",
+      "image_sha256": "5f136f5a7c8f9024c16c4e02a17ceda889693927a201783f8055becc90763ad5",
+      "metadata": {
+        "source": "V4ldeLund/Faroese-Historical-Print-OCR",
+        "revision": "15ee7a315f05548fac78481967717772322151c8",
+        "split": "test",
+        "page": 11,
+        "lang": "fo"
+      }
+    },
+    {
+      "name": "dugvan-1941-p12",
+      "reference": "12\nDÚGVAN\nFyri at koma undóminum á gongd, fyri at stimbra og\nleiðbeina ungdómin og menna hann, so hann á manndómsins\ndegi kann vera fullbúgvin andaliga og mentannarliga, hava\nymisk ungmannafeløg verið stovnað. Hesi feløg hava bæði\nverið kristilig og tjóðskaparlig. Og her hava verið íbirt feløg\nfyri ungar kvinnur og feløg fyri ungar menn. Mong eru tey\nið tilkomin eru, ið eiga mong góð minni frá teirri tíðini, ið\ntey sum ung stóðu í hesum feløgum, men summi tykjast\nheilt at hava sveittað tað burt. Og tað er her ið bágin er.\nTað ræður ikki bert um at sleppa sær sjálvum turrskøddum\nupp á land, tað ræður so sanniliga eisini um at ansa eftir,\nat tey ið aftaná eru eisini verða bjargað.\nTað er so mangt óhent og skaðiligt, ið eins og nykurin,\nbæði á ein og annan hátt dregur tey ungu til sín. Tí mega\nøll vakin eldru fólk vera á vakt, og tað altíð. Øll, ið til-\nkomin eru, eiga at lívga og fjálga um arbeiðið millum okkara\nungdóm, so tað kann verða til dugnað fyri land og samfelag\nokkara.\nFyri rúmum fýra árum síðani, tók good-templara reglan\nupp starvið millum ungdómin. Tá vórðu íbirtar ungmanna-\ndeildir, fyri at búgva ungdómin til arbeiðis fyri fráhalds-\nmálinum. Hesar ungmannadeildir hava verið hini føroysku\ngood-templara regluni ein hollur stuðul. Og øll tey, ið koma\ná fund har ið hesin ungdómur er komin á gongd, og leggja\ntil merkis hvussu eldhugaður hann er til arbeiðis, mega\násanna, at hann í dag ber høvuðstyngdina av allari byrðuni.\nÚti um landið, har good-templarar starvast, gongur tað sjón\nfyri søgn, at N.I.O.G.T. er í varðveitslu hjá okkara ungdómi.\nOg lat tað verða okkum øllum í huga, at tað samfelagsmál\nog tað hjartamál, ið ungdómurin tekur í sína varðveitslu, tað\ndoyr ongantíð. Hin føroyski good-templara ungdómurin er í\ngóðum samfelagsligum starvi.\nEg skal enda við einari áheitan til tey eldru:\nHavið allan hug tykkara fyri ungdóminum. Verið honum\nein stuðul har hann stríður tykkara stríð, og verið honum\nhjálpsom við leiðbeining og ráðum, tá ið tit halda hann miss-",
+      "prediction": "12 DÚGVAN\n\nFyri at koma undóminum á gongd, fyri at stimbra og\nleiðbeina ungdómin og menna hann, so hann á manndómsins\ndegi kann vera fullbúgvin andaliga og mentannarliga, hava\nymisk ungmannafeløg verið stovnað. Hesi feløg hava bæði\nverið kristilig og tjóðskaparlig. Og her hava verið íbirt feløg\nfyri ungar kvinnur og feløg fyri ungar menn. Mong eru tey\nið tilkomin eru, ið eiga mong góð minni frá teirri tíðini, ið\ntey sum ung stóðu í hesum feløgum, men summi tykjast\nheilt at hava sveittað tað burt. Og tað er her ið bágin er.\nTað ræður ikki bert um at sleppa sær sjálvum turrskøddum\nupp á land, tað ræður so sanniliga eisini um at ansa eftir,\nat tey ið aftaná eru eisini verða bjargað.\nTað er so mangt óhent og skaðiligt, ið eins og nykurin,\nbæði á ein og annan hátt dregur tey ungu til sín. Tí mega\nøll vakin eldru fólk vera á vakt, og tað altíð. Øll, ið til-\nkomin eru, eiga at lívga og fjálga um arbeiðið millum okkara\nungdóm, so tað kann verða til dugnð fyri land og samfelag\nokkara.\nFyri rúmum fýra árum síðani, tók good-templara reglan\nupp starvið millum ungdómin. Tá vórðu íbirtar ungmanna-\ndeildir, fyri at búgva ungdómin til arbeiðis fyri fráhalds-\nmálinum. Hesar ungmannadeildir hava verið hini føroysku\ngood-templara regluni ein hollur stuðul. Og øll tey, ið koma\ná fund har ið hesin ungdómur er komin á gongd, og leggja\ntil merkis hvussu eldhugaður hann er til arbeiðis, mega\násanna, at hann í dag ber høvuðstyngdina av allari byrðuni.\nÚti um landið, har good-templarar starvast, gongur tað sjón\nfyri søgn, at N.I.O.G.T. er í varðveitslu hjá okkara ungdómi.\nOg lat tað verða okkum øllum í huga, at tað samfelagsmál\nog tað hjartamál, ið ungdómurin tekur í sína varðveitslu, tað\ndoyr ongantíð. Hin føroyski good-templara ungdómurin er í\ngóðum samfelagsligum starvi.\nEg skal enda við einari áheitan til tey eldru:\nHavið allan hug tykkara fyri ungdóminum. Verið honum\nein stuðul har hann stríður tykkara stríð, og verið honum\nhjálpsom við leiðbeining og ráðum, tá ið tit halda hann miss-",
+      "cer": 0.0005005005005005005,
+      "wer": 0.002898550724637681,
+      "inference_status": "success",
+      "image_sha256": "43a031b3d8d9734cb54a49cd0e2a7fdfe92518b8a9e91cf0768559d073c98786",
+      "metadata": {
+        "source": "V4ldeLund/Faroese-Historical-Print-OCR",
+        "revision": "15ee7a315f05548fac78481967717772322151c8",
+        "split": "test",
+        "page": 12,
+        "lang": "fo"
+      }
+    },
+    {
+      "name": "dugvan-1941-p13",
+      "reference": "DÚGVAN\n13\ntaka seg. Farið á fund hjá honum, tá ið hann rópar á tykk-\num, alt tað ber tykkum til. Tá fáa tit eisini høvi til at ætla\num, hvørt hann arbeiðir á røttum grundarlag. Tað er einki\nso eggjandi fyri tey ungu, sum at síggja tey eldru ímillum\nsín, og tað er einki ið kann gera eina samkomu meira\nhugnaliga, enn ein unglingafjøld, har tey eldru eisini síggjast\ná hvørjum beinki. Um øll vangagrá vitstu hvussu hugnaligt\nog stimbrandi tað er fyri tey ungu ið arbeiða, at síggja tey\nímillum sín, so høvdu fleiri komi á fund við teimum og færri\nsitið heima. Minnist til, at tað eru tey sum nú eru ung, ið\nskulu leiða okkara arbeið víðari, fyri at verja mannaættina\nmóti óndum lastum og lystum. Latum okkum ansa okkum,\nat hava gjørt okkara skyldu móti ungdóminum, tá ið okkara\nseinasta løta slær — og okkara lív slóknar.\nTAÐ ER ALTÍÐ stuttligt at ferðast um summarið í góðum\nveðri, og hugnaligt at koma út og síggja landið í sínum\nsummarskrúð, síggja nýggj landsløg og nýggj andlit. Í\nteimum flestu Føroyingum er ein stór útferðartrá. Vegna\nhernaðin og vandan uttan um okkum, verða ongar uttan-\nlandsferðir í ár, men óivað vilja mong royna at ferðast so\nmikið sum gjørligt í Føroyum í staðin.\nUngmannadeildin í Havn, sum í fjør gjørdi fleiri væl-\neydnaðar útferðir, ætlar eisini at fyrireika fleiri slíkar út-\nferðir í ár.",
+      "prediction": "DÚGVAN 13\n\ntaka seg. Farið á fund hjá honum, tá ið hann rópar á tykk-\num, alt tað ber tykkum til. Tá fáa tit eisini høvi til at ætla\num, hvørt hann arbeiðir á røttum grundarlag. Tað er einki\nso eggjandi fyri tey ungu, sum at síggja tey eldru ímillum\nsín, og tað er einki ið kann gera eina samkomu meira\nhugnaliga, enn ein unglingafjøld, har tey eldru eisini síggjast\ná hvørjum beinki. Um øll vangagrá vitstu hvussu hugnaligt\nog stimbrandi tað er fyri tey ungu ið arbeiða, at síggja tey\nímillum sín, so høvdu fleiri komi á fund við teimum og færri\nsitið heima. Minnis til, at tað eru tey sum nú eru ung, ið\nskulu leiða okkara arbeið víðari, fyri at verja mannaættina\nmóti óndum lastum og lystum. Latum okkum ansa okkum,\nat hava gjørt okkara skyldu móti ungdóminum, tá ið okkara\nseinasta løta slær — og okkara lív slóknar.\n\nTAÐ ER ALTÍÐ stuttligt at ferðast um summarið í góðum\nveðri, og hugnaligt at koma út og síggja landið í sínum\nsummarskrúð, síggja nýggj landsløg og nýggj andlit. Í\nteimum flestu Føroyingum er ein stór útferðartrá. Vegna\nhernaðin og vandan uttan um okkum, verða ongar uttan-\nlandsferðir í ár, men óivað vilja mong royna at ferðast so\nmikið sum gjørligt í Føroyum í staðin.\nUngmannadeildin í Havn, sum í fjør gjørdi fleiri væl-\neydnaðar útferðir, ætlar eisini at fyrireika fleiri slíkar út-\nferðir í ár.",
+      "cer": 0.0007564296520423601,
+      "wer": 0.004219409282700422,
+      "inference_status": "success",
+      "image_sha256": "0bc0f06fc2e05b34e40c9fc714157a3a08de3e2910b619fa481ceb9658fc015c",
+      "metadata": {
+        "source": "V4ldeLund/Faroese-Historical-Print-OCR",
+        "revision": "15ee7a315f05548fac78481967717772322151c8",
+        "split": "test",
+        "page": 13,
+        "lang": "fo"
+      }
+    },
+    {
+      "name": "dugvan-1941-p14",
+      "reference": "Í HERNAÐ!\nEftir Elias Johansen.\nLeiðari av N. I. O. G. T. Kreðslosju í Föroyum.\nÁ hásumri, tá landið liggur í øllum sínum vakurleika,\nkann ein eins og skaldið siga:\nUm hásummartíð\ntá ið sól skínur fríð,\nút í hagan og fjøllini náttúran kallar.\nSólin skínir á vøll,\ngyllir hamrar og fjøll,\ntá vit leita í summarsins friðlýstu hallar,\nSo logandi reyð søkkur sólin í havið;\ná miðjunátt rísur hon aftur úr kavi,\ngyllir vágir og fjørð,\ngyllir hamrar og skørð —\ntá øll gleðast tí hásnmmartíð er hin besta á ári.\nEin slíkan summardag er vakurt at leita út í náttúruna.\nTá er vakurt og ein gleðist yvir tann frið, náttúran slíkar\ndagar kann veita. Vit hava longu haft nakrar slíkar dagar,\nog vit nærkast alt meir og meir hásumri.\nVit her í Føroyum liggja ikki longur heilt uttanfyri tann\nófrið, sum áleikar kring heimin, men her eru kortini løtur,\nsum veita einum frið í sinn og sál, og tá kann ein illa fata,\nat tað í londunum uttanum okkum nærri og fjarri fer ein\nbardagi fram sum aldri fyrr í søguni. Ein bardagi, sum\nspreiðir neyð og sorg við sær, ein bardagi, har deyðin\nheystar í stórum millum heimsins ungdóm, ein bardagi, har\nungdómsins blóð rennur í stríðum streymum.\nTað má tykjast øllum ófatuligt, at tað skal vera satt,",
+      "prediction": "Í HERNAÐ!\nEftir Elias Johansen.\nLeiðari av N. I. O. G. T. Kreðslosju í Föroyum.\n\nÁ hásumri, tá landið liggur í øllum sínum vakurleika,\nkann ein eins og skaldið siga:\n\nUm hásummartíð\ntá ið sól skínur fríð,\nút í hagan og fjøllini náttúran kallar.\nSólin skínir á vøll,\ngyllir hamrar og fjøll,\ntá vit leita í summarsins friðlýstu hallar,\nSo logandi reyð søkkur sólin í havið;\ná miðjunátt rísur hon aftur úr kavi,\ngyllir vágir og fjørd,\ngyllir hamrar og skørð —\ntá øll gleðast tí hásnmmartíð er hin besta á ári.\n\nEin slíkan summardag er vakurt at leita út í náttúruna.\nTá er vakurt og ein gleðist yvir tann frið, náttúran slíkar\ndagar kann veita. Vit hava longu haft nakrar slíkar dagar,\nog vit nærkast alt meir og meir hásumri.\nVit her í Føroyum liggja ikki longur heilt uttanfyri tann\nófrið, sum áleikar kring heimin, men her eru kortini løtur,\nsum veita einum frið í sinn og sál, og tá kann ein illa fata,\nat tað í londunum uttanum okkum nærri og fjarri fer ein\nbardagi fram sum aldri fyrr í søguni. Ein bardagi, sum\nspreiðir neyð og sorg við sær, ein bardagi, har deyðin\nheystar í stórum millum heimsins ungdóm, ein bardagi, har\nungdómsins blóð rennur í stríðum streymum.\nTað má tykjast øllum ófatuligt, at tað skal vera satt,",
+      "cer": 0.0008183306055646482,
+      "wer": 0.004524886877828055,
+      "inference_status": "success",
+      "image_sha256": "cec65717cb77aa821848df63c263a2607a98c71623d91fc9671d589e6c0efe39",
+      "metadata": {
+        "source": "V4ldeLund/Faroese-Historical-Print-OCR",
+        "revision": "15ee7a315f05548fac78481967717772322151c8",
+        "split": "test",
+        "page": 14,
+        "lang": "fo"
+      }
+    },
+    {
+      "name": "dugvan-1941-p15",
+      "reference": "DÚGVAN\n15\ntað er ilt at skilja, at so skal vera vorðið í einum heimi, ið\nskal vera mentaður, og tað er torført hjá okkum, sum higar-\ntil hava kunnað notið ein vakran summardag í frið og náðum,\nat hugsa sær, at tað ikki er soleiðis allastaðni. — Men sann-\nleikin er bondskur og vísir okkum eina ógvuliga dapra mynd,\neina mynd, sum má fáa okkum at steðga á og hugsa okkum\num. Sannleikin fær tankar okkara í samkenslu at leita til tey\nmongu sum líða í dag, til tann ungdóm, sum er í hernað fyri\nat verja land og heim sítt.\nVitandi hetta, geva vit so støðu okkara tann ans hon eigur\nat hava? Ansa vit eftir at halda tjóðina sterka og friska? Gera\nvit tað vit knnna fyri at bjóða ungdóminum bestu líkindi at\nmenna seg best og mest møguligt?\nVit megu minnast til, at tað liggur til hina uppvaksandi\nættina hvussu vorðið verður í Føroyum. Føroya framtíð er ung-\ndómurin! Tí eigur hann at gerast búgvin at røkja tað starv,\nsum landsins røkt í framtíðini krevur.\nEitt hitt fyrsta vit eiga at gera, er at rudda burtur alt\ntað, sum kann verða ein meinbogi fyri fremjan av hesum\nendamáli, og eftirkannað má verða, um vit ikki hava onkran\nfígginda, sum vit megu leggja í herrað ímóti við allari orku.\n— Og vit hava ein slíkan fígginda.\nHesin fíggindin er ein hin versti, eitt fólk kann hava,\nnevnliga rúsdrekka. Vit sum fráhaldsfólk eru og stórur partur\nav øðrum Føroyingum vita, at hesin mannaættarinnar versti\nfíggindi hevur vunnið sær rættiliga gótt fótafesti og ræði í\nFøroyum.\nTí gerst neyðugt at rópa eitt hart varskó! Eitt varskó,\nsum verður hoyrt kring alt landið, eitt varskó um niður-\nberjan av hesum fígginda sum má gera tað, at fjøldin av\nFøroya fólki fylkist í hernað móti rúsdrekkaóskilinum.\nFlest øll hava ivaleyst hoyrt orðatakið: „Ørvur av boga\nog orð av munni koma ikki aftur“. Tað kann leggjast aftrat:\n„Tann tíðin, sum farin er, kemur ongatíð aftur“. Tær løtur,\nið ikki vóru nýttar sum ætlanin var, kunna ikki endur-",
+      "prediction": "DÚGVAN 15\n\ntað er ilt at skilja, at so skal vera vorðið í einum heimi, ið\nskal vera mentaður, og tað er torført hjá okkum, sum higar-\ntil hava kunnað notið ein vakran summar dag í frið og náðum,\nat hugsa sær, at tað ikki er soleiðis allastaðni. — Men sann-\nleikin er bondskur og vísir okkum eina ógvuliga dapra mynd,\neina mynd, sum má fáa okkum at steðga á og hugsa okkum\num. Sannleikin fær tankar okkara í samkenslu at leita til tey\nmongu sum líða í dag, til tann ungdóm, sum er í hernað fyri\nat verja land og heim sítt.\nVitandi hetta, geva vit so støðu okkara tann ans hon eigur\nat hava? Ansa vit eftir at halda tjóðina sterka og friska? Gera\nvit tað vit knnna fyri at bjóða ungdóminum bestu líkindi at\nmenna seg best og mest møguligt?\nVit megu minnast til, at tað liggur til hina uppvaksandi\nættina hvussu vorðið verður í Føroyum. Føroya framtíð er ung-\ndómurin! Tí eigur hann at gerast búgvin at røkja tað starv,\nsum landsins røkt í framtíðini krevur.\nEitt hitt fyrsta vit eiga at gera, er at rudda burtur alt\ntað, sum kann verða ein meinbogi fyri fremjan av hesum\nendamáli, og eftirkannað má verða, um vit ikki hava onkran\nfígginda, sum vit megu leggja í herrað ímóti við allari orku.\n— Og vit hava ein slíkan fígginda.\nHesin fíggindin er ein hin versti, eitt fólk kann hava,\nnevnliga rúsdrekka. Vit sum fráhaldsfólk eru og stórur partur\nav øðrum Føroyingum vita, at hesin mannaættarinnar versti\nfíggindi hevur vunnið sær rættiliga gótt fótafesti og ræði í\nFøroyum.\nTí gerst neyðugt at rópa eitt hart varskó! Eitt varskó,\nsum verður hoyrt kring alt landið, eitt varskó um niður-\nberjan av hesum fígginda sum má gera tað, at fjøldin av\nFøroya fólki fylkist í hernað móti rúsdrekkaóskilínum.\nFlest øll hava ivaleyst hoyrt orðatakið: „Ørvur av boga\nog orð av munni koma ikki aftur“. Tað kann leggjast aftrat:\n„Tann tíðin, sum farin er, kemur ongatið aftur“. Tær løtur,\nið ikki vóru nýttar sum ætlanin var, kunna ikki endur-",
+      "cer": 0.0015600624024961,
+      "wer": 0.011594202898550725,
+      "inference_status": "success",
+      "image_sha256": "ac9d61940b1b0bcdadbe321e48d3e4fcc7611b6d9b6bc756367ea6ed95110f73",
+      "metadata": {
+        "source": "V4ldeLund/Faroese-Historical-Print-OCR",
+        "revision": "15ee7a315f05548fac78481967717772322151c8",
+        "split": "test",
+        "page": 15,
+        "lang": "fo"
+      }
+    },
+    {
+      "name": "dugvan-1941-p16",
+      "reference": "16\nDÚGVAN\ngjaldast; tann tíðin er burturmist og spilt, og kann ikki\nvinnast aftur.\nTá so er statt, eigur at vera ansað eftir, hvussu tíðin\nverður nýtt. Tað eigur ikki at verða gloymt, hvat virði ið\nliggur í henni, og at hon tessvegna eigur at verða útnyttað\ntilfullnar. Millum annað til stríð móti rúsdrekkaóskilinum, til\nstríð móti rúsdrekkavandanum, ið leggur sína køldu drepandi\nhond á mangt eitt menniskja og mangt eitt heim. Ein vandi,\nsum leggur mangt heimið oyði, har fyrr var fjálgt og hugna-\nligt, har maður og kona saman við børnum livdi í friði og\nkærleika hvørt til annað og til heimið.\nVit vita, at kong Alkohol er ikki eymur av sær. Hann\nspyr ikki, hvussu viðurskiftini eru, har hann kemur inn. Nei,\nminni enn so, hann kennir seg best hýrdan, tá hann fær\nhøvi at elva stríð og klandur, inni sum úti: — millum mann og\nkonu, pápa og son, millum brøður, vinir og grannar.\nAt halda henda fíggindan burtur, er endamálið hjá\nokkum fráhaldsfólkum, og er at vóna, at fleiri og fleiri vilja\nganga saman við okkum, ganga uppí tað liðið, sum við ídni\nog áræði virkar og framvegis vil virka fyri at beina rús-\ndrekka burturúr Føroyum. Ungdómurin eigur at skilja, at hetta\ner hin einasta holla leiðin, um ættin skal verða før at taka\nmóti tí, sum framtíðin hevur at bjóða.\nVit vita ikki, hvussu viðurskiftini verða í Føroym vegna\ntí ófriði, sum nú er uttanum okkum; men eitt vita vit, at er\ntað eitt fólk, sum býr og byggir her, sum er fráhaldandi, er\ntað betur enn nakað annað ført at taka móti teim hørðu\nkorum, sum ófriðurin kann koma at veita.\nLat okkum tí taka lógvatak, standa saman og halda\náfram í hernaðinum móti rúsdrekkaóskilinum, heimsins størsta\nfígginda, og ikki gevast, fyrr enn sigur er vunnin og Før-\noyar reinskaðar fyri rusdrekka.\nTá kunna vit sum skaldið siga:",
+      "prediction": "16\nDÚGVAN\ngjølast; tann tíðin er burturmist og spilt, og kann ikki\nvinnast aftur.\nTá so er statt, eigur at vera ansað eftir, hvussu tíðin\nverður nýtt. Tað eigur ikki at verða gloymt, hvat virði ið\nliggur í henni, og at hon tessvegna eigur at verða útnyttað\ntilfullnar. Millum annað til stríð móti rúsdrekkaóskilinum, til\nstríð móti rúsdrekkavandanum, ið leggur sína køldu drepandi\nhond á mangt eitt menniskja og mangt eitt heim. Ein vandi,\nsum leggur mangt heimið oyði, har fyrr var fjalgt og hugna-\nligt, har maður og kona saman við børnum livdi í friði og\nkærleika hvørt til annað og til heimið.\nVit vita, at kong Alkohol er ikki eymur av sær. Hann\nspyr ikki, hvussu viðurskiftini eru, har hann kemur inn. Nei,\nminni enn so, hann kennir seg best hýrdan, tá hann fær\nhøvi at elva stríð og klandur, inni sum úti: — millum mann og\nkonu, pápa og son, millum brøður, vinir og grannar.\nAt halda henda fíggindan burtur, er endamálið hjá\nokkum fráhaldsfólkum, og er at vóna, at fleiri og fleiri vilja\nganga saman við okkum, ganga uppí tað liðið, sum við íðni\nog áræði virkar og framvegis vil virka fyri at beina rús-\ndrekka burturúr Føroyum. Ungdómurin eigur at skilja, at hetta\ner hin einasta holla leiðin, um ættin skal verða før at taka\nmóti tí, sum framtíðin hevur at bjóða.\nVit vita ikki, hvussu viðurskiftini verða í Føroym vegna\ntí ófriði, sum nú er uttanum okkum; men eitt vita vit, at er\ntað eitt fólk, sum býr og byggir her, sum er fráhaldandi, er\ntað betur enn nakað annað ført at taka móti teim hørðu\nkorum, sum ófriðurin kann koma at veita.\nLat okkum tí taka lógvatak, standa saman og halda\náfram í hernaðinum móti rúsdrekkaóskilinum, heimsins størsta\nfígginda, og ikki gevast, fyrr enn sigur er vunnin og Før-\noyar reinskaðar fyri rusdrekka.\nTá kunna vit sum skaldið siga:",
+      "cer": 0.0022459292532285235,
+      "wer": 0.00949367088607595,
+      "inference_status": "success",
+      "image_sha256": "93c1f4034b9b05644b4273abc6bdad357b9c016f59088e421739376bb08d8768",
+      "metadata": {
+        "source": "V4ldeLund/Faroese-Historical-Print-OCR",
+        "revision": "15ee7a315f05548fac78481967717772322151c8",
+        "split": "test",
+        "page": 16,
+        "lang": "fo"
+      }
+    },
+    {
+      "name": "dugvan-1941-p17",
+      "reference": "DÚGVAN\n17\nTá sólin skal lýsa,\nog leiðina vísa,\nog framtíðarlandið í mentan skal rísa.\nTá veksur í múgvu\nvár tjóð og gerst sterk,\nog fólk várt er búgvið\ntil fullkomið verk.\nLat okkum ganga saman og halda á, soleiðis at gøtan\nverður væl slóðað fyri teim, ið aftana koma. Tí vit megu\nikki gloyma, at\nHetta landið er títt, hetta landið er mítt,\nsjálvt um stórt eins og onnur lond ei — her er vakurt at vera.\nFRÁHALDSFELAGIR ið eru á ferð, hvørt tað nú er umborð\ná einum strandferðaskipi ella teir koma í aðrar bygdir,\neiga altíð at royna at koma sær á tal við aðrar felagar.\nFelagsmerkini í knappholunum siga frá, hvør ið er. Tað\ner altíð okkurt, ið báðir partar kunnu hava at tala saman\num. Tað er t. d. fráhaldsviðurskifti, arbeiðsviðurskifti og\neisini bygdaviðurskifti. Hetta, at ein fráhaldsmaður úr\nTjørnuvík og ein fráhaldsmaður av Tvøroyri hitta hvønn\nannan umborð á „Smirli“, og at ein fráhaldsmaður úr Lor-\nvík og ein fráhaldsmaður úr Sandavági hitta hvønn annan\numborð á „Trónda“ ella „Streymi“ og tosa saman um\nokkara felagsviðurskifti, tað hevur alstóran týdning fyri tað\nsamarbeið, ið má vera millum alt fráhaldshugað fólk í\nFøroyum.",
+      "prediction": "DÚGVAN 17\n\nTá sólin skal lýsa,\nog leiðiná vísa,\nog framtíðarlandið í mentan skal rísa.\nTá veksur í múgvu\nvár tjóð og gerst sterk,\nog fólk várt er búgvið\ntil fullkomið verk.\n\nLat okkum ganga saman og halda á, soleiðis at gøtan\nverður væl slóðað fyri teim, ið aftana koma. Tí vit megu\nikki gloyma, at\n\nHetta landið er títt, hetta landið er mítt,\nsjálvt um stórt eins og onnur lond ei — her er vakurt at vera.\n\nFRÁHALDSFELAGIR ið eru á ferð, hvørt tað nú er umborð\ná einum strandferðaskipi ella teir koma í aðrar bygdir,\neiga altíð at royna at koma sær á tal við aðrar felagar.\nFelagsmerkini í knappholunum siga frá, hvør ið er. Tað\ner altíð okkurt, ið báðir partar kunnu hava at tala saman\num. Tað er t. d. fráhaldsviðurskifti, arbeiðsviðurskifti og\neisini bygdaviðurskifti. Hetta, at ein fráhaldsmaður úr\nTjørnuvík og ein fráhaldsmaður av Tvøroyri hitta hvønn\nannan umborð á „Smirli“, og at ein fráhaldsmaður úr Lor-\nvík og ein fráhaldsmaður úr Sandavági hitta hvønn annan\numborð á „Trónda“ ella „Streymi“ og tosa saman um\nokkara felagsviðurskifti, tað hevur alstóran týdning fyri tað\nsamarbeið, ið má vera millum alt fráhaldshugað fólk í\nFøroyum.",
+      "cer": 0.0008756567425569177,
+      "wer": 0.005050505050505051,
+      "inference_status": "success",
+      "image_sha256": "b92d799c9255fddef3f342908ad2964d149491f817d2691e4a954a703cfc8b6e",
+      "metadata": {
+        "source": "V4ldeLund/Faroese-Historical-Print-OCR",
+        "revision": "15ee7a315f05548fac78481967717772322151c8",
+        "split": "test",
+        "page": 17,
+        "lang": "fo"
+      }
+    },
+    {
+      "name": "dugvan-1941-p18",
+      "reference": "18\nDÚGVAN\nEITT VARÐBERG Í VESTURLEIÐ\nLosjan „Vakhús“ í Sandavági hevur\nfingið egið hús og fundarhøll. Tá ið\narbeiðsskeiðið seinasta heyst var lokið,\nvarð losjuhúsið vigt sunnudagin 10.\nnovbr. 1940. Á vigsluhátíðini bar M. S.\nViðstein fram hesa kvøðu.\nVeri tú varðhaldið trygga,\ntá ið ódnirnar bresta á!\nVeri tú álitið dygga,\nið styðja skal Sandavág!\nVeri tú vernd móti ódnum,\ntá ið lógvin brýtur á sand,\nein lívd hjá vaksnum og børnum,\nein vernd fyri Føroya land\nog alt, ið her livir og andar\ní haga og grønari lund\nav Malinstindi til strandar\nog út yvir fjørð og sund; —\ntí so víða sum sólin brandar,\nvárt mál skal sigra um stund.",
+      "prediction": "18\nDÚGVAN\n\nEITT VARÐBERG Í VESTURLEIÐ\n\nLosjan „Vakhús“ í Sandavági hevur\nfingið egið hús og fundarhøll. Tá ið\narbeiðsskeiðið seinasta heyst var lokið,\nvarð losjuhúsið vigt sunnudagin 10.\nnovbr. 1940. Á vigsluhátíðini bar M. S.\nViðstein fram hesa kvøðu.\n\nVeri tú varðhaldið trygga,\ntá ið ódnirnar bresta á!\nVeri tú álitið dygga,\nið styðja skal Sandavág!\n\nVeri tú vernd móti ódnum,\ntá ið lógvin brýtur á sand,\nein lívd hjá vaksnum og børnum,\nein vernd fyri Føroya land\nog alt, ið her livir og andar\ní haga og grønari lund\nav Malinstindi til strandar\nog út yvir fjø rð og sund; —\ntí so víða sum sólin brandar,\nvárt mál skal sigra um stund.",
+      "cer": 0.001584786053882726,
+      "wer": 0.017699115044247787,
+      "inference_status": "success",
+      "image_sha256": "dcbba0af2d8e85fcb07f14c14f41bc0a4d5363fee19498fe9b927753ce9f2272",
+      "metadata": {
+        "source": "V4ldeLund/Faroese-Historical-Print-OCR",
+        "revision": "15ee7a315f05548fac78481967717772322151c8",
+        "split": "test",
+        "page": 18,
+        "lang": "fo"
+      }
+    },
+    {
+      "name": "dugvan-1941-p19",
+      "reference": "DÚGVAN\n19\nVeri tú borgin hin fríða,\nið sólin skal skina á. —\nGoymi tú brosið hitt blíða,\nið eyðkennir Sandavág.\nVeri tú tilhald hjá øllum,\nið stríðast í brøðralag’\nmót eldvatnsins hundraðtals trøllum,\ntey tínast tó skulu ein dag.\nVarðveiti her orðið hitt góða,\nog semjist sum systkin øll,\ntá stinn tit, tá herróp man ljóða,\ntreyst halda á stríðsvígdan vøll.\nHvør búgvi seg á sínum hátti\ntil stríðsins hin stóra dag, —\ntá vit vinna á eldvatnsins drotti\nog drekar hans reka av stað.\nVarðveit í gerðum og orðum\ngood-templar-hugmyndina greið’!\nVer tú, sum VAKHÚS í forðum,\neitt varðberg í vesturleið!",
+      "prediction": "DÚGVAN 19\n\nVeri tú borgin hin fríða,\nið sólin skal skína á. —\nGoymi tú brosið hitt blíða,\nið eyðkennir Sandavág.\nVeri tú tilhald hjá øllum,\nið stríðast í brøðralag’\nmót eldvatnsins hundraðtals trøllum,\ntey tínast tó skulu ein dag.\n\nVarðveiti her orðið hitt góða,\nog semjist sum systkin øll,\ntá stinn tit, tá herróp man ljóða,\ntreyst halda á stríðsvígdan vøll.\nHvør búgvi seg á sínum hátti\ntil stríðsins hin stóra dag, —\ntá vit vinna á eldvatnsins drotti\nog drekar hans reka av stað.\n\nVarðveit í gerðum og orðum\ngood-templar-hugmyndina greið’!\nVer tú, sum VAKHÚS í forðum,\neitt varðberg í vesturleið!",
+      "cer": 0.0016778523489932886,
+      "wer": 0.009708737864077669,
+      "inference_status": "success",
+      "image_sha256": "e7fa066a597caa297807e8f87131c005969a915e661235be54c73a4a9076c759",
+      "metadata": {
+        "source": "V4ldeLund/Faroese-Historical-Print-OCR",
+        "revision": "15ee7a315f05548fac78481967717772322151c8",
+        "split": "test",
+        "page": 19,
+        "lang": "fo"
+      }
+    },
+    {
+      "name": "varskot-1904-p01",
+      "reference": "Várskot\nBLAÐ FØROYINGAFELAGS Í KEYPMANNAHAVN.\nNr. 1.\nMAJ.\n1904.\nFámenta fólk:\nfylkist tú öxl móti axlum,\ntá gerst tær stálkynt í jaxlum,\nsameinda fólk!\nFRAMBURÐSHUGUR.\nFar nú Føroyingur\nfróur og fimur,\nfúsur at fregnast um framburðsstíggjar!\nFjald við klaka\nsæst kleiv á klivjum,\nsæst knortlut göta til grønar kvíggjar.\nGötan gongur\ntil gullagoymslu,\ní gróthústoftum á kvíggjagrundum.\nGullið dýra\nduldi dreki;\nskal dríva droyri á deyðastundum?\nFarið at finna\nfundin fræga,\nfinna frælsi til framburðsbilið!\nFramm í grýtið\ngangið garpar,\ngravið gull við góðum skili!\nAbsalon Jógvansson.",
+      "prediction": "Várskot\nBLAD FØROYINGAFELAGS Í KEYPMANNAHAVN.\nNr. 1. MAJ. 1904.\nFámenta fólk:\nfylkist tú öxl móti axlum,\ntá gerst tær stálkynt í jaxlum,\nsameinda fólk !\nFRAMBURÐSHUGUR.\nFar nú Føroyingur\nfróur og fimur,\nfúsur at fregnast um framburðsstíggjar!\nFjald við klaka\nsæst kleiv á klivjum,\nsæst knortlut göta til grønar kvíggjar.\nGötan gongur\ntil gullagoýmslu,\ní gróthústoftum á kvíggjagrundum.\nGullið dýra\nduldi dreki;\nskal dríva droýri á deyðastundum?\nFarið at finna\nfundin fræga,\nfinna frælsi til framburðsbilið!\nFramm í grýtið\ngangið garpar,\ngravið gull við góðum skili!\nAbsalon Føgvansson.",
+      "cer": 0.010273972602739725,
+      "wer": 0.06896551724137931,
+      "inference_status": "success",
+      "image_sha256": "39f1abf3a7a84c9fcb031307e2f6ac7531fb9023d91981ed20f0a02a294fdd06",
+      "metadata": {
+        "source": "V4ldeLund/Faroese-Historical-Print-OCR",
+        "revision": "15ee7a315f05548fac78481967717772322151c8",
+        "split": "test",
+        "page": 1,
+        "lang": "fo"
+      }
+    },
+    {
+      "name": "varskot-1904-p02",
+      "reference": "— 2 —\nHeilsa til Føroyingafelags.\nHeilir og sælir tit Føroyingar,\nunglingar menskir og moyar!\nhugsan og hugur horvi heim\ntil ástkæru fosturoyar!\nVár móðir oss gav sína bestu ogn\nog legði oss mál sítt í munnin,\nog bað okkum rökja vár besta skat,\n— tann gerðin ið enn ei er vunnin.\nVár móðir hevir so tolin bíðað,\nso bønliga hevir hon biðið,\nhon taldi sær vónir um ljósari tíð,\nmeðan dimmir dagar liðu.\nHon setti sítt álit til hvörja slekt,\neitt ættarlið svann undan öðrum;\nmen ókunnigt mál og útlendskan sið\nhon kendi í heimligum görðum.\nHon kendi sítt egna við vanvirðing mætt,\nso sárt hennar lund mundi tyngjast,\nhon longdist at hoyra sítt egna mál\nav börnum sínum öllum syngjast.\nHon bíðaði langa og drjúgva stund,\nhvört hjartaslag mundi mæla,\nat leita skuldi tjóðin á fornfedrafund\nog hoyra teir gamlu tala.\nSo kenna öll kundu sjálvan seg\nog líta á mátt sínn og megi,\nog mennast í kærleik’ til móðurlands\nog dugnað til rökt um heimið.\nNú setur hon álit til hesa slekt,\nvilja vit henni trúskap sýna?\nskal ættarbúgvið reisast á ættargrund,\nella vilja vit arvin burttýna?\nFøroyingar lýðið á móður röst,\ntit gangið tær gamlu götur,\ntí heimlandshugur og fosturlandsást\ner lívs tykkar’ innarstu røtur!\nOg eiga tit kærleik til móðurlands,\nlatið kærleikan sýnast í verki!\nog eigum vær trúgv, so stígum framm,\nog móðurmál veri várt merki!\nJ. D.\nBóndin og synir hansara.\nTað var eina ferð ein ríkur bóndi.\nHann visti tað á sær, at deyðin var ikki\nlangt burtur. So rópti hann synir sínar\ntil sínn og segði við teir: »Hendan\ngarðin, íð fornfedrar okkara hava átt,\nog sum tit nú skulu arva, hann mugu\ntit ikki lata koma á aðrar hendur, tí\nkostuligur dýrgripur er goymdur eina\nstaðnis í bønum. Eg veit ikki vist,\nhvar hann liggur, men ivaleyst finna tit\nhann, um tit eru ágrýtnir at grava.\nTá íð inn er heysta, mugu tit fara\nat grava og grópa, og tit mugu brúka\nhakan dúligani! Ikki mugu tit lata",
+      "prediction": "— 2 —\n\nHeilsa til Føroyingafelags.\n\nÞeirir og sælir tit Føroyingar,\nunglingar menskir og moyar!\nhugsan og hugur horvi heim\ntil ástkæru føsturoyar!\n\nVár móðir oss gav sína bestu ogn\nog legði oss mál sítt í munnin,\nog bað okkum røkja vár besta skat,\n— tann gerðin íð enn ei er vunnin.\n\nVár móðir hevir so tolin bíðað,\nso bønliga hevir hon biðið,\nhon taldi sær vónir um ljósari tíð,\nmeðan dimmir dagar liðu.\n\nHon setti sítt álit til hvørja slekt,\neitt ættarlið svann undan öðrum;\nmen ókunnigt mál og útlandskan sið\nhon kendi í heimligum gørðum.\n\nHon kendi sítt egna við vanvirðing mætt,\nso sárt hennar lund mundi tyngjast,\nhon longdist at hoyra sítt egna mál\nav børnum sínum öllum syngjast.\n\nHon bíðaði langa og drjúgva stund,\nhvørt hjartaslag mundi mæla,\nat leita skuldi tjóðin á fornneðrafund\nog hoyra teir gamlu tala.\n\nSo kenna öll kundu sjálvan seg\nog líta á mátt sínn og megi,\nog mennast í kærleik' til móðurlands\nog dugnað til røkt um heimið.\n\nNú setur hon álit til hesa slekt,\nvilja vit henni trúskap sýna?\nskal ættarbúgvið reisast á ættargrund,\nella vilja vit arvin burttýna?\n\nFøroyingar lýðið á móður röst,\ntit gangið tær gamlu götur,\ntí heimlandshugur og fosturlandsást\ner lívs tykkar' innarstu røtur!\n\nOg eiga tit kærleik til móðurlands,\nlatið kærleikan sýnast í verki!\nog eigum vær trúgv, so stígum framm,\nog móðurmál veri várt merki!\n\nJ. D.\n\nBóndin og synir hansara.\n\nTað var eina ferð ein ríkur bóndi.\nHann visti tað á sær, at deyðin var ikki\nlangt burtur. So rópti hann synir sínar\ntil sínn og segði við teir: »Hendan\ngarðin, íð fornfeðrar okkara hava átt,\nog sum tit nú skulu arva, hann mugu\ntit ikki lata koma á aðrar hendur, tí\nkostuligur dýrgripur er goymdur eina\nstaðnis í bønum. Eg veit ikki vist,\nhvar hann liggur, men ivaleyst finna tit\nhann, um tit eru ágrýtnir at grava.\nTá íð inn er heysta, mugu tit fara\nat grava og grópa, og tit mugu brúka\nhakan dúligani! Ikki mugu tit lata",
+      "cer": 0.008488063660477453,
+      "wer": 0.04142011834319527,
+      "inference_status": "success",
+      "image_sha256": "ab3f3e919518a116c1ee037f133c9e158f72de65e10d09915475fdd34cc813b7",
+      "metadata": {
+        "source": "V4ldeLund/Faroese-Historical-Print-OCR",
+        "revision": "15ee7a315f05548fac78481967717772322151c8",
+        "split": "test",
+        "page": 2,
+        "lang": "fo"
+      }
+    },
+    {
+      "name": "varskot-1904-p03",
+      "reference": "— 3 —\nnakað verða ógrivið! Hvön áarbakka,\nhvörja lítla túgvu mugu tit kolvelta\nog saksa. So doyði papin. Synirnir\ntóku straks til hakan, og teir helmaðu\nikki fyrr enn teir hövdu velt allan\nbøin.\nTá íð várið kom, var ikki eitt\npetti eftir, sum teir ikki hövdu vent\nupp og niður og saksa ferð eftir ferð.\nDýrgripin funnu teir ikki. Men\num heystið gav bøurin so nógv av sær,\nog alt fruktaði so væl, at eingin mintist\nsovorið fyrr.\nTá grunaðu teir, hvar dýrgripurin\nlag, at hann lag í arbeiði teirra.\nOg klókur var papin, tí hann vildi\nvísa synum sínum aðrin hann doyði,\nat arbeiðið er ein dýrgripur.\nEfter frönskum av Absalon Jógvansson.\nVár.\nNú veit eg tað várar í Føroyum,\nfannir brána í fjöllum;\nsólfríðir álvar í listaleikum,\nloystir frá vetrartröllum.\nSummarfleyr strýkur um fjallatind,\ngráðin á firðum andar,\nhvör ein ætt eigir makligan vind,\nbáran blíðliga dandar.\nLuftin kennist so styrkjandi rein,\nlívgar teim ungu spírum;\nsólargeislin spælir um fjallagrein,\nsteinarnir glitra i líðum.\nBjörg og hagar, gomul heim,\nvitjast av fuglamangi,\nloftið fyllist við gleði og gleim,\ntitrar av fuglasangi.\nLív birtist í á hvörji leið,\nmenn fara landið at rökja,\nbóndin veltir sínn jarðarteig,\nskipsflotar miðini sökja.\nFrammlongsil kennir so mong ein sál,\nsær víðari ræsur vil finna,\nvónir ger sær, setur sær mál,\nroysnisverk mong at vinna.\nHugheilur mangur kennir sínn mátt,\nungt eigir mót í barmi;\nlangt leitar longsil á summarnátt,\n— vónirnar kódna í harmi.\nTí fjöllini stongdu, byrgdi hav;\nsárt bløddi í ruddandi hondum;\nog fólksins miðleysa framtíð svav\ní smásinnis-afturhalds bondum.\nJ. D.",
+      "prediction": "— 3 —\n\nnakað verða ógrivið! Hvön áarbakka,\nhvörja lítla túgvu mudu tit kolyelta\nog saksa. So doyði papin. Synirnir\ntóku straks til hakan, og teir helmaðu\nikki fyrr enn teir hövdu velt allan\nböin.\n\nTá ið várið kom, var ikki eitt\npetti eftir, sum teir ikki hövdu vent\nupp og niður og saksa ferð eftir ferð.\n\nDýrgripin funnu teir ikki. Men\num heystið gav böurin so nógv av sær,\nog alt fruktaði so væl, at eingin mintist\nsovorð fyrr.\n\nTá grunaðu teir, hvar dýrgripurin\nlag, at hann lag í arbeiði teirra.\n\nOg klókur var papin, tí hann vildi\nvísa synum sínum aðrin hann doyði,\nat arbeiðið er ein dýrgripur.\n\nEfter frönskum av Absalon Fögvansson.\n\nLuftin kennist so styrkjandi rein,\nlívgar teim ungu spirum;\nsólargeislin spælir um fjallagrein,\nsteinarnir glitra í liðum.\n\nBjörg og hagar, gomul heim,\nvitjast av fuglamangi,\nloftið fyllist við gleði og gleim,\ntitr ar av fuglasangi.\n\nLív birtist í á hvörji leið,\nmenn fara landið at rökja,\nbóndin veltir sínn jarðarteig,\nskipsflotar miðini sökja.\n\nFrammlongsil kennir so mong ein sál,\nsær víðari ræsur vil finna,\nvónir get sær, setur sær mál,\nroysnisverk mong at vinna.\n\nHugheilur mangur kennir sínn mátt,\nungt eigir mót í barmi;\nlangt leitar longsil á sumrnárnaátt,\n— vónirnar kódna í harmi.\n\nTí fjöllini stongdu, byrgdi hav;\nsárt bløddi í ruddandi hondum;\nog fólksins miðleysa framtíð svav\ní smásinnis-afturhalds bondum.\n\nJ. D.\n\nVár.\n\nNú veit eg tað várar í Føroyum,\nfannir brána í fjöllum;\nsólfríðir álvar í listaleikum,\nloystir frá vetrartröllum.\n\nSummarfleyr strýkur um fjallatind,\ngráðin á firðum andar,\nhvör ein ætt eigir makligan vind,\nbáran blíðliga dandar.",
+      "cer": 0.3052234109502832,
+      "wer": 0.32575757575757575,
+      "inference_status": "success",
+      "image_sha256": "e6ca5a0be42eca3e88720fe907289fd098a6db95c8e13c0aef5664a807a27094",
+      "metadata": {
+        "source": "V4ldeLund/Faroese-Historical-Print-OCR",
+        "revision": "15ee7a315f05548fac78481967717772322151c8",
+        "split": "test",
+        "page": 3,
+        "lang": "fo"
+      }
+    },
+    {
+      "name": "varskot-1904-p04",
+      "reference": "— 4 —\nFERÐARBÍLÆTI.\nav A. J.\nI.\nÍ einari .urð, tæt niðuri við\nsjóarmálan gekk eg og kagaði millum\nurðargrótið inn til lundarnar, ið lógu\ná eggi í holum teirra. Teir sýntust\nikki at duga annan bókstav enn »Aa«,\nmen hann kendu teir so væl sum nakar\nog tagdu ikki av honum. Tað hoyrdist\ná røddini, at teir vóru væl hýrdir og\nat einki tyngdi teir; — mær runnu í\nhuga Harrans orð um at vera varur\nvið fuglarnar og, so sum teir, ikki\ngremja seg.\nEg varð so fróður, at eg merkti\ntað í merg og í mønu, ti Harrin sjálvur\nhevði bjóðað okkum at vera so fróð\nog so sorgleys sum hesir fuglarnir.\nTá kom ein bátur skúmandi tvörtur\nvið landinum. Var tað grindaróður\nella var tað doktararóður? . . . Hoyr!\n. . . Ein skúran sum táið tú grevur\ngeir, eitt brak, og báturin hvölvist; . . .\nteir hövdu róð á skerið.\nVarð hetta tí teir hövdu tikið eftir\nfuglinum ikki at gremja seg um nakað,\nmen leggja alt í Harrans hendur; ella\nvarð tað tí teir tyktust hava so nógv\nat gremja seg um, so teir gloymdu at\nbrúka eygu og umhugsan, som Harrin\nhevði givið teimum?\nII.\nÁ hjólhesti streyk eg avstað eftir\nbreiða kongaveginum á Flatlandi, við\nnógvari ferð. Hús og trø tyktust\nkapprenna sínamillum, gras og korn\ndansaðu føroyskan dans. Tað tyktist\nvera gilt av guli, hóast tað var stilli.\nEg fór framm um ein vagn ; maður\nog kona og trí börn sótu í honum.\nTveir ungir hestar vóru fyri vagninum;\nteir vóru vorðnir ódællir. Alt tað íð\nmaðurin togaði á teymarnar nyttaði\neinki. Teir rendí alt í rot, og skúmið\ndreiv úr graninum á teimum.\nTá koma teir á ein gilbakka —\nøðisligani renna teir oman brekkuna; men\ntá íð teir koma í djúpa gilið, tá er an-\nnar pöstur hann dettur; hin oman á, og\nvagnurin boltar út yvir teir i grøvina.\nMaður og kona duttu undir vagnin.\nBørnini sloyngdust fleiri favnar burtur\nfrá.\nFØROYATÍÐINDI.\nVið »Riberhuus« tann 8. maj fóru\ntil Føroya nýur lækni til Vestmanna-\nhavnar og ein hjálparprestur til Suður-\noyar.\nFELAGSTÍÐINDI.\nFelagið heldur fund fríggjakvøldið\ntann 13 h. m. kl. 9 í Nyt Landmands-\nhotel, Halmtorvet\n1) Gulak Jacobsen heldur røðu um\nDavid Livingstone.\n2) Tosað verður um eina skógferð.\n„Várskot“ kemur út eina ferð um\nmánaðin, kostar fyri felagslimir 10 oyru\nfyri hvört blaðið.\nFøroyingafelag gevur út.\nValentin & Lund, Niels Juelsgade 9.",
+      "prediction": "— 4 —\n\nFERÐARBÍLÆTI.\nav A. F.\n\nI.\n\nJ einari urð, tæt niðuri við\nsjóarmálan gekk eg og kagaði millum\nurðargrótið inn til lundarnar, ið lógu\ná eggi í holum teirra. Teir sýntust\nikki at duga annan bókstav enn »Aa«,\nmen hann kendu teir so væl sum nakar\nog tagdu ikki av honum. Tað hoyrdist\ná røddini, at teir vóru væl hýrdir og\nat einki tyngdi teir; — mær runnu í\nhuga Harrans orð um at vera varur\nvið fuglarnar og, so sum teir, ikki\ngremja seg.\n\nEg varð so fróður, at eg merkti\ntað í merg og í mønu, ti Harrin sjálvur\nhevði bjóðað okkum at vera so fróð\nog so sorgleys sum hesir fuglarnir.\n\nTá kom ein bátur skúmandi tvørtur\nvið landinum. Var tað grindaróður\nella var tað doktararóður? . . . Hoyr!\n. . . Ein skúran sum táid tú grevur\ngeir, eitt brak, og báturin hvölvist; . . .\nteir hövdu róð á skerið.\n\nVarð hetta tí teir hövdu tikið eftir\nfuglinum ikki at gremja seg um nakað,\nmen leggja alt í Harrans hendur; ella\nvarð tað tí teir tyktust hava so nógv\nat gremja seg um, so teir gloymdu at\nbrúka eygu og umhugsan, som Harrin\nhevði givið teimum?\n\nII.\n\nÁ hjólhesti streyk eg avstað eftir\nbreiða kongaveginum á Flatlandi, við\nnógvari ferð. Hús og trø tyktust\nkapprenna sínamillum, gras og korn\ndansaðu føroyskan dans. Tað tyktist\nvera gilt av guli, hóast tað var stilli.\n\nEg fór framm um ein vagn; maður\nog kona og trí børn sótu í honum.\nTveir ungir hestar vóru fyri vagninum;\nteir vóru vordnir ódællir. Alt tað ið\nmaðurin togaði á teymarnar nyttaði\neinki. Teir rendi alt í rot, og skúmið\ndreiv úr graninum á teimum.\n\nTá koma teir á ein gilbakka —\nóðisligani renna teir oman brekkuna; men\ntá ið teir koma í djúpa gilið, tá er an-\nnar póstur hann dattur; hin oman á, og\nvagnurin boltar út yvir teir í grøvina.\nMaður og kona duttu undir vagnin.\nBørnini sloyngdust fleiri favnar burtur\nfrá.\n\nFØROYATÍÐINDI.\n\nVið »Riberhuus« tann 8. maj fóru\ntil Føroya nýur lækni til Vestmanna-\nhavnar og ein hjálparprestur til Suður-\noyar.\n\nFELAGSTÍÐINDI.\n\nFelagið heldur fund friggjakvøldið\ntann 13 h. m. kl. 9 í Nyt Landmands-\nhotel, Halmtorvet\n\n1) Gulak Jacobsen heldur røðu um\nDavid Livingstone.\n\n2) Tosað verður um eina skógferð.\n\n„Várskot“ kemur út eina ferð um\nmánaðin, kostar fyri felagslimir 10 oyru\nfyri hvørt blaðið.\n\n— Føroyingafelag gevur út. —\nValentin & Lund, Niels Juelsgade 9.",
+      "cer": 0.009337483325922631,
+      "wer": 0.04866180048661801,
+      "inference_status": "success",
+      "image_sha256": "1b37b92555bb8d0f53763380bab1de66ebad0580c59dd1643464107188f3b6b5",
+      "metadata": {
+        "source": "V4ldeLund/Faroese-Historical-Print-OCR",
+        "revision": "15ee7a315f05548fac78481967717772322151c8",
+        "split": "test",
+        "page": 4,
+        "lang": "fo"
+      }
+    }
+  ],
+  "providers": {
+    "Inferact vLLM": 1,
+    "Pearl Research": 1,
+    "Relace": 4,
+    "Doubleword": 1,
+    "Cohere": 1,
+    "Ionstream": 5,
+    "Together": 2,
+    "InferenceNet": 3,
+    "Perplexity": 1,
+    "PrimaLabs": 1,
+    "Parasail": 2,
+    "Ornn": 1
+  },
+  "finish_reasons": {
+    "stop": 23
+  }
+}
